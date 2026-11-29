@@ -2434,13 +2434,13 @@
 "release": "매일",
 "transform": "level",
 "why": "엔저 강도. 150엔 이상이면 방일 수요 강세 구간.",
-"value": 159.515,
+"value": 159.461,
 "unit": "JPY",
-"asof": "2026-11-28",
+"asof": "2026-11-29",
 "main": "엔/달러",
 "basis": "수준 (전년비 참고)",
 "trend": "보합",
-"signal_value": 2.15,
+"signal_value": 2.12,
 "status": "정상 수집",
 "series": [
 "엔/달러"
