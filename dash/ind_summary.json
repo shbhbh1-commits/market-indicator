@@ -20,7 +20,7 @@
 "series": [
 "수출액"
 ],
-"news_updated": "2026-11-23",
+"news_updated": "2026-11-30",
 "next_release": "2026-12-01",
 "news_src": [
 {
@@ -32,9 +32,14 @@
 "title": "Trading Economics 한국 수출 YoY",
 "url": "https://ko.tradingeconomics.com/south-korea/exports-yoy/news/518596",
 "date": "2026-11-01"
+},
+{
+"title": "7월 수출 988.9억弗 전년比 62.8%↑ (뉴시스, 산업부 발표)",
+"url": "https://www.newsis.com/view/NISX20260801_0003732471",
+"date": "2026-08-01"
 }
 ],
-"note": "2026-01~07 월별 금액은 미수집(다음 갱신 때 보강)",
+"note": "2025-11~2026-07 월별 금액 보강(산업부 수출입동향 보도). 9월은 보도에 따라 1,209.0/1,209.4억달러·+83.7/83.5%로 차이. 11월 전체 수출은 2026-12-01 발표",
 "signal_value": 93.7,
 "avg3": 82.03,
 "trend": "가속",
@@ -293,19 +298,29 @@
 "반도체 수출(월)",
 "메모리"
 ],
-"news_updated": "2026-11-23",
+"news_updated": "2026-11-30",
 "next_release": "2026-12-01",
 "news_src": [
 {
 "title": "반도체 10월 수출 564억弗 (파이낸셜뉴스)",
 "url": "https://www.fnnews.com/news/202611011817475807",
 "date": "2026-11-01"
+},
+{
+"title": "반도체 수출 467억달러 '사상 최대'…8월 수출 983억달러 (아이뉴스24)",
+"url": "https://inews24.com/view/2000369",
+"date": "2026-09-01"
+},
+{
+"title": "9월 수출 1209억달러…누적 8145억달러 (머니투데이)",
+"url": "https://www.mt.co.kr/economy/2026/10/01/2026100109160529279",
+"date": "2026-10-01"
 }
 ],
-"note": "11월 1~10일 반도체 166억달러(+331.2%)",
+"note": "2025-11·2026-01~09 월별 보강(산업부 수출입동향 보도; 4월 319억·9월 603억은 보도상 소수점 없음, 2025-12 미수집). 11월 1~10일 반도체 166억달러(+331.2%). 11월 전체는 2026-12-01 발표",
 "signal_value": 259.4,
-"avg3": 259.4,
-"trend": null,
+"avg3": 243.73,
+"trend": "가속",
 "sign_flip": false
 },
 {
@@ -387,16 +402,21 @@
 "DDR5 16Gb",
 "NAND 128Gb MLC"
 ],
-"news_updated": "2026-11-23",
-"next_release": "2026-11-30",
+"news_updated": "2026-11-30",
+"next_release": "2026-12-01",
 "news_src": [
 {
 "title": "DRAM record high, NAND flat after 21 months (Tech Insider, DRAMeXchange 인용)",
 "url": "https://tech-insider.org/dram-record-high-nand-flat-21-months-october-2026/",
 "date": "2026-10-31"
+},
+{
+"title": "'7만전자' 전망했던 이주완, 이번엔 '4만전자'? (주간경향, DRAMeXchange·TrendForce 인용)",
+"url": "https://weekly.khan.co.kr/article/202611281549001/",
+"date": "2026-11-28"
 }
 ],
-"note": "NAND 고정가는 21개월 연속 상승 후 10월 보합",
+"note": "NAND 고정가는 21개월 연속 상승 후 10월 보합. 11월 고정가(TrendForce/DRAMeXchange)는 11/30 기준 미확인(웹 미게재) — 11월 DDR4 8Gb 현물은 11/18 44.03→11/24 43.32달러로 약세(TrendForce, 주간경향 인용). 다음 갱신 때 11월 고정가 보강",
 "signal_value": 5.77,
 "avg3": 5.77,
 "trend": null,
@@ -505,7 +525,7 @@
 "series": [
 "월매출"
 ],
-"news_updated": "2026-11-23",
+"news_updated": "2026-11-30",
 "next_release": "2026-12-10",
 "news_src": [
 {
@@ -517,11 +537,16 @@
 "title": "TSMC September 2026 Revenue (Form 6-K)",
 "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000680/tsm-revenue20261008.htm",
 "date": "2026-10-08"
+},
+{
+"title": "TSMC July 2026 Revenue Report (TSMC IR)",
+"url": "https://pr.tsmc.com/english/news/3329",
+"date": "2026-08-10"
 }
 ],
-"note": "1~10월 누계 4조4,856억NT$(+43.3%)",
+"note": "1~10월 누계 4조4,856억NT$(+43.3%). 7월 4,675.8억NT$(+44.7% YoY, +5.6% MoM), 1~7월 누계 2조8,720.6억NT$(+37.0%). 2026-01~06 월별 미수집. 11월분은 12/10 발표",
 "signal_value": 59.7,
-"avg3": 57.17,
+"avg3": 53.02,
 "trend": "가속",
 "sign_flip": false
 },
@@ -751,8 +776,8 @@
 "파나막스",
 "수프라막스"
 ],
-"news_updated": "2026-11-28",
-"next_release": "2026-11-30",
+"news_updated": "2026-11-30",
+"next_release": "2026-12-01",
 "news_src": [
 {
 "title": "Baltic index slips on Capesize dip, but notches weekly gain (Baird Maritime)",
@@ -770,7 +795,7 @@
 "date": "2025-11-27"
 }
 ],
-"note": "11/27(금) BDI 3,137(-15p, 주간 +4.6%), 케이프 5,023(-77p; 11/26 5,100은 전일 대비 역산), 파나막스 2,315(+42), 수프라막스 1,818(+2). 전년비는 2025-11-27(2,480) 동일 날짜 대비 +26.5%(2025-11-28 2,560 대비로는 +22.5%). 2025년 서브지수는 미확보.",
+"note": "11/27(금) BDI 3,137(-15p, 주간 +4.6%), 케이프 5,023(-77p; 11/26 5,100은 전일 대비 역산), 파나막스 2,315(+42), 수프라막스 1,818(+2). 전년비는 2025-11-27(2,480) 동일 날짜 대비 +26.5%(2025-11-28 2,560 대비로는 +22.5%). 2025년 서브지수는 미확보. 11/30(월) 지수는 런던 장마감 후 발표(한국시간 밤)라 11/30 기준 미반영 — 최신치는 11/27 3,137.",
 "signal_value": 26.49,
 "avg3": 29.68,
 "trend": "둔화",
@@ -1258,8 +1283,8 @@
 "프로판 CP",
 "부탄 CP"
 ],
-"news_updated": "2026-11-27",
-"next_release": "2026-11-30",
+"news_updated": "2026-11-30",
+"next_release": "2026-12-01",
 "news_src": [
 {
 "title": "Saudi Aramco Ups LPG Prices in November (MarketScreener/MT Newswires)",
@@ -1277,7 +1302,7 @@
 "date": "2026-08-31"
 }
 ],
-"note": "프로판 11월 720(+40), 10월 680(+55), 9월 625(+5). 12월 CP는 11/30 전후 발표 예정으로 미발표. 10·11월 부탄 미확인",
+"note": "프로판 11월 720(+40), 10월 680(+55), 9월 625(+5). 12월 CP는 11/30(현지) 발표 예정이나 11/30 기준 2026년 12월분 보도 미확인(검색에 2025년 12월분 495달러만 노출 — 미사용). 10·11월 부탄 미확인",
 "signal_value": 720.0,
 "avg3": 675.0,
 "trend": "가속",
