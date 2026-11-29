@@ -1,0 +1,18 @@
+name: etf probe
+on:
+  workflow_dispatch:
+  push:
+    paths: ['etf/probe.py']
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - run: timeout 300 python etf/probe.py || true
+      - run: |
+          git config user.name 'github-actions'; git config user.email 'github-actions@users.noreply.github.com'
+          git add etf/probe_out.json; git commit -m 'etf probe' || exit 0; git pull --rebase -q && git push
