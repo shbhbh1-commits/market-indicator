@@ -41,6 +41,9 @@ for g in F['groups']:
            'top_buys':[r['name'] for r in sorted([r for r in rows if r['judge'] in('신규','증가')],key=lambda r:-(r['dw'] or 0))[:5]],
            'top_sells':[r['name'] for r in sorted([r for r in rows if r['judge'] in('편출','감소')],key=lambda r:(r['dw'] or 0))[:5]],
            'rows':[r for r in rows if r['judge']!='유지' or (r['w1'] or 0)>=2.5][:40]}
+        cw=lambda x:round(sum((r[2] or 0) for r in x.get('rows',[]) if r[0] and '현금' in r[0]),2)
+        f['cash']=cw(a); f['cash_prev']=(None if part or not b else cw(b))
+        f['top']=[[r[0],r[2]] for r in sorted([r for r in a['rows'] if not skip(r[0])],key=lambda r:-(r[2] or 0))[:10]]
         out['funds'].append(f)
 for c in cross.values(): c['sum_dw']=round(c['sum_dw'],2); c['net']=len(c['up'])-len(c['down'])
 out['cross']=sorted(cross.values(),key=lambda c:(-abs(c['net']),-abs(c['sum_dw'])))[:40]
@@ -48,5 +51,13 @@ th={}
 for c in cross.values():
     t=th.setdefault(c['theme'],{'theme':c['theme'],'up':0,'down':0,'sum_dw':0.0}); t['up']+=len(c['up']); t['down']+=len(c['down']); t['sum_dw']+=c['sum_dw']
 out['themes']=sorted([dict(t,sum_dw=round(t['sum_dw'],2)) for t in th.values()],key=lambda t:-t['sum_dw'])
+import collections
+cnt=collections.Counter(); ww=collections.defaultdict(float)
+for g in F['groups']:
+    if g['g'].startswith('참고'): continue
+    for code,_ in g['funds']:
+        for r in snaps[now]['funds'].get(code,{}).get('rows',[]):
+            if not skip(r[0]) and (r[2] or 0)>=1.5: cnt[r[0]]+=1; ww[r[0]]+=r[2]
+out['consensus']=[{'name':n,'theme':TAG.get(n,'기타'),'funds':k,'sum_w':round(ww[n],1)} for n,k in cnt.most_common(25)]
 json.dump(out,open('dash/etf_moves.json','w'),ensure_ascii=False,indent=0)
 print('etf_moves',now,'vs',pd,len(out['funds']),'funds',len(out['cross']),'cross')
