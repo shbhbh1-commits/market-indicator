@@ -1,6 +1,6 @@
 [
  {
-  "asof": "2026-11-28 07:37 KST",
+  "asof": "2026-11-30 08:02 KST",
   "n_oversold": 0,
   "n_total": 34,
   "vix": 23.81,
@@ -12,13 +12,12 @@
   "kospi_rsi": 41.2,
   "kospi_d1": 4.3,
   "n_events": 20,
-  "cnn_fg": 25.0,
-  "cnn_fg_prev": 15.0,
-  "cnn_fg_week": 10.0,
-  "cnn_fg_month": 33.0,
-  "cnn_fg_year": 18.0,
-  "cnn_fg_rating": "공포",
-  "cnn_fg_asof": "2026-11-27T21:40:00+00:00",
-  "cnn_fg_note": "11/28 CNN API(graphdata 날짜 10개) 직접 조회 실패(권한 승인 대기 초과, 10회) → 종합점수만 CNN 지수 추적 보도값으로 갱신(finhacker 11/27 16:40 ET 기준 25·worldmonitor 11/27 18:00 UTC 25 일치). 전일(11/25) 15, 1주·1개월·1년 전은 fg_hist 기준(11/20·10/27·2025-11-26). 하위 7개 지표는 11/24 값 유지"
+  "cnn_fg": 24.9,
+  "cnn_fg_prev": 15.6,
+  "cnn_fg_week": 18.6,
+  "cnn_fg_month": 32.9,
+  "cnn_fg_year": 17.7,
+  "cnn_fg_rating": "극단적 공포",
+  "cnn_fg_asof": "2026-11-27T23:59:59+00:00"
  }
 ]
