@@ -1,5 +1,57 @@
 [
  {
+  "id": "abel-buffett-1201",
+  "date": "2026-12-01",
+  "name": "그레그 에이블",
+  "role": "버크셔 해서웨이 CEO",
+  "stance": "추모(장기 경영 원칙 유지)",
+  "topic": "‘역사상 가장 위대한 투자자’…버핏 별세 직후 추모, 버크셔 문화 계승 강조",
+  "summary": "에이블은 버핏을 역사가 ‘역대 최고의 투자자’로 기록할 것이라며, 끝까지 배우고 가르친 사람이었다고 추모했습니다. 버핏은 9월에 ‘경영은 그레그, 문화와 가치는 하워드(아들)가 지킨다’고 역할을 나눠 둔 상태였습니다.",
+  "check": "보도",
+  "src": "Yahoo Finance 라이브 / Al Jazeera",
+  "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html",
+  "channel": "성명"
+ },
+ {
+  "id": "marks-buffett-1202",
+  "date": "2026-12-02",
+  "name": "하워드 막스",
+  "role": "오크트리 캐피털 공동창업자",
+  "stance": "추모",
+  "topic": "CNBC·블룸버그 인터뷰 ‘버핏은 우리 많은 이에게 위대한 스승이자 친구’",
+  "summary": "막스는 12/2 CNBC와 블룸버그에 출연해 버핏을 회고하며 많은 투자자에게 스승이자 친구였다고 말했습니다. 영상만 확인돼 세부 발언(시장 관련 언급 여부)은 확인하지 못했습니다.",
+  "check": "미확인",
+  "src": "CNBC 영상 제목 / Bloomberg 영상",
+  "url": "https://www.cnbc.com/video/2026/12/02/warren-buffett-was-a-great-teacher-and-friend-to-many-of-us-says-oaktrees-howard-marks.html",
+  "channel": "방송 인터뷰"
+ },
+ {
+  "id": "dimon-buffett-1202",
+  "date": "2026-12-02",
+  "name": "제이미 다이먼",
+  "role": "JP모건 CEO",
+  "stance": "추모",
+  "topic": "‘미국 자본주의의 가장 좋은 모습을 대표한 사람’",
+  "summary": "다이먼은 버핏이 오마하에서 출발한 미국식 성공의 상징이자 자본주의의 가장 좋은 면을 보여 줬다고 추모했습니다. 버크셔 출신 토드 콤스(현 JP모건 부회장)는 ‘상사이자 멘토, 무엇보다 친구’였다고 했습니다.",
+  "check": "보도",
+  "src": "Al Jazeera / Yahoo Finance",
+  "url": "https://aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett",
+  "channel": "성명"
+ },
+ {
+  "id": "steyer-buffett-1202",
+  "date": "2026-12-02",
+  "name": "톰 스테이어",
+  "role": "패럴론 캐피털 창업자",
+  "stance": "추모",
+  "topic": "‘주식 투자가 무엇인지 세상에 설명해 준 사람’",
+  "summary": "헤지펀드 패럴론 창업자 스테이어는 버핏이 주식 투자를 세상에 알기 쉽게 설명했다고 평가했습니다. 마이클 블룸버그도 ‘그의 견해가 시장을 움직였듯 그의 기부는 더 많은 사람을 움직였다’고 했습니다.",
+  "check": "보도",
+  "src": "Al Jazeera",
+  "url": "https://aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett",
+  "channel": "성명"
+ },
+ {
   "id": "eisman-ai60-1130",
   "date": "2026-11-30",
   "name": "스티브 아이스먼",
@@ -883,19 +935,6 @@
   "src": "Yahoo Finance(CNBC 인용)",
   "url": "https://finance.yahoo.com/markets/stocks/articles/ackman-calls-stock-market-broken-190109429.html",
   "channel": "https://x.com/BillAckman"
- },
- {
-  "id": "marks-1102",
-  "date": "2026-11-02",
-  "name": "하워드 막스",
-  "role": "오크트리 공동창업자·메모로 유명한 신용 투자자",
-  "stance": "신중",
-  "topic": "AI 투자 회의론",
-  "summary": "블룸버그 인터뷰 보도 제목 기준으로, AI 관련 기업들의 잇단 차질이 시장의 회의론을 키웠다고 평가했습니다. 본문은 유료라 세부 발언은 확인하지 못했습니다.",
-  "check": "보도(블룸버그 헤드라인), 본문 미확인",
-  "src": "Bloomberg",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-02/oaktree-s-howard-marks-says-ai-stumbles-have-boosted-skepticism",
-  "channel": "https://www.oaktreecapital.com/insights/memos"
  },
  {
   "id": "qs-2026-10-31-1",
