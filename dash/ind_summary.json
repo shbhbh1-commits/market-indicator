@@ -67,19 +67,29 @@
 "1~10일 수출액",
 "1~10일 반도체"
 ],
-"news_updated": "2026-11-23",
+"news_updated": "2026-12-04",
 "next_release": "2026-12-11",
 "news_src": [
 {
-"title": "11월 1~10일 수출 (KDI 경제정보센터, 관세청 자료)",
-"url": "https://eiec.kdi.re.kr/policy/materialView.do?num=289368",
-"date": "2026-11-11"
+"title": "5월 1~10일 수출 184억달러, 전년比 43.7%↑ (다음/뉴스)",
+"url": "https://v.daum.net/v/20260511094200213",
+"date": "2026-05-11"
+},
+{
+"title": "7월1~10일 수출 298억弗 '역대 최대' (파이낸셜뉴스)",
+"url": "https://www.fnnews.com/news/202607130923322037",
+"date": "2026-07-13"
+},
+{
+"title": "이달 10일까지 반도체 수출 100억달러 (아시아경제)",
+"url": "https://view.asiae.co.kr/article/2026081109205234877",
+"date": "2026-08-11"
 }
 ],
-"note": "일평균 44.6억달러(+97.7%), 조업일수 7.5일(전년 7일), 반도체 +331.2%·비중 49.7%",
+"note": "일평균 44.6억달러(+97.7%), 조업일수 7.5일(전년 7일), 반도체 +331.2%·비중 49.7% / 과거치 보강(12/4): 5·7·8·9·10월. 2025-12, 2026-01~04·06월은 미확보.",
 "signal_value": 111.9,
-"avg3": 111.9,
-"trend": null,
+"avg3": 98.83,
+"trend": "가속",
 "sign_flip": false
 },
 {
@@ -504,19 +514,24 @@
 "series": [
 "세계 반도체 매출"
 ],
-"news_updated": "2026-11-23",
+"news_updated": "2026-12-04",
 "next_release": "2026-12-07",
 "news_src": [
+{
+"title": "Year-to-Date Global Semiconductor Sales Top $1 Trillion Through August (SIA)",
+"url": "https://www.semiconductors.org/?p=31603",
+"date": "2026-10-05"
+},
 {
 "title": "Global Semiconductor Sales Increase 24.1% from Q2 2026 to Q3 2026 (SIA)",
 "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-24-1-from-q2-2026-to-q3-2026/",
 "date": "2026-11-03"
 }
 ],
-"note": "3Q 합계 5,177억달러(QoQ +24.1%), 전월비 +7.9%. 지역별 YoY: 미주 191.7%, 중국 124.9%, 일본 73.4%",
+"note": "3Q 합계 5,177억달러(QoQ +24.1%), 전월비 +7.9%. 지역별 YoY: 미주 191.7%, 중국 124.9%, 일본 73.4% / 과거치 보강(12/4): 7월 1,479억·8월 1,597억(+144.3%). 2025-08은 654억달러. 2025-09~2026-06 월별은 미확보.",
 "signal_value": 146.8,
-"avg3": 146.8,
-"trend": null,
+"avg3": 145.55,
+"trend": "가속",
 "sign_flip": false
 },
 {
@@ -780,9 +795,9 @@
 "transform": "yoy",
 "why": "원자재 물동량·중국 수요. 팬오션.",
 "status": "보도 수집",
-"value": 3049.0,
+"value": 3229.0,
 "unit": "포인트",
-"asof": "2026-12-01",
+"asof": "2026-12-03",
 "main": "BDI",
 "basis": "전년비(%)",
 "series": [
@@ -791,26 +806,26 @@
 "파나막스",
 "수프라막스"
 ],
-"news_updated": "2026-12-03",
-"next_release": "2026-12-03",
+"news_updated": "2026-12-04",
+"next_release": "2026-12-04",
 "news_src": [
+{
+"title": "Baltic Dry Index climbs to 3229 up 89 points (Hellenic Shipping News)",
+"url": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3229-up-89-points/",
+"date": "2026-12-03"
+},
+{
+"title": "Baltic Dry Index Scales Near 2-Month Peak (Trading Economics)",
+"url": "https://tradingeconomics.com/commodity/baltic/news/604378",
+"date": "2026-12-02"
+},
 {
 "title": "Baltic Dry Falls for 2nd Session (Hellenic Shipping News, Trading Economics 인용)",
 "url": "https://www.hellenicshippingnews.com/baltic-dry-falls-for-2nd-session/",
 "date": "2026-12-02"
-},
-{
-"title": "Baltic Dry Index falls 0.97% to 3,049 points (Business Upturn)",
-"url": "https://businessupturn.com/usa/money/us-markets/baltic-dry-index-falls-0-97-to-3-049-points-as-shipping-market-faces-fresh-pressure/",
-"date": "2026-12-01"
-},
-{
-"title": "Baltic dry bulk index notches monthly gain despite one-day slip (Baird Maritime)",
-"url": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-notches-monthly-gain-despite-one-day-slip",
-"date": "2026-11-30"
 }
 ],
-"note": "11/30(월) BDI 3,079(-58p, -1.9%; 11월 월간 +13.4%), 케이프 4,846(-177p; 월간 +17.5%), 파나막스 2,345(+30; 월간 +24.1%), 수프라막스 1,814(-4; 월간 -2.7%). 11/30 전년비는 2025-11-30이 일요일이라 직전 거래일 2025-11-28(2,560) 대비 +20.3%. 11/27 3,137(전년비 +26.5%, 2025-11-27 2,480 대비). 2025년 서브지수는 미확보. | 12/1 3,049(−0.97%, 케이프사이즈 약세 — 선종별 수치는 미확인). 전년 12/1 값 미확보로 12/1 전년비 signal은 비움 | 12/3 회차: 12/1 케이프 4,742(-2.2%)·파나막스 2,368(10/14 이후 최고)·수프라 1,818 추가. 12/2 BDI는 확인 기사 없음(다음 회차 보강).",
+"note": "12/2 3,140(+3%), 12/3 3,229(+89p, 2개월 고점권). 12/3 선형별 지수 미확보. 11/30(월) BDI 3,079(-58p, -1.9%; 11월 월간 +13.4%), 케이프 4,846(-177p; 월간 +17.5%), 파나막스 2,345(+30; 월간 +24.1%), 수프라막스 1,814(-4; 월간 -2.7%). 11/30 전년비는 2025-11-30이 일요일이라 직전 거래일 2025-11-28(2,560) 대비 +20.3%. 11/",
 "signal_value": 20.27,
 "avg3": 26.54,
 "trend": "둔화",
@@ -889,8 +904,8 @@
 "Spark30S 대서양",
 "Spark25S 태평양"
 ],
-"news_updated": "2026-11-27",
-"next_release": "2026-12-04",
+"news_updated": "2026-12-04",
+"next_release": "2026-12-07",
 "news_src": [
 {
 "title": "Latest Spark assessment 11/19 (LNG Ship Horizon)",
@@ -908,7 +923,7 @@
 "date": "2026-11-16"
 }
 ],
-"note": "Spark 평가치(LNG Ship Horizon). 11월 일별 보강(11/3~11/19). 최신 확인치는 11/20 대서양 20,250·태평양 49,750 — 11/23 이후 평가치 미확인. 11/18→11/19 대서양 급락(30,500→20,500대) | 11/28: 11/26~27 Fearnleys 수치 미확인(LNG Prime 11/27: Spark 대서양·태평양 운임 3주 연속 하락, 수치는 유료).",
+"note": "Spark 평가치(LNG Ship Horizon). 11월 일별 보강(11/3~11/19). 최신 확인치는 11/20 대서양 20,250·태평양 49,750 — 11/23 이후 평가치 미확인. 11/18→11/19 대서양 급락(30,500→20,500대) | 11/28: 11/26~27 Fearnleys 수치 미확인(LNG Prime 11/27: Spark 대서양·태평양 운임 3주 연속 하락, 수치는 유료). / 12/4 회차: 11/20 이후 Spark 공개 게시물 미확보.",
 "signal_value": 20250.0,
 "avg3": 20250.0,
 "trend": null,
@@ -1213,9 +1228,14 @@
 "series": [
 "복합정제마진(달러/배럴, 하나증권 주간평균)"
 ],
-"news_updated": "2026-11-28",
-"next_release": "2026-12-04",
+"news_updated": "2026-12-04",
+"next_release": "2026-12-11",
 "news_src": [
+{
+"title": "'빅3' 수출 빗장에 정제마진 42달러 돌파 (인더스트리뉴스)",
+"url": "https://www.industrynews.co.kr/news/articleView.html?idxno=86895",
+"date": "2026-10-02"
+},
 {
 "title": "복합 정제마진 한달 새 26.4달러→37.1달러 '40.5% 상승' (CEO스코어데일리)",
 "url": "https://ceoscoredaily.com/page/view/2026101613541580120",
@@ -1227,7 +1247,7 @@
 "date": "2026-11-16"
 }
 ],
-"note": "11월 주간 싱가포르 복합정제마진 및 에틸렌-나프타 스프레드 수치는 공개 기사에서 미확보. 확보 값은 하나증권 '복합 정제마진' 9월 2주(26.4)·10월 1주(37.1) 주간평균으로, 날짜키는 해당 주 금요일로 근사. 싱가포르 기준 여부 명시 없음. KB증권은 정제마진이 27달러에서 2027년 1월 20달러로 하락 전망(11/16 기사). 에틸렌 스프레드는 데이터 없음.",
+"note": "11월 주간 싱가포르 복합정제마진 및 에틸렌-나프타 스프레드 수치는 공개 기사에서 미확보. 확보 값은 하나증권 '복합 정제마진' 9월 2주(26.4)·10월 1주(37.1) 주간평균으로, 날짜키는 해당 주 금요일로 근사. 싱가포르 기준 여부 명시 없음. KB증권은 정제마진이 27달러에서 2027년 1월 20달러로 하락 전망(11/16 기사). 에틸렌 스프레드는 데이터 없음. / 12/4 회차: 10월 초 싱가포르 주간평균 37.4달러(인더스트리뉴스 10/2, 일중 최고 42.9) 확인, 11~12월 주간값은 여전히 공개 기사 미확보.",
 "signal_value": 37.1,
 "avg3": 37.1,
 "trend": null,
@@ -1435,9 +1455,9 @@
 "transform": "yoy",
 "why": "한국 철강 판가의 기준.",
 "status": "보도 수집",
-"value": 3219.0,
+"value": 3200.0,
 "unit": "위안/톤",
-"asof": "2026-11-10",
+"asof": "2026-12-01",
 "main": "전국 열연 Q235B 4.75mm(위안/톤, Mysteel)",
 "basis": "전년비(%)",
 "series": [
@@ -1445,29 +1465,29 @@
 "상하이 열연 Q235B 3.5mm(위안/톤)",
 "열연 수출 FOB 톈진 SS400 3mm(달러/톤)"
 ],
-"news_updated": "2026-11-28",
-"next_release": "2026-12-04",
+"news_updated": "2026-12-04",
+"next_release": "2026-12-11",
 "news_src": [
+{
+"title": "今天热卷价格 (Mysteel)",
+"url": "https://m.mysteel.com/hot/44087.html",
+"date": "2026-12-01"
+},
+{
+"title": "SMM China Sheets & Plates Export Daily Review 20261203",
+"url": "https://news.metal.com/newscontent/IWGLEZDQM3F2E3OMFGZW6QMAT6IBYNIEMBDZKIY-smm-steel-china-sheets-plates-export-daily-review---20261203",
+"date": "2026-12-03"
+},
 {
 "title": "DAILY: China's steel market stays rangebound (Mysteel)",
 "url": "https://www.mysteel.net/analysis/5148354-daily-chinas-steel-market-stays-rangebound",
 "date": "2026-11-11"
-},
-{
-"title": "DAILY: China's steel market weakens amid cooling futures (Mysteel)",
-"url": "https://www.mysteel.net/analysis/5148149-daily-chinas-steel-market-weakens-amid-cooling-futures",
-"date": "2026-11-10"
-},
-{
-"title": "DAILY: China's steel prices edge higher but trading retreats (Mysteel)",
-"url": "https://www.mysteel.net/analysis/5147959-daily-chinas-steel-prices-edge-higher-but-trading-retreats",
-"date": "2026-11-09"
 }
 ],
-"note": "전국 열연 최신 11/10 3,219위안(Promisteel 인용 46주차(11/9~15) 전국평균 3,209, 전주비 -14). 전년비는 2025-11-18(3,321) 대비 근사치(-3.1%, 날짜 1주 차이). 11/11 이후 전국가는 Mysteel 유료벽으로 미확보. 냉연(CRC) 가격은 미확보. 상하이 열연 3,200(11/19, 3.5mm 규격이라 전국가와 직접 비교 불가), SHFE 열연선물 11/19 3,112.",
-"signal_value": -3.07,
-"avg3": -3.07,
-"trend": null,
+"note": "전국 열연 Q235B 4.75mm 12/1 3,200위안(보합), 11월 중순 3,170대에서 소폭 반등. SHFE 주력 12/1 3,198. 12/3 SMM 수출 성약가 479~484달러/톤. 전년비는 2025-11-18(3,321) 대비 근사(-3.6%). 12/2~3 전국가 미확보.",
+"signal_value": -3.64,
+"avg3": -3.35,
+"trend": "둔화",
 "sign_flip": false
 },
 {
@@ -1772,39 +1792,39 @@
 "transform": "mom",
 "why": "주택 경기 체감. 매수우위지수와 함께.",
 "status": "보도 수집",
-"value": 0.01,
+"value": -0.01,
 "unit": "%",
-"asof": "2026-11-23",
+"asof": "2026-11-30",
 "main": "서울 주간변동률(%)",
 "basis": "전월비(%)",
 "series": [
 "서울 주간변동률(%)",
 "전국 주간변동률(%)"
 ],
-"news_updated": "2026-11-28",
-"next_release": "2026-12-04",
+"news_updated": "2026-12-04",
+"next_release": "2026-12-10",
 "news_src": [
+{
+"title": "한국부동산원, 전국 아파트 매매 0.03%·전세 0.07% 상승…서울 매매는 하락 (국제뉴스)",
+"url": "https://www.gukjenews.com/news/articleView.html?idxno=3771816",
+"date": "2026-12-03"
+},
+{
+"title": "마용성까지 번진 '냉기'… 서울 아파트값 95주 만에 하락 (서울신문)",
+"url": "https://www.seoul.co.kr/news/economy/estate/2026/12/04/20261204002001",
+"date": "2026-12-04"
+},
 {
 "title": "강남發 하락세 번진 한강벨트…서울 집값 상승세 그치나 (파이낸셜뉴스)",
 "url": "https://www.fnnews.com/news/202611261028533642",
 "date": "2026-11-26"
-},
-{
-"title": "부동산원 주간동향…강남 이어 용산·동작 등 한강벨트 약세 확산 (코리안센터)",
-"url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1442080",
-"date": "2026-11-19"
-},
-{
-"title": "news.tf.co.kr 부동산원 11월 셋째주 (더팩트)",
-"url": "https://news.tf.co.kr/read/ogmeta/2390936.htm",
-"date": "2026-11-19"
 }
 ],
-"note": "날짜키는 부동산원 조사기준일(월요일), 발표는 목요일. 11월 4주(11/23 기준) 서울 +0.01%(94주 연속 상승이나 보합 근접), 전국 +0.05%. 2025-11-24 기준일은 발표기사(11/27)에 기준일 미기재로 통상 일정으로 추정. 2025-11-10 값은 2025-11-17 기사 전주값(서울 0.17, 전국 0.06). signal_basis는 주간 전주비(%) 수준값임. | 12/3 07시 회차: 12월 첫째 주 부동산원 주간동향은 12/3 오후 발표 예정이라 미반영.",
-"signal_value": 0.01,
-"avg3": 0.01,
-"trend": null,
-"sign_flip": false
+"note": "날짜키는 부동산원 조사기준일(월요일), 발표는 목요일. 11월 5주(11/30 기준) 서울 -0.01%로 95주 만에 하락 전환(전주 +0.01%), 전국 +0.03%, 수도권 +0.08%, 지방 -0.01%. 전세 전국 +0.07%·서울 +0.09%. 2025-11-24 기준일은 발표기사(11/27)에 기준일 미기재로 통상 일정으로 추정. 2025-11-10 값은 2025-11-17 기사 전주값(서울 0.17, 전국 0.06). signal_basis는 주간 전주비(%) 수준값임. | 12/3 07시 회차: 12월 첫째 주 부동산원 주간동향은 12/3 오후 발표 예정이라 미반영.",
+"signal_value": -0.01,
+"avg3": 0.0,
+"trend": "보합",
+"sign_flip": true
 },
 {
 "id": "cement_ppi",

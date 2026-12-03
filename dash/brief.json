@@ -1,120 +1,130 @@
 {
- "date": "2026-12-03",
- "session": "미국 12/2(수) 정규장 · 한국 12/2(수)",
- "headline": "엔비디아 ‘중국 유입 인정’ 증언 여파로 반도체 −2.6%, 돈은 헬스케어·유틸리티로 — 다우는 7일 연속 사상 최고, 나스닥 −0.45%",
- "lead": "12/2 미국장은 S&P500 −0.04%(7,401.27)로 보합, 나스닥 −0.45%(24,689.01), 다우 +0.63%(51,257.32·사상 최고)로 갈렸습니다. 황 CEO가 하원 비공개 증언에서 일부 칩의 중국 유입을 인정하고 의원들이 ‘고의적 외면’을 비판하자 엔비디아 −3.0%, 필라델피아 반도체지수 −2.59%로 3일 반등이 멈췄습니다. 10년물은 5.08%로 이틀째 올랐고 돈은 헬스케어(+1.65%)·유틸리티(+1.44%)로 옮겨 갔습니다. 전날 장 마감 뒤 워런 버핏 별세(96세)가 발표됐지만 버크셔 B주는 보합권에 머물렀고, 한국은 미국 약세 전 마감해 코스피 +1.22%(5,348.86)로 5일 연속 올랐습니다.",
+ "date": "2026-12-04",
+ "session": "미국 12/3(목) 정규장 · 한국 12/3(목)",
+ "headline": "황 청문회가 ‘최악’은 피하자 반도체 +3.9% 되돌림, 대신 NSA 양자 암호 경고에 비트코인 −14%·빅테크 약세 — 지수는 보합(S&P +0.06%)",
+ "lead": "12/3 미국장은 S&P500 +0.06%(7,405.98), 나스닥 +0.34%(24,773.02), 다우 −0.20%(51,156.87)로 보합권이었지만 속은 크게 움직였습니다. 젠슨 황 CEO가 상원 공개 청문회에서 밀수 사실은 인정하되 ‘알고 판 적 없다’는 입장을 지키자 전날 빠진 반도체가 되돌아(SOX +3.9%, AMD·마이크론 5%+), 엔비디아는 −0.8%로 낙폭을 줄였습니다. 반면 NSA의 양자내성 암호 전환 촉구로 비트코인이 장중 14% 급락했고 스트래티지·코인베이스가 무너졌으며, 사이버보안주는 13% 넘게 뛰었습니다. 실업수당 청구가 57년 만의 최저(18.1만)로 나오며 12/9 인상에 이어 1월 추가 인상 기대(70%+)가 커졌고, 유가는 미 재고 증가로 3% 내렸습니다. 한국은 미국장 전에 외국인 1.15조 순매수로 코스피 +3.17%(5,518.27), 6일 연속 올랐습니다.",
  "moves": [
   {
    "name": "S&P500",
-   "chg": "−0.04%",
-   "note": "7,401.27 · RSI 49.2 · 4일 연속 상승 멈춤"
+   "chg": "+0.06%",
+   "note": "7,405.98 · RSI 49.5 · 예상이익 대비 약 17배(2023년 이후 최저, 로이터)"
   },
   {
-   "name": "나스닥 종합 / 나스닥100",
-   "chg": "−0.45% / −0.57%",
-   "note": "24,689.01 · 기술 업종(XLK) 약세"
+   "name": "나스닥 종합",
+   "chg": "+0.34%",
+   "note": "24,773.02 · 애플 −1.2%·마이크로소프트 −2%·메타 −2.9%가 상단을 막음"
   },
   {
    "name": "다우",
-   "chg": "+0.63%",
-   "note": "51,257.32 · 사상 최고 · 7일 연속↑(2025년 5월 이후 최장)"
+   "chg": "−0.20%",
+   "note": "51,156.87 · 7일 연속 상승 멈춤"
   },
   {
    "name": "필라델피아 반도체(SOX)",
-   "chg": "−2.59%",
-   "note": "RSI 46.7 · 엔비디아 −3.0%(151.72달러), 알파벳 −2.78%, TSMC −2.04%, 마이크론 −1.65%, AMD −1.28%"
+   "chg": "+3.9%",
+   "note": "RSI 50.3 · AMD·마이크론 5%+, 인텔 약 +4%, 엔비디아 −0.8%(150.57달러)"
   },
   {
    "name": "VIX",
-   "chg": "약 −4.6%",
-   "note": "18.38 · VIX/VIX3M 0.91 콘탱고 · VIX9D/VIX 0.97(전일 역전 해소)"
+   "chg": "+0.4%",
+   "note": "18.46 · VIX/VIX3M 0.91 콘탱고 · VIX9D/VIX 0.97"
   },
   {
    "name": "미 10년물",
-   "chg": "+3bp 안팎",
-   "note": "5.08% · 이틀 연속↑"
+   "chg": "+1~2bp",
+   "note": "5.05~5.08%권(로이터 ‘곡선 전반 1~2bp↑’) · 실질 10년 2.88%(12/1)"
   },
   {
    "name": "WTI / 브렌트",
-   "chg": "+0.67% / +0.57%",
-   "note": "86.99달러 / 95.33달러 · 장중 브렌트 96.20달러(이란 ‘추가 피격’ 주장)"
+   "chg": "−3.02% / −2.51%",
+   "note": "84.36달러 / 92.94달러 · 미 원유재고 +330만 배럴"
   },
   {
-   "name": "버크셔 B",
-   "chg": "보합권",
-   "note": "장전 약 −0.7% → 낮 12:46 573.36달러(전일 573.72) · 장중 저점 567.13달러"
+   "name": "비트코인",
+   "chg": "장중 최대 −14%",
+   "note": "5만800달러 밑, 2년 만 최저 · 12시간 청산 27.7억 달러"
   },
   {
    "name": "코스피",
-   "chg": "+1.22%",
-   "note": "5,348.86 · 5일 연속↑ · 외국인 약 9,540억 순매수(하이닉스 3,613억·삼성 2,414억) · 코스닥 +0.07%"
+   "chg": "+3.17%",
+   "note": "5,518.27 · 6일 연속↑ · 외국인 1조1,501억 순매수 · 하이닉스 +3.56%·삼성 +2.81% · 코스닥 +3.27%"
   }
  ],
- "movers": "약세: 엔비디아 −3.00%, 알파벳 −2.78%, TSMC −2.04%, SK하이닉스 ADR −1.94%, 마이크론 −1.65%, 아스테라랩스 −8.3%, 넷앱 −6.78%(가이던스 상향에도), 몽고DB −19.38%(매출 +24%·전망 상향에도), 메이시스 −15.4%(연말 전망) · 강세: 아젠엑스 +16.1%(3상 결과), 깃랩 +12.9%(사상 최대 수주), 암젠 +3.38%, 마이크로소프트 +0.23% · 마벨 +0.16%(사상 최대 매출에도 루멘텀 인수 희석 우려로 목표가 하향) · 장후: 세일즈포스·스노우플레이크 실적",
+ "movers": "오름: 팔로알토·크라우드스트라이크·지스케일러 각 13%+(빅테크 공동 ‘양자내성 암호’ 촉구), 퀀티뉴엄 +27.6%·아이온큐 +20.3%(양자), 바이오젠 +19%(루푸스 신약 3상 성공), AMD·마이크론 5%+, 앤트로픽 장중 최대 +10%(상장 후 최고). 내림: 스트래티지 −15%+, 코인베이스 약 −10%, 서클 약 −8%, 세일즈포스 약 −5%(4분기 가이던스 하회), 메타 −2.9%, 마이크로소프트 −2%, 애플 −1.2%, 엔비디아 −0.8%.",
  "drivers": [
   {
    "rank": 1,
    "weight": "핵심",
-   "title": "엔비디아 규제 리스크 재점화 — ‘일부 칩 중국 유입’ 인정, 의원들 ‘고의적 외면’",
-   "detail": "황 CEO는 12/1 하원 외교위·중국특위 비공개 조사에서 약 12시간 증언하며 일부 칩이 중국으로 흘러간 사실을 인정했습니다. 마스트 의원이 국가안보에 대한 ‘willful blindness’라고 비판하자 엔비디아는 장전부터 −2.6%였고 −3.0%로 마감했습니다. 전날 반등의 근거(‘수출통제 준수’ 서면 증언)가 하루 만에 약해진 셈이고, 12/3 상원 은행위 공개 청문회가 남아 있습니다.",
-   "path": "규제 꼬리위험 재부각 → 엔비디아 매도 → 알파벳·TSMC·마이크론 동반 하락 → SOX −2.59%",
-   "src": "Yahoo Finance(Investing.com)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-fall-premarket-lawmakers-120122048.html",
+   "title": "황 상원 청문회 — ‘밀수는 인정, 고의는 부인’에 반도체 안도 되돌림",
+   "detail": "상원 은행위 공개 청문회에서 황 CEO는 “칩이 들어간 컴퓨터가 밀수되고 있다”고 인정하고, 중국 우회를 알면서 판 적은 없다는 서면 입장을 유지했습니다. 새 최고준법책임자·수출통제 감독위원회 신설도 약속했습니다. 전날 하원 비공개 증언 보도로 빠졌던 반도체가 ‘더 나쁜 새 사실은 없다’에 반응해 SOX +3.9%로 되돌렸고, 엔비디아만 장중 −3%에서 −0.8%로 약세를 남겼습니다.",
+   "path": "최악 시나리오(새 위반 사실) 해소 → 전날 동반 매도된 AMD·마이크론·인텔 되사기 → SOX +3.9%, 리스크는 엔비디아 개별로 축소",
+   "src": "Reuters(FMT) / Yahoo Finance 라이브",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo",
    "check": "원문"
   },
   {
    "rank": 2,
    "weight": "핵심",
-   "title": "금리 5.08% + 방어주 이동 — 다우 사상 최고, 기술주는 뒤처짐",
-   "detail": "10년물이 이틀째 올라 5.08%가 되자 돈이 헬스케어(XLV +1.65%)·유틸리티(XLU +1.44%)로 옮겨 다우가 7일 연속 올랐습니다. 반도체 3일 반등(약 +10%) 뒤라 차익 실현도 겹쳤습니다.",
-   "path": "장기금리↑ → 고PER 기술주 할인율 부담 → 반도체 차익 실현 → 방어 업종·우량 대형주로 회전",
-   "src": "Finexus / 서울경제(영문)",
-   "url": "https://api.finexus.net/api/news/earnings/131843/html",
+   "title": "NSA ‘양자내성 암호’ 촉구 → 비트코인 −14%, 사이버보안 +13%",
+   "detail": "NSA가 AI 발전으로 기존 암호가 약해질 수 있다며 양자내성 암호 전환을 촉구했고, 애플·마이크로소프트·OpenAI·앤트로픽 등이 지지했습니다. 비트코인은 장중 최대 14% 빠져 5만800달러 밑(2년 만 최저)으로 내려갔고 12시간 동안 27.7억 달러가 청산됐습니다. 같은 테마로 보안·양자주는 급등했습니다.",
+   "path": "암호 해독 위험 부각 → 크립토 투매·레버리지 청산 → 스트래티지·코인베이스·로빈후드 급락 / 보안 투자 수요 기대 → 사이버보안·양자주 급등",
+   "src": "Bloomberg(FMT 전재)",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/04/bitcoin-slumps-14-as-ai-encryption-concerns-rattle-crypto",
    "check": "원문"
   },
   {
    "rank": 3,
    "weight": "배경",
-   "title": "‘좋은 실적에도 하락’ — 마벨·몽고DB·넷앱",
-   "detail": "마벨은 사상 최대 매출·전망 상향에도 루멘텀 주식 인수 희석 우려로 제프리스(450→250달러)·파이퍼샌들러(245달러)가 목표가를 내렸고 +0.16%에 그쳤습니다. 몽고DB는 매출 +24%·전망 상향에도 −19.4%, 넷앱도 가이던스 상향 뒤 −6.8%였습니다.",
-   "path": "금리 5%대 → 기대 이상의 ‘큰’ 서프라이즈만 보상 → 기대 수준 실적은 멀티플 축소로 반응",
-   "src": "Motley Fool / StockTitan",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/",
-   "check": "원문"
+   "title": "고용 과열 신호 — 실업수당 18.1만(1969년 이후 최저), 1월 추가 인상 확률 70%+",
+   "detail": "신규 청구가 예상(19.5만)을 크게 밑돌고 서비스업 활동도 빨라졌습니다. 다음 주 0.25%p 인상은 대부분 반영됐고 1월 추가 인상 확률이 70%를 넘었습니다(CME 페드워치, 로이터). 다만 추수감사절 계절조정 왜곡 가능성이 지적됐습니다.",
+   "path": "고용 강세 → 인상 경로 연장 기대 → 10년물 5%대 유지 → 플랫폼 빅테크(애플·MS·메타) 멀티플 압박",
+   "src": "Startup Fortune(로이터 인용) / Reuters",
+   "url": "https://startupfortune.com/us-jobless-claims-fall-to-181000-a-57-year-low-a-week-before-the-feds-december-9-meeting/",
+   "check": "보도"
   },
   {
    "rank": 4,
    "weight": "배경",
-   "title": "버핏 별세 — 시장 충격은 제한적",
-   "detail": "버크셔는 12/1 장 마감 후 버핏이 96세로 평온하게 별세했다고 발표했습니다. B주는 장전 약 −0.7%에서 낮 기준 보합권(573.36달러)으로 회복했습니다. 이미 9월 회장직을 내려놓고 에이블 CEO 체제가 자리 잡아, 2017년 본인 예상(‘주가는 오를 것’)과 달리 소폭 약세에 그쳤습니다.",
-   "path": "경영 승계 완료 → 키맨 리스크 선반영 → 단기 심리 영향만, 지수 영향 미미",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/",
+   "title": "칩 수출통제 3법안, 상원 NDAA 수정안으로 묶여 대기",
+   "detail": "첨단 AI 칩 수출 전 의회 통보·30일 검토(AI Overwatch Act), 반도체 장비 판매 제한(MATCH Act), 수출 칩 위치추적(Chip Security Act)을 묶은 수정안이 상원 국방수권법에 붙었습니다. 백악관은 공개 지지를 하지 않아 연말 처리 여부는 불확실합니다.",
+   "path": "통과 시 엔비디아 중국 매출·장비주(장비 판매 제한) 할인 요인 → 현재는 ‘대기 중 꼬리위험’",
+   "src": "The Washington Sun",
+   "url": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia",
    "check": "원문"
   },
   {
    "rank": 5,
    "weight": "배경",
-   "title": "호르무즈 ‘추가 피격’ 주장 vs 미국 원유 재고 증가",
-   "detail": "이란 혁명수비대가 유조선 2척이 더 기뢰에 맞았다(누적 5척)고 주장해 브렌트가 장중 96.20달러까지 갔지만, EIA 미국 원유 재고가 330만 배럴 늘어(예상 약 36만 배럴) 상승폭은 +0.57%(95.33달러)로 줄었습니다. 피격 주장은 독립 확인되지 않았습니다.",
-   "path": "공급 불안(주장) ↔ 재고 증가(확인) → 유가 소폭↑ → 기대인플레 통해 금리 상승 압력 유지",
-   "src": "FinanceFeeds",
-   "url": "https://financefeeds.com/oil-price-today-brent-near-96-after-iran-claims-hormuz-tanker-mine-strikes/",
+   "title": "‘좋은 실적·약한 가이던스’ 소프트웨어 — 세일즈포스 −5%",
+   "detail": "3분기 EPS 4.14달러로 예상을 크게 넘었지만 4분기 EPS 가이던스(3.39~3.41달러)가 예상(3.55달러)에 못 미쳐 약 5% 내렸습니다. 스노우플레이크는 매출 호조·마이크로소프트 계약 확대로 강세였다고 전해졌습니다.",
+   "path": "가이던스 하향 → 소프트웨어 기대치 재조정 → 종목별 차별화",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html",
    "check": "원문"
   },
   {
    "rank": 6,
    "weight": "배경",
-   "title": "한국: 외국인 반도체 매수 + 증안펀드 1차 납입 완료",
-   "detail": "외국인이 하이닉스·삼성 중심으로 약 9,540억 원을 사 코스피가 5일 연속 올랐습니다. 증안펀드는 약정의 10%(약 1조760억 원) 납입을 마쳤지만 실제 매수는 투자관리위원회 결정 사항이며 아직 없습니다. 한국 장은 미국 반도체 약세 전에 끝나 오늘 그 영향을 받습니다.",
-   "path": "미국 반도체 3일 반등·수출 호조 → 외국인 순매수 → 코스피↑ / 12/2 밤 SOX −2.6%는 12/3 장에 반영",
-   "src": "비즈니스코리아 / 파이낸셜뉴스",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282741",
+   "title": "유가 −3% — ‘주장’보다 ‘재고’",
+   "detail": "이란 국영매체의 사우디 시설 공격 주장은 확인되지 않았고, 미 원유재고가 2주 연속 늘며(11/27 주간 +330만 배럴) WTI 84.36달러, 브렌트 92.94달러로 내렸습니다. 에너지 업종 −1.2%(로이터).",
+   "path": "재고 증가 → 유가 하락 → 에너지주 약세, 물가 기대 소폭 완화",
+   "src": "Rigzone(블룸버그)",
+   "url": "https://www.rigzone.com/news/oil_falls_as_traders_take_profits-03-dec-2026-185235-article",
+   "check": "원문"
+  },
+  {
+   "rank": 7,
+   "weight": "배경",
+   "title": "한국: 외국인 6일째 반도체 매수, 코스피 5,500 회복",
+   "detail": "미국장 전(12/3 낮) 마감한 코스피는 외국인 1조1,501억·기관 7,653억 순매수로 +3.17%였습니다. 외국인은 직전 5거래일 6조7,484억 원을 순매수했고 그중 하이닉스 3조2,157억·삼성전자 2조4,201억이었습니다(한경 12/3). 증안펀드는 납입만 끝났고 실제 매수는 아직 없습니다.",
+   "path": "외국인 반도체 재매수 → 삼성 20만원·하이닉스 133만원 회복 → 지수 6일 연속↑",
+   "src": "비즈니스코리아 / 한국경제",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282853",
    "check": "원문"
   }
  ],
- "rates_note": "정책(규제) + 금리발 기술주 조정, 신용발은 아님. 근거: 10년물이 5.08%로 이틀째 오른 날 나스닥(−0.45%)·나스닥100(−0.57%)은 내리고 다우(+0.63%)는 사상 최고였으며, 방어 업종(헬스케어 +1.65%·유틸리티 +1.44%)이 강했습니다 — 전형적인 ‘금리 상승기 방어주 회전’입니다. 하락의 직접 계기는 엔비디아 증언(정책 리스크)이었고 반도체 안에서만 −2.6%로 집중됐습니다. 10년 실질금리 2.78%(11/30, 1년 백분위 90%)·12/9 인상이 사실상 기정사실이라 멀티플 확장 여지는 좁습니다. HY 스프레드 360bp(11/30, 1주 −3bp, 1년 백분위 98%)는 높은 수준이지만 더 벌어지지 않고, HYG/IEF 1개월 −1.1%로 신용 경색 신호는 없습니다.",
- "dash_read": "CNN 공포탐욕은 12/1·12/2 마감값 미확보(CNN API 직접 조회 10회 모두 권한 대기로 차단) — 표시값은 11/30 마감 29(공포)이고 하위 7개는 11/27 값입니다(모멘텀 8.2·풋콜 19·정크본드 19.2·안전자산 19.4가 극단적 공포, 변동성 50 중립). VIX 18.38로 이틀 연속 20 아래, VIX/VIX3M 0.91 콘탱고, 전일 근소 역전이던 VIX9D/VIX도 0.97로 정상화됐습니다. 다만 SKEW 152.8(꼬리위험 프리미엄 높음)로 청문회·고용·FOMC 대비 외가격 풋 수요는 남아 있습니다. MOVE 89.4 평온. 11/20 VIX 고점 35.9 이후 30 아래 7거래일째, 과매도(RSI<30) 종목 0개 — RSI 최저도 엔비디아 39.7입니다.",
+ "rates_note": "금리발 ‘대형 플랫폼’ 멀티플 압박 + 정책·테마발 업종 회전, 신용발은 아님. 근거: 10년물은 5.05~5.08%권에서 1~2bp 더 올랐고(로이터), 10년 실질금리는 2.88%(12/1, 1년 백분위 상위권 경보)로 높습니다. 나스닥(+0.34%)이 다우(−0.20%)를 이겼지만 그 힘은 반도체 되돌림이었고, 금리에 민감한 대형 플랫폼(애플·MS·메타)은 1~3% 내렸습니다. 실업수당 57년 최저로 1월 추가 인상 기대가 70%를 넘어 ‘인상이 한 번으로 끝나지 않을 수 있다’는 점이 멀티플 상단을 누르는 구조입니다. HY 스프레드 351bp(12/1, 1주 −21bp)로 좁혀지는 중이고 HYG/IEF 1개월 −1.2%로 신용 경색 신호는 없습니다.",
+ "dash_read": "CNN 공포탐욕 47(중립)으로 하루 만에 32→47, 15포인트 뛰었습니다(1주 전 21, 1개월 전 24). 하위지표는 엇갈립니다 — 모멘텀 13(극단적 공포)·주가강도 31·정크본드 31(공포)은 아직 바닥권인데, 풋/콜 68(탐욕)·안전자산 84(극단적 탐욕)가 지수를 끌어올렸습니다. 즉 ‘가격 회복’보다 ‘헤지 풀기·주식 선호’가 먼저 온 반등입니다. VIX 18.46, VIX/VIX3M 0.91 콘탱고, VIX9D/VIX 0.97 정상. SKEW 155.1(높음)로 꼬리위험 보험 수요는 여전하고 MOVE 92.7 평온. 과매도(RSI<30) 0개, RSI 최저도 엔비디아 39.2입니다. 11/20 VIX 35.9 고점 이후 30 아래 8거래일째입니다.",
  "lessons": [
   {
    "name": "워런 버핏",
@@ -126,6 +136,14 @@
   },
   {
    "name": "스탠리 드러켄밀러",
+   "when": "2026년 11월·AI 투매 직전과 직후",
+   "what": "11월 TomorrowX 행사에서 향후 12개월 시장이 기억나는 어느 때보다 불분명하다며, 연초 포트폴리오는 거의 남아 있지 않고 주식은 순롱도 순숏도 아니라고 밝혔습니다. 명확성이 없을 때는 쉬기도 한다고 했습니다.",
+   "lesson": "‘모르겠다’도 하나의 포지션입니다. 확신이 없으면 비중을 줄이고 기다리는 것이 고수의 방식이고, 반등이 왔다고 확신이 생긴 것은 아닙니다.",
+   "src": "Wisevoter(RealClearPolitics 영상 인용)",
+   "url": "https://wisevoter.com/world/us/2026/12/01/druckenmiller-least-market-clarity-next-12-months"
+  },
+  {
+   "name": "스탠리 드러켄밀러",
    "when": "2000년 3월·닷컴 버블 정점",
    "what": "1월에 PER 100배 넘던 기술주를 팔았다가, 랠리를 못 견디고 3월에 약 60억 달러어치를 다시 사들여 6주 만에 약 30억 달러를 잃었습니다. 본인은 “I think I missed the top by an hour”라고 회고했습니다.",
    "lesson": "고수도 오래 오른 장의 마지막 급등에 감정적으로 올라탑니다. 놓친 랠리를 쫓는 매수가 가장 비싸다는 교훈입니다.",
@@ -134,19 +152,19 @@
   },
   {
    "name": "하워드 막스",
-   "when": "2026년 11월·AI 불확실성 정점",
-   "what": "메모 「A Layman Thinks About AI」에서 AI의 방향성은 비교적 예측 가능하지만 투자 성과의 예측 가능성은 10점 중 2점 수준이라고 평가했습니다. 그래도 불확실하다는 이유만으로 외면할 필요는 없다고 썼습니다.",
-   "lesson": "‘기술이 이긴다’와 ‘내가 산 가격에서 돈을 번다’를 따로 점수 매기면, 반등장의 흥분에도 비중을 감당 가능한 크기로 유지할 수 있습니다.",
-   "src": "Oaktree Capital(원문 메모)",
-   "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai"
-  },
-  {
-   "name": "하워드 막스",
    "when": "2000년 1월·기술주 광풍",
    "what": "메모 「bubble.com」에서 인터넷·통신 기술이 세상을 바꿀 수 있어도 투자자는 지나치게 비싸게 산다고 경고했습니다. “Eventually, though, valuation has to matter.”",
    "lesson": "기술이 진짜라는 것과 주가가 싸다는 것은 별개입니다. AI의 성공 여부와 지금 가격의 적정성을 분리해서 봐야 합니다.",
    "src": "Oaktree Capital(원문 메모)",
    "url": "https://www.oaktreecapital.com/docs/default-source/memos/2000-01-02-bubble.pdf"
+  },
+  {
+   "name": "하워드 막스",
+   "when": "2026년 11월·AI 불확실성 정점",
+   "what": "메모 「A Layman Thinks About AI」에서 AI의 방향성은 비교적 예측 가능하지만 투자 성과의 예측 가능성은 10점 중 2점 수준이라고 평가했습니다. 그래도 불확실하다는 이유만으로 외면할 필요는 없다고 썼습니다.",
+   "lesson": "‘기술이 이긴다’와 ‘내가 산 가격에서 돈을 번다’를 따로 점수 매기면, 반등장의 흥분에도 비중을 감당 가능한 크기로 유지할 수 있습니다.",
+   "src": "Oaktree Capital(원문 메모)",
+   "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai"
   },
   {
    "name": "빌 애크먼",
@@ -158,17 +176,17 @@
   }
  ],
  "habits": [
-  "규제 뉴스는 ‘서면(준비된 답)’과 ‘질의응답(새 사실)’을 나눠 본다 — 이번엔 비공개 질의에서 ‘중국 유입 인정’이 나왔다",
-  "금리가 오르는 날 다우는 오르고 나스닥이 내리면 ‘방어주 회전’ — 내 관심 종목이 어느 쪽에 속하는지 먼저 확인한다",
-  "‘좋은 실적인데 왜 빠지지?’는 기대치·희석(인수 대금 주식 발행)·금리 세 가지로 점검한다",
-  "유가 뉴스는 주장(이란 발표)과 확인(EIA 재고)을 같이 놓고 본다",
-  "대가의 부고에선 그의 ‘원칙’만 남긴다 — 버핏의 원칙은 ‘이해하는 것만, 안전마진을 두고, 오래’였다"
+  "청문회·규제 뉴스는 ‘새 사실이 나왔나’만 본다 — 새 사실이 없으면 전날 동반 매도된 종목부터 되돌아온다",
+  "공포탐욕이 하루에 15포인트 뛰면 하위지표를 연다 — 가격(모멘텀·강도)이 아니라 옵션·안전자산이 끌어올린 반등은 아직 초입이다",
+  "‘AI가 X를 깬다’는 테마는 피해자(크립토)와 수혜자(보안·양자)를 짝으로 본다",
+  "고용이 너무 좋으면 주식엔 나쁜 뉴스가 될 수 있다 — 실업수당 최저 = 추가 인상 기대 = 플랫폼 빅테크 멀티플 압박",
+  "유가는 주장(이란 발표)보다 숫자(EIA 재고)를 먼저 본다"
  ],
  "f13": [
   {
    "name": "스탠리 드러켄밀러 (듀케인)",
    "period": "2026년 3분기 13F",
-   "facts": "TSMC를 94.5% 줄여 비중 0.36%(−6.1%p)로 사실상 정리했고, ST마이크로(유럽 반도체)도 47.9% 줄였으며 알파벳·유나이티드항공은 전량 매도했습니다. 반대로 시게이트(대용량 HDD 저장장치 회사)를 180% 늘려 비중 7.6%(+4.9%p), 유니티(게임엔진·광고 소프트웨어)를 435% 늘려 3.9%로 키웠습니다.",
+   "facts": "TSMC를 94.5% 줄여 비중 0.36%(−6.1%p)로 사실상 정리했고, ST마이크로(유럽 반도체)도 47.9% 줄였으며 알파벳·유나이티드항공은 전량 매도했습니다. 반대로 시게이트(대용량 HDD 저장장치 회사)를 180% 늘려 비중 7.6%(+4.9%p), 유니티(게임엔진·광고 소프트웨어)를 435% 늘려 3.9%로 키웠습니다. 12/3 추가 보도: 아마존을 54만1,600주→77만2,600주로 43% 늘려 3대 보유로 키웠고, 스페이스X(SPCX) A주 20만2,125주(3,050만 달러)를 새로 샀습니다.",
    "why_official": "9월 비공개 행사에서 AI 투자를 6개월 전의 약 20% 수준으로 줄였다고 말한 것으로 전해졌고, 11/17 TomorrowX 콘퍼런스에서는 구리 공매도·주식 순노출 최소화와 함께 ‘AI 인프라보다 활용 사례를 찾는다’고 밝혔습니다(보도).",
    "my_read": "반도체 제조(TSMC·ST)는 줄이고 저장장치(시게이트)·소프트웨어(유니티)를 남긴 건 본인 말대로 ‘인프라 → 활용’ 이동과 맞습니다(추정). 구리 공매도와 2027년 하반기 경기 우려를 보면, 이번 조정을 단순 AI 밸류 문제가 아니라 금리·경기 사이클 문제로 보는 것으로 읽힙니다(추정). 13F는 9월 말 사진이라 이미 바뀌었을 수 있습니다(추정).",
    "check": "공시 집계(f13_changes) + 보도",
@@ -228,86 +246,81 @@
  ],
  "watch": [
   {
-   "when": "12/3(목) 미국 · 한국 12/4 새벽",
-   "what": "젠슨 황 상원 은행위 공개 청문회",
-   "why": "하원 비공개 증언에서 나온 ‘중국 유입 인정’이 공개 질의에서 커지는지가 반도체 방향을 정합니다."
-  },
-  {
-   "when": "12/3(목) 미국 10:00 · 한국 12/4 00:00",
-   "what": "11월 ISM 서비스업 PMI",
-   "why": "제조업(55.4)에 이어 서비스도 강하면 10년물 5%대 고착·인상 기대가 굳어집니다."
-  },
-  {
-   "when": "12/2 장후 · 12/3 반영",
-   "what": "세일즈포스·스노우플레이크 실적 반응",
-   "why": "‘좋은 실적에도 하락’ 흐름이 소프트웨어까지 이어지는지 봅니다."
-  },
-  {
    "when": "12/4(금) 미국 08:30 · 한국 22:30",
-   "what": "11월 고용보고서",
-   "why": "ADP +7.6만에 이어 공식 고용이 12/9 인상 이후 추가 인상 기대를 가를 마지막 큰 지표입니다."
+   "what": "11월 고용보고서(예상 +9만·실업률 4.1%)",
+   "why": "실업수당 57년 최저 다음이라 강하게 나오면 1월 추가 인상 확률이 더 오르고 10년물 5%대가 굳습니다."
   },
   {
-   "when": "12월 첫째 주 · 중동",
-   "what": "호르무즈 기뢰 피격 주장(누적 5척) 확인 여부",
-   "why": "독립 확인되면 브렌트 100달러 시험, 아니면 재고 증가로 되밀림 — 물가·금리 경로가 갈립니다."
-  },
-  {
-   "when": "12월 초 한국",
-   "what": "증안펀드 증액 규모·첫 매수 여부",
-   "why": "납입(약 1.08조)까지 왔고 매수는 ‘최후 수단’으로 거론 — 상승장에선 투입보다 증액 발표가 재료입니다."
+   "when": "12/4(금) 미국 13:00 · 한국 12/5 03:00",
+   "what": "베이커휴즈 시추기 수 · 12/4 SCFI",
+   "why": "원유 시추기(직전 470기)와 컨테이너 운임이 산업 탭 보도 지표 다음 갱신 값입니다."
   },
   {
    "when": "12/8~9 FOMC(한국 12/10 새벽)",
-   "what": "연준 금리 결정",
-   "why": "25bp 인상은 기정사실, 워시 의장의 추가 인상 시사 여부가 기술주 멀티플을 좌우합니다."
+   "what": "연준 금리 결정·점도표",
+   "why": "25bp 인상은 기정사실 — 1월 추가 인상을 시사하는지가 대형 기술주 멀티플을 좌우합니다."
+  },
+  {
+   "when": "12월 중 · 미 상원",
+   "what": "NDAA 칩 수출통제 수정안 표결 여부",
+   "why": "장비 판매 제한(MATCH Act)까지 묶여 있어 통과 시 엔비디아·장비주·한국 소부장에 동시 부담입니다."
+  },
+  {
+   "when": "12월 초(통상 첫째 주) · SIA",
+   "what": "10월 세계 반도체 매출",
+   "why": "9월 3개월 평균 1,726억 달러(+146.8%) — 투매 이후에도 수요 숫자가 꺾이지 않는지 확인합니다."
+  },
+  {
+   "when": "12/11(목) 한국",
+   "what": "12월 1~10일 수출 속보",
+   "why": "11월 1~10일 +111.9%(반도체 +331%) 이후 속도가 유지되는지가 외국인 반도체 매수의 근거입니다."
+  },
+  {
+   "when": "12월 초 한국",
+   "what": "증안펀드 증액 규모 발표",
+   "why": "20조+ 논의 중 — 지수가 이미 반등해 매수 집행보다 규모 발표 자체가 심리 재료입니다."
   }
  ],
  "sources": [
   {
-   "title": "Nvidia Falls 3% on Jensen Huang Hearing; Dow Rises for 7th Day",
-   "src": "서울경제(영문)",
-   "url": "https://en.sedaily.com/world/2026/12/03/nvidia-falls-3-percent-on-jensen-huang-hearing-dow-rises"
+   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+   "src": "Reuters(FMT 전재)",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
   },
   {
-   "title": "Nvidia shares fall premarket as lawmakers accuse Huang of willful blindness",
-   "src": "Yahoo Finance(Investing.com)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-fall-premarket-lawmakers-120122048.html"
+   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
   },
   {
-   "title": "Dow Defies Tech Slump as Defensive Rotation Accelerates",
-   "src": "Finexus",
-   "url": "https://api.finexus.net/api/news/earnings/131843/html"
+   "title": "Bitcoin slumps 14% as AI, encryption concerns rattle crypto",
+   "src": "Bloomberg(FMT 전재)",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/04/bitcoin-slumps-14-as-ai-encryption-concerns-rattle-crypto"
   },
   {
-   "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/"
+   "title": "US jobless claims fall to 181,000, a 57-year low",
+   "src": "Startup Fortune",
+   "url": "https://startupfortune.com/us-jobless-claims-fall-to-181000-a-57-year-low-a-week-before-the-feds-december-9-meeting/"
   },
   {
-   "title": "Stock Market Today Live, December 2, 2026",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+   "title": "Oil Falls as Traders Take Profits",
+   "src": "Rigzone(Bloomberg)",
+   "url": "https://www.rigzone.com/news/oil_falls_as_traders_take_profits-03-dec-2026-185235-article"
   },
   {
-   "title": "Warren Buffett was wrong about what his stock would do when he died",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/"
+   "title": "Lawmakers Look for Trump’s Approval to Move on Stricter AI Chip Export Controls",
+   "src": "The Washington Sun",
+   "url": "https://www.washingtonsun.com/congress/senate-export-controls-ai-chips-bill-trump-huang-nvidia"
   },
   {
-   "title": "Oil Price Today: Brent Near $96 After Iran Claims Hormuz Tanker Mine Strikes",
-   "src": "FinanceFeeds",
-   "url": "https://financefeeds.com/oil-price-today-brent-near-96-after-iran-claims-hormuz-tanker-mine-strikes/"
-  },
-  {
-   "title": "[마감 시황] 외국인 '사자' 행렬에 코스피 5,340선 안착",
+   "title": "[마감 시황] 코스피 6거래일 연속 상승…5,500선 안착",
    "src": "비즈니스코리아",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282741"
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282853"
   },
   {
-   "title": "금융권, 증안펀드 약정액 10% 납입…실탄 1조 확보",
-   "src": "파이낸셜뉴스",
-   "url": "https://www.fnnews.com/news/202612021824353798"
+   "title": "CNN Fear & Greed graphdata",
+   "src": "CNN",
+   "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata/2026-11-24"
   }
  ]
 }

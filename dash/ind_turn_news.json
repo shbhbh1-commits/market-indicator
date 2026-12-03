@@ -70,6 +70,13 @@
  ],
  "build_unsold": [
   {
+   "date": "2026-12-04",
+   "title": "마용성까지 번진 '냉기'… 서울 아파트값 95주 만에 하락",
+   "src": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/estate/2026/12/04/20261204002001",
+   "point": "부동산원 11월 5주(11/30 기준) 서울 아파트 매매 -0.01%로 95주 만에 하락 전환, 전국은 +0.03%(수도권 +0.08%·지방 -0.01%)."
+  },
+  {
    "date": "2026-11-30",
    "title": "서울 아파트 매매 1년 새 62% 급감…지방 미분양 다시 5만호대",
    "src": "파이낸셜뉴스(국토교통부 발표)",
@@ -82,13 +89,6 @@
    "src": "데일리안",
    "url": "https://www.dailian.co.kr/news/view/1721004/10%EC%9B%94-%EC%88%98%EB%8F%84%EA%B6%8C-%EC%A3%BC%ED%83%9D-%EC%B0%A9%EA%B3%B5-50-%EB%9B%B0%EC%97%88%EB%8B%A4-2026",
    "point": "10월 말 수도권 미분양은 17,190호로 4.8% 줄었지만 지방은 50,222호로 4.9% 늘었다."
-  },
-  {
-   "date": "2026-11-30",
-   "title": "지방 미분양 5만가구 넘어…입주 물량은 27% 감소",
-   "src": "한국경제(국토교통부 발표)",
-   "url": "https://www.hankyung.com/article/202611307861i",
-   "point": "10월 말 지방 미분양은 50,222호로 4.9% 늘었고, 준공 후 미분양은 지방 22,868호(-199호)·수도권 4,677호(+4.4%)였다."
   }
  ],
  "consumer": [
@@ -158,6 +158,22 @@
    "src": "아주경제",
    "url": "https://www.ajunews.com/view/20261130075904519",
    "point": "10월 전산업생산은 2.1%, 소매판매는 4.2%, 설비투자는 0.9% 줄어 6개월 만에 생산·소비·투자가 동반 감소했다."
+  }
+ ],
+ "gas_coal": [
+  {
+   "date": "2026-12-03",
+   "title": "European gas price falls 4.5% as LNG cargoes turn toward Europe",
+   "src": "PiQ Markets(AI 생성 기사)",
+   "url": "https://piqmarkets.com/story/european-gas-price-falls-4-5-as-lng-cargoes-turn-toward-europe",
+   "point": "TTF 근월물이 12/3 오전 4.46% 내린 83유로/MWh(1년 전 약 30유로)였고, 호르무즈에서 LNG선 피격(UKMTO) 속에도 미국산 현물 LNG가 유럽으로 몰리고 있습니다."
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Energy Market Report - 02 December 2026",
+   "src": "Prestige Business Energy",
+   "url": "https://www.prestigebusiness.energy/marketreports/energy-market-update02-dec2026",
+   "point": "12/1 헨리허브 1월물 약 3% 오른 3.48달러/MMBtu, JKM 25.75달러(주간 −10%+), API2 석탄 2027년물 132.94달러 보합, EU 저장률 64.49%."
   }
  ]
 }
