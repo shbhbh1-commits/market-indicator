@@ -50,7 +50,7 @@ if KEY:
             for r in rows:
                 m=re.sub(r'\D','',r['priodTitle'])[:6]
                 if len(m)!=6 or not r['sggNm']: continue
-                try: old[f"{m}|{r['sggNm']}"]=round(float(str(r['expUsdAmt'] or 0).replace(',',''))/1000,1)  # 천달러
+                try: old[f"{m}|{r['sggNm']}"]=round(float(str(r['expUsdAmt'] or 0).replace(',','')),1)  # API 단위 = 천 달러
                 except Exception as e: status['errors'].append('parse '+repr(e)[:80])
             time.sleep(0.4)
         json.dump(old,open(p,'w'),ensure_ascii=False,separators=(',',':'))
@@ -61,14 +61,17 @@ else:
 def norm(s): return re.sub(r'\s','',s)
 json.dump(DEBUG,open('kr/exp_debug.json','w'),ensure_ascii=False,indent=0)
 out={'generated':time.strftime('%FT%TZ',time.gmtime()),'status':status,'unit':'천달러','items':[]}
+FULL={'서울':'서울특별시','부산':'부산광역시','대구':'대구광역시','인천':'인천광역시','광주':'광주광역시','대전':'대전광역시','울산':'울산광역시','세종':'세종특별자치시','경기':'경기도','충북':'충청북도','충남':'충청남도','전북':'전북특별자치도','전남':'전라남도','경북':'경상북도','경남':'경상남도'}
 for it in U['items']:
+    it['sido_full']=FULL[it['sido']]
     sido=U['sido'][it['sido']]; series={}; alt={}; top={}
     for k,hs in enumerate(it['hs']):
         raw=cache.get((sido,hs),{})
         ser={}
         for key,v in raw.items():
             m,s=key.split('|',1)
-            if norm(s)==norm(it['sgg']) or norm(s).endswith(norm(it['sgg'])): ser[m]=ser.get(m,0)+v
+            sg=it['sgg'] if isinstance(it['sgg'],list) else [it['sgg']]
+            if any(norm(s)==norm(it['sido_full'])+norm(x) or norm(s)==norm(x) for x in sg): ser[m]=ser.get(m,0)+v
         # 이 HS에서 같은 시도의 상위 시군구(최근 12개월) — 매핑 점검용
         ms=sorted({key[:6] for key in raw})[-12:]
         agg={}
@@ -78,7 +81,7 @@ for it in U['items']:
         (series if k==0 else alt)[hs]=dict(sorted(ser.items()))
     hs0=it['hs'][0]; s=series.get(hs0,{})
     mon=sorted(s); last=mon[-1] if mon else None
-    rec={k:it[k] for k in ('name','code','sido','sgg','hs','share','what')}
+    rec={k:it[k] for k in ('name','code','sido','hs','share','what')}; rec['sgg']=' + '.join(it['sgg']) if isinstance(it['sgg'],list) else it['sgg']
     rec.update({'series':[[m,round(s[m],1)] for m in mon],'alt':{h:[[m,round(v,1)] for m,v in a.items()] for h,a in alt.items()},'top_sgg':top})
     if last:
         y=last[:4]; py=str(int(y)-1)
