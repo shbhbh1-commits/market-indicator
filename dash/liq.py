@@ -112,11 +112,63 @@ def jgb():
     _JGB = df
     return df
 
+
+KOFIA_API = 'https://apis.data.go.kr/1160100/service/GetKofiaStatisticsInfoService/'
+def kofia_api(op):
+    """금융위원회_금융투자협회종합통계정보(공공데이터포털, DATA_GO_KR_KEY). FreeSIS가 해외 IP를 막아 이 경로를 1순위로 쓴다."""
+    import urllib.parse
+    key = urllib.parse.unquote(os.environ.get('DATA_GO_KR_KEY', '').strip())
+    if not key: raise RuntimeError('DATA_GO_KR_KEY 없음')
+    rows, page = [], 1
+    while page <= 10:
+        r = requests.get(KOFIA_API + op, params={'serviceKey': key, 'resultType': 'json', 'numOfRows': 1000, 'pageNo': page}, timeout=60)
+        try: j = r.json()
+        except Exception: raise RuntimeError(f'금투협 API 응답 오류 {r.status_code}: {r.text[:150]}')
+        b = j.get('response', {}).get('body', {}); it = (b.get('items') or {}).get('item') or []
+        if isinstance(it, dict): it = [it]
+        rows += it
+        if not it or len(rows) >= int(b.get('totalCount') or 0): break
+        page += 1
+    if not rows: raise RuntimeError(f'금투협 API 자료 없음: {r.text[:150]}')
+    df = pd.DataFrame(rows)
+    df['date'] = pd.to_datetime(df['basDt'].astype(str), format='%Y%m%d', errors='coerce')
+    df = df.dropna(subset=['date']).drop_duplicates('date').set_index('date').sort_index()
+    df = df[df.index >= pd.Timestamp(START_D)]
+    for c in df.columns:
+        if c != 'basDt': df[c] = pd.to_numeric(df[c], errors='coerce')
+    return df
+def _mil(x):
+    """원 단위면 백만원으로 맞춘다(예탁금 수십조 기준으로 판별)."""
+    return x / 1e6 if x.dropna().median() > 1e10 else x
+def naver_deposit():
+    """네이버 증시자금동향(키 없음): 고객예탁금·신용잔고, 억원 → 백만원."""
+    rows = []
+    for pg in range(1, 13):
+        t = requests.get(f'https://finance.naver.com/sise/sise_deposit.naver?page={pg}', headers=UA, timeout=30).content.decode('utf-8', 'ignore')
+        for tr in re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.S):
+            cells = [re.sub(r'<[^>]+>|\s+', ' ', x).strip() for x in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', tr, re.S)]
+            if cells and re.match(r'\d{2}\.\d{2}\.\d{2}$', cells[0]) and len(cells) >= 4:
+                rows.append((cells[0], cells[1], cells[3]))
+    if not rows: raise RuntimeError('네이버 증시자금동향 파싱 실패')
+    df = pd.DataFrame(rows, columns=['d', 'dep', 'cr'])
+    df['date'] = pd.to_datetime('20' + df.d, format='%Y.%m.%d', errors='coerce')
+    df = df.dropna(subset=['date']).drop_duplicates('date').set_index('date').sort_index()
+    for c in ('dep', 'cr'): df[c] = pd.to_numeric(df[c].str.replace(',', ''), errors='coerce') * 100
+    return df
+
 _KOFIA = None
 def kofia():
     """금융투자협회 FreeSIS 증시자금추이(일별): 투자자예탁금·신용융자잔고 등. 단위 백만원 → 조원."""
     global _KOFIA
     if _KOFIA is not None: return _KOFIA
+    try:
+        a = kofia_api('getSecuritiesMarketTotalCapitalInfo')
+        df = pd.DataFrame({'TMPV2': _mil(a['invrDpsgAmt']), 'TMPV5': _mil(a['brkTrdUcolMny']) if a['brkTrdUcolMny'].dropna().median() > 1e8 else a['brkTrdUcolMny'],
+                           'TMPV6': a['brkTrdUcolMnyVsOppsTrdAmt'] / (1e6 if a['brkTrdUcolMnyVsOppsTrdAmt'].dropna().median() > 1e7 else 1), 'TMPV7': a['ucolMnyVsOppsTrdRlImpt']})
+        note(f'금투협 API 증시자금: {len(df)}일, 최근 {df.index[-1].date()} 예탁금(백만원) {df.TMPV2.iloc[-1]:,.0f} 반대매매(백만원) {df.TMPV6.iloc[-1]:,.0f} 원자료 {a.iloc[-1].to_dict()}')
+        _KOFIA = df; return df
+    except Exception as e:
+        note(f'[주의] 금투협 API 증시자금 실패 → FreeSIS 시도: {str(e)[:150]}')
     body = {'dmSearch': {'tmpV40': '1000000', 'tmpV41': '1', 'tmpV1': 'D', 'tmpV45': f'{START_D:%Y%m%d}', 'tmpV46': f'{TODAY:%Y%m%d}', 'OBJ_NM': 'STATSCU0100000060BO'}}
     r = requests.post('https://freesis.kofia.or.kr/meta/getMetaDataList.do', json=body, headers={**UA, 'Content-Type': 'application/json'}, timeout=60)
     j = r.json()
@@ -138,6 +190,13 @@ def kofia_credit():
     """금융투자협회 FreeSIS 신용공여 잔고추이(일별): 신용거래융자 합계."""
     global _KOFIA_CR
     if _KOFIA_CR is not None: return _KOFIA_CR
+    try:
+        a = kofia_api('getGrantingOfCreditBalanceInfo')
+        df = pd.DataFrame({'TMPV2': _mil(a['crdTrFingWhl'])})
+        note(f'금투협 API 신용공여: {len(df)}일, 최근 {df.index[-1].date()} 신용융자(백만원) {df.TMPV2.iloc[-1]:,.0f}')
+        _KOFIA_CR = df; return df
+    except Exception as e:
+        note(f'[주의] 금투협 API 신용공여 실패 → FreeSIS 시도: {str(e)[:150]}')
     body = {'dmSearch': {'tmpV40': '1000000', 'tmpV41': '1', 'tmpV1': 'D', 'tmpV45': f'{START_D:%Y%m%d}', 'tmpV46': f'{TODAY:%Y%m%d}', 'OBJ_NM': 'STATSCU0100000070BO'}}
     r = requests.post('https://freesis.kofia.or.kr/meta/getMetaDataList.do', json=body, headers={**UA, 'Content-Type': 'application/json'}, timeout=60)
     j = r.json()
@@ -181,8 +240,16 @@ def netliq():
     df = df[df.index.dayofweek < 5].dropna()
     return df.w / 1000 - df.t / 1000 - df.r
 
+def kr_dep():
+    try: return kofia()[KOFIA_COLS['deposit']]
+    except Exception as e:
+        note(f'[주의] 예탁금 금투협 경로 실패 → 네이버 대체: {str(e)[:120]}'); return naver_deposit()['dep']
+def kr_cr():
+    try: return kofia_credit()[KOFIA_COLS['credit']]
+    except Exception as e:
+        note(f'[주의] 신용잔고 금투협 경로 실패 → 네이버 대체: {str(e)[:120]}'); return naver_deposit()['cr']
 def kr_credit_ratio():
-    d = kofia()[KOFIA_COLS['deposit']]; c = kofia_credit()[KOFIA_COLS['credit']]
+    d = kr_dep(); c = kr_cr()
     df = pd.DataFrame({'d': d, 'c': c}).dropna()
     return df.c / df.d * 100
 
@@ -211,8 +278,8 @@ SERIES = [
     ('us_labor', 'us_m2', 'M2 통화량 (전년비)', '시중 유동성', '%', -1, None, 'FRED', 'M', lambda o: yoy(fred('M2SL', START_L))),
     ('jp', 'jp_2y', '일본 2년 국채금리', '일본은행 정책금리 기대', '%', 1, None, '일본 재무성', 'D', lambda o: jgb()['2Y']),
     ('jp', 'jp_10y', '일본 10년 국채금리', '엔 캐리·해외자금 환류 변수', '%', 1, None, '일본 재무성', 'D', lambda o: jgb()['10Y']),
-    ('kr', 'kr_deposit', '투자자예탁금', '증시 대기자금 · 조원', '조원', -1, None, '금융투자협회', 'D', lambda o: kofia()[KOFIA_COLS['deposit']] / 1e6),
-    ('kr', 'kr_credit', '신용거래융자 잔고', '빚투 규모 · 조원', '조원', 1, None, '금융투자협회', 'D', lambda o: kofia_credit()[KOFIA_COLS['credit']] / 1e6),
+    ('kr', 'kr_deposit', '투자자예탁금', '증시 대기자금 · 조원', '조원', -1, None, '금융투자협회', 'D', lambda o: kr_dep() / 1e6),
+    ('kr', 'kr_credit', '신용거래융자 잔고', '빚투 규모 · 조원', '조원', 1, None, '금융투자협회', 'D', lambda o: kr_cr() / 1e6),
     ('kr', 'kr_margin', '미수금 반대매매 금액', '하루 강제청산 규모 · 억원', '억원', 1, None, '금융투자협회', 'D', lambda o: kofia()['TMPV6'] / 100),
     ('kr', 'kr_cratio', '신용잔고 ÷ 예탁금', '레버리지 과열도 · %', '%', 1, None, '금융투자협회', 'D', lambda o: kr_credit_ratio()),
 ]
