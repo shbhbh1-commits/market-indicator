@@ -1,4 +1,4 @@
-# 관세청 시군구별 품목별 수출 → dash/kr_exports.json  (키: 환경변수 DATA_GO_KR_KEY, GitHub Secret)
+# v2 # 관세청 시군구별 품목별 수출 → dash/kr_exports.json  (키: 환경변수 DATA_GO_KR_KEY, GitHub Secret)
 import requests,json,os,time,re,datetime as D,urllib.parse,xml.etree.ElementTree as ET
 U=json.load(open('kr/universe.json'))
 KEY=urllib.parse.unquote(os.environ.get('DATA_GO_KR_KEY','').strip())
