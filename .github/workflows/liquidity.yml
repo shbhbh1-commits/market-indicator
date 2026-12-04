@@ -4,7 +4,7 @@ on:
     - cron: '17 21 * * *'   # 매일 06:17 KST (대시보드 갱신 07:30 KST 전)
   workflow_dispatch:
   push:
-    paths: ['dash/liq.py']
+    paths: ['dash/liq.py','dash/fg_osc.py']
 permissions:
   contents: write
 jobs:
@@ -17,6 +17,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q requests pandas numpy
+      - run: python dash/fg_osc.py || echo FG_FAILED
       - run: python dash/liq.py
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
@@ -25,7 +26,7 @@ jobs:
         run: |
           git config user.name 'github-actions'
           git config user.email 'github-actions@users.noreply.github.com'
-          git add dash/liq_series.json dash/liq_summary.json dash/liq_log.json dash/liq_keys.json
+          git add dash/fg_osc.json dash/liq_series.json dash/liq_summary.json dash/liq_log.json dash/liq_keys.json
           git diff --cached --quiet && exit 0
           git commit -m "유동성·거시 데이터 $(date -u +%F)"
           git pull --rebase -q && git push
