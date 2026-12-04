@@ -9,4 +9,4 @@ jobs:
       - run: pip install -q requests && python probe/p4.py
       - run: |
           git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
-          git add probe/p4.json && git commit -qm "probe4 out" && git pull -q --rebase && git push
+          git add probe/sw_15094809.json probe/naver_deposit.html && git commit -qm "probe4 out" && git pull -q --rebase && git push
