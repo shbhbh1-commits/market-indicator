@@ -1,0 +1,32 @@
+  <section id="kx" class="md-wrap" role="tabpanel" aria-labelledby="tab-kx" hidden>
+    <p class="note md-take">관심 소부장 <b data-draw="kx_n" data-source="kr_exports">—</b>곳의 월별 수출(관세청 시군구·품목)과 외국인·기관 수급을 함께 봅니다. 최근 수출 기준월 <b data-draw="kx_last" data-source="kr_exports">—</b> · 수급 기준일 <b data-draw="kf_last" data-source="kr_flows">—</b></p>
+    <p class="note warn" data-draw="kx_status" data-source="kr_exports">—</p>
+    <p class="note">수출은 공장(제조장소) 주소의 시군구와 HS 6단위 품목으로 잡습니다. 그 칸에 다른 회사가 섞이면 식별력이 떨어지므로 ‘식별력’ 칸을 같이 보세요. 관세청 확정치는 매월 15일경 전월분까지 나옵니다(1일 산업부 발표·10일/20일 잠정치는 전국 합계라 회사별로 쪼갤 수 없습니다). 단위는 천 달러입니다.</p>
+    <article class="md-card">
+      <h2>월별 수출 요약</h2>
+      <div class="md-scroll"><table class="md-table" data-source="kr_exports">
+        <thead><tr><th>종목</th><th>공장 지역 · HS</th><th>최근월</th><th class="n">수출</th><th class="n">전년 같은 달 대비</th><th class="n">누적(YTD)</th><th class="n">누적 전년비</th><th>사상 최대</th><th>식별력</th></tr></thead>
+        <tbody data-draw="kx_tb"></tbody></table></div>
+    </article>
+    <article class="md-card">
+      <div class="kx-pick"><label for="kx-sel"><b>종목별 월별 수출 추이</b></label>
+        <select class="dash-select" id="kx-sel" data-draw="kx_sel" data-source="kr_exports" aria-label="종목 선택"></select></div>
+      <p class="note" data-draw="kx_meta" data-source="kr_exports">—</p>
+      <div class="kx-chart dash-skeleton" data-draw="kx_chart" data-source="kr_exports"></div>
+      <div class="md-scroll"><table class="md-table" data-source="kr_exports">
+        <thead><tr><th>연도</th><th class="n">같은 달까지 누적</th><th class="n">전년비</th></tr></thead>
+        <tbody data-draw="kx_ytd"></tbody></table></div>
+    </article>
+    <article class="md-card">
+      <h2>외국인·기관 수급</h2>
+      <p class="note">순매수 수량 × 종가로 환산한 금액(억 원)입니다. 기관은 투신·연기금·사모·금융투자 등을 합친 값입니다. 20일 수익률이 높은 순입니다.</p>
+      <div class="md-scroll"><table class="md-table" data-source="kr_flows">
+        <thead><tr><th>종목</th><th class="n">시가총액</th><th class="n">20일 수익률</th><th class="n">5일 외국인</th><th class="n">5일 기관</th><th class="n">5일 개인</th><th class="n">20일 외국인</th><th class="n">20일 기관</th><th class="n">20일 개인</th><th class="n">외국인 지분율</th></tr></thead>
+        <tbody data-draw="kf_tb"></tbody></table></div>
+    </article>
+    <article class="md-card">
+      <div class="kx-pick"><label for="kf-sel"><b>종목별 누적 순매수와 주가 (60거래일)</b></label>
+        <select class="dash-select" id="kf-sel" data-draw="kf_sel" data-source="kr_flows" aria-label="종목 선택"></select></div>
+      <div class="kx-chart dash-skeleton" data-draw="kf_chart" data-source="kr_flows"></div>
+    </article>
+  </section>

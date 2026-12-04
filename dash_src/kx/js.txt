@@ -1,0 +1,58 @@
+  // ---- 소부장 수출·수급 ----
+  const kxD = () => { const g = dash.data('kr_exports'); return g.status === 'ok' && g.data && !Array.isArray(g.data) ? g.data : null; };
+  const kfD = () => { const g = dash.data('kr_flows'); return g.status === 'ok' && g.data && !Array.isArray(g.data) ? g.data : null; };
+  const kxF = d3.format(',.0f'), kxP = (v) => v == null ? '—' : (v > 0 ? '+' : '') + d3.format('.1f')(v) + '%';
+  const kxYm = (m) => m ? m.slice(0, 4) + '.' + m.slice(4) : '—';
+  const kxTd = (t, c) => { const d = document.createElement('td'); d.textContent = t == null || t === '' ? '—' : t; if (c) d.className = c; return d; };
+  let kxPick = null, kfPick = '170920';
+  dash.draw('kx_n', (el) => { const d = kxD(); el.textContent = d ? String(d.items.length) : '—'; });
+  dash.draw('kx_last', (el) => { const d = kxD(); const l = d ? d.items.map((i) => i.last).filter(Boolean).sort().pop() : null; el.textContent = l ? kxYm(l) : '수집 대기'; });
+  dash.draw('kf_last', (el) => { const d = kfD(); const l = d ? d.stocks.map((s) => s.last && s.last.d).filter(Boolean).sort().pop() : null; el.textContent = l ? l.slice(0, 4) + '.' + l.slice(4, 6) + '.' + l.slice(6) : '—'; });
+  dash.draw('kx_status', (el) => { const d = kxD(); if (!d) { el.textContent = '—'; return; } const s = d.status || {}; const has = d.items.some((i) => i.last);
+    el.hidden = has && !(s.errors || []).length;
+    el.textContent = !s.key ? '공공데이터포털 인증키가 저장소에 없어 수출 자료를 받지 못했습니다.' : (s.errors || []).some((e) => /등록되지 않은|SERVICE_ACCESS|PERMISSION/.test(e)) ? '수출 자료 대기: 공공데이터포털에서 ‘관세청_시군구별 품목별 수출입실적’ 활용신청(자동승인)이 끝나면 다음 수집부터 채워집니다.' : (s.errors || []).length ? '일부 품목 수집 실패 ' + s.errors.length + '건: ' + s.errors[0] : ''; });
+  dash.draw('kx_tb', (tb) => { tb.replaceChildren(); const d = kxD(); if (!d) return;
+    d.items.forEach((i) => { const tr = document.createElement('tr');
+      const ath = kxTd(i.last ? (i.is_ath ? '이번 달 경신' : kxYm(i.ath_m)) : null); if (i.is_ath) ath.className = 'ok';
+      const yo = kxTd(kxP(i.yoy), 'n ' + (i.yoy > 0 ? 'ok' : i.yoy < 0 ? 'bad' : '')); const yy = kxTd(kxP(i.ytd_yoy), 'n ' + (i.ytd_yoy > 0 ? 'ok' : i.ytd_yoy < 0 ? 'bad' : ''));
+      const sh = kxTd(i.share, i.share === '낮음' ? 'warn' : '');
+      tr.append(kxTd(i.name), kxTd(i.sido + ' ' + i.sgg + ' · ' + i.hs[0]), kxTd(kxYm(i.last)), kxTd(i.last_v == null ? null : kxF(i.last_v), 'n'), yo, kxTd(i.ytd == null ? null : kxF(i.ytd), 'n'), yy, ath, sh); tb.appendChild(tr); }); });
+  const kxCur = () => { const d = kxD(); return d ? (d.items.find((i) => i.code === kxPick) || d.items[0]) : null; };
+  dash.draw('kx_sel', (sel) => { const d = kxD(); if (!d) { sel.replaceChildren(); return; }
+    sel.replaceChildren(...d.items.map((i) => new Option(i.name, i.code))); if (!kxPick) kxPick = d.items[0].code; sel.value = kxPick;
+    sel.onchange = () => { kxPick = sel.value; ['kx_meta', 'kx_chart', 'kx_ytd'].forEach((n) => dash.draw(n)); }; });
+  dash.draw('kx_meta', (el) => { const i = kxCur(); el.textContent = i ? i.what + ' · ' + i.sido + ' ' + i.sgg + ' · HS ' + i.hs.join(', ') + ' · 식별력 ' + i.share : '—'; });
+  dash.draw('kx_ytd', (tb) => { tb.replaceChildren(); const i = kxCur(); if (!i || !i.ytd_by_year) return; const ys = Object.keys(i.ytd_by_year).sort();
+    ys.forEach((y, k) => { const v = i.ytd_by_year[y], p = k ? i.ytd_by_year[ys[k - 1]] : null; const g = p ? (v / p - 1) * 100 : null; const tr = document.createElement('tr'); tr.append(kxTd(y + ' (1~' + +i.last.slice(4) + '월)'), kxTd(kxF(v), 'n'), kxTd(kxP(g), 'n ' + (g > 0 ? 'ok' : g < 0 ? 'bad' : ''))); tb.appendChild(tr); }); });
+  dash.draw('kx_chart', (el) => { const i = kxCur(); el.classList.remove('dash-skeleton'); el.replaceChildren();
+    if (!i || !i.series || !i.series.length) { const p = document.createElement('div'); p.className = 'lq-empty'; p.textContent = '수출 자료 수집 대기'; el.appendChild(p); return; }
+    const rows = i.series.map(([m, v]) => ({m, d: new Date(Date.UTC(+m.slice(0, 4), +m.slice(4) - 1, 1)), v}));
+    const W = el.clientWidth || 600, H = 240, ml = 52, mr = 10, mb = 22;
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', i.name + ' 월별 수출(천 달러)');
+    const x = d3.scaleBand(rows.map((r) => r.m), [ml, W - mr]).padding(0.15), y = d3.scaleLinear([0, d3.max(rows, (r) => r.v) || 1], [H - mb, 8]).nice();
+    y.ticks(4).forEach((v) => { svg.append('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y(v)).attr('y2', y(v)).attr('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', ml - 5).attr('y', y(v) + 3).attr('text-anchor', 'end').attr('font-size', 10).attr('fill', 'var(--color-fg-muted)').text(kxF(v)); });
+    const yrs = [...new Set(rows.map((r) => r.m.slice(0, 4)))];
+    const t = tip(el);
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(r.m)).attr('width', x.bandwidth()).attr('y', (r) => y(r.v)).attr('height', (r) => Math.max(0.5, y(0) - y(r.v))).attr('rx', 1)
+      .style('fill', (r) => r.m === i.ath_m ? 'var(--cds-chart-status-critical)' : dash.colors[yrs.indexOf(r.m.slice(0, 4)) % dash.colors.length])
+      .on('mousemove', (ev, r) => { const [px, py] = d3.pointer(ev, el); t.innerHTML = ''; const a = document.createElement('div'); a.className = 't'; a.textContent = kxYm(r.m); const b = document.createElement('div'); b.textContent = kxF(r.v) + ' 천 달러'; t.append(a, b); place(el, t, px, py); })
+      .on('mouseleave', () => { t.hidden = true; });
+    rows.filter((r) => r.m.slice(4) === '01').forEach((r) => svg.append('text').attr('x', x(r.m)).attr('y', H - 6).attr('font-size', 10).attr('fill', 'var(--color-fg-muted)').text(r.m.slice(0, 4))); });
+  dash.draw('kf_tb', (tb) => { tb.replaceChildren(); const d = kfD(); if (!d) return; const n = (v) => v == null ? '—' : d3.format('+,.0f')(v);
+    d.stocks.slice().sort((a, b) => (b.ret20 ?? -999) - (a.ret20 ?? -999)).forEach((s) => { const tr = document.createElement('tr'); const c = (v) => 'n ' + (v > 0 ? 'ok' : v < 0 ? 'bad' : '');
+      tr.append(kxTd(s.name), kxTd(s.mcap, 'n'), kxTd(kxP(s.ret20), c(s.ret20)), kxTd(n(s.sum5 && s.sum5.f), c(s.sum5 && s.sum5.f)), kxTd(n(s.sum5 && s.sum5.o), c(s.sum5 && s.sum5.o)), kxTd(n(s.sum5 && s.sum5.i), 'n'), kxTd(n(s.sum20 && s.sum20.f), c(s.sum20 && s.sum20.f)), kxTd(n(s.sum20 && s.sum20.o), c(s.sum20 && s.sum20.o)), kxTd(n(s.sum20 && s.sum20.i), 'n'), kxTd(s.last && s.last.fr, 'n')); tb.appendChild(tr); }); });
+  dash.draw('kf_sel', (sel) => { const d = kfD(); if (!d) { sel.replaceChildren(); return; } sel.replaceChildren(...d.stocks.map((s) => new Option(s.name || s.code, s.code))); sel.value = kfPick; sel.onchange = () => { kfPick = sel.value; dash.draw('kf_chart'); }; });
+  dash.draw('kf_chart', (el) => { const d = kfD(); el.classList.remove('dash-skeleton'); el.replaceChildren(); if (!d) return; const s = d.stocks.find((x) => x.code === kfPick) || d.stocks[0]; if (!s || s.rows.length < 3) return;
+    let cf = 0, co = 0, ci = 0; const rows = s.rows.map((r) => { cf += r.f * r.c / 1e8; co += r.o * r.c / 1e8; ci += r.i * r.c / 1e8; return {d: new Date(Date.UTC(+r.d.slice(0, 4), +r.d.slice(4, 6) - 1, +r.d.slice(6))), f: cf, o: co, i: ci, c: r.c}; });
+    const W = el.clientWidth || 600, H = 240, ml = 48, mr = 52, mb = 22;
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', s.name + ' 누적 순매수와 주가');
+    const x = d3.scaleUtc(d3.extent(rows, (r) => r.d), [ml, W - mr]);
+    const e = [d3.min(rows, (r) => Math.min(r.f, r.o, r.i, 0)), d3.max(rows, (r) => Math.max(r.f, r.o, r.i, 0))]; const y = d3.scaleLinear(e, [H - mb, 10]).nice();
+    const y2 = d3.scaleLinear(d3.extent(rows, (r) => r.c), [H - mb, 10]).nice();
+    y.ticks(4).forEach((v) => { svg.append('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y(v)).attr('y2', y(v)).attr('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', ml - 5).attr('y', y(v) + 3).attr('text-anchor', 'end').attr('font-size', 10).attr('fill', 'var(--color-fg-muted)').text(d3.format(',.0f')(v)); });
+    y2.ticks(4).forEach((v) => svg.append('text').attr('x', W - mr + 5).attr('y', y2(v) + 3).attr('font-size', 10).attr('fill', 'var(--color-fg-muted)').text(d3.format(',.0f')(v)));
+    svg.append('g').attr('transform', `translate(0,${H - mb})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 110))).tickFormat(d3.utcFormat('%m.%d'))).call((a) => { a.selectAll('text').attr('fill', 'var(--color-fg-muted)').attr('font-size', 10); a.selectAll('line,path').attr('stroke', 'var(--cds-chart-axis)'); });
+    svg.append('path').datum(rows).attr('d', d3.area().x((r) => x(r.d)).y0(H - mb).y1((r) => y2(r.c))).style('fill', 'var(--cds-chart-muted)').attr('opacity', .25);
+    [['f', '외국인', 0], ['o', '기관', 1], ['i', '개인', 2]].forEach(([k, lab, ci2]) => { svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.d)).y((r) => y(r[k]))).attr('fill', 'none').style('stroke', dash.colors[ci2]).attr('stroke-width', 1.8);
+      const L = rows[rows.length - 1]; svg.append('text').attr('x', x(L.d) - 4).attr('y', y(L[k]) - 4).attr('text-anchor', 'end').attr('font-size', 10).style('fill', dash.colors[ci2]).text(lab + ' ' + d3.format('+,.0f')(L[k]) + '억'); });
+    svg.append('text').attr('x', ml).attr('y', 10).attr('font-size', 10).attr('fill', 'var(--color-fg-muted)').text('선: 누적 순매수(억 원, 왼쪽) · 음영: 주가(원, 오른쪽)'); });
