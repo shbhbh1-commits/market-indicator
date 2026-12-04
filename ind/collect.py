@@ -126,6 +126,32 @@ def yahoo(sym):
     if not s: raise RuntimeError('자료 0건')
     return s, j['meta'].get('currency', '')
 
+
+_JNTO = None
+def jnto(row='総数'):
+    """JNTO 국적/월별 방일 외래객 엑셀(키 없음). 연도별 시트, '1月' 머리행, 국적 행."""
+    global _JNTO
+    import io, re as _re, pandas as pd
+    if _JNTO is None:
+        t = get('https://www.jnto.go.jp/statistics/data/visitors-statistics/').text
+        u = sorted(set(_re.findall(r'/statistics/data/_files/\d+_\d+-5\.xlsx', t)))
+        if not u: raise RuntimeError('JNTO 엑셀 링크 없음')
+        _JNTO = pd.ExcelFile(io.BytesIO(get('https://www.jnto.go.jp' + u[-1]).content))
+    s = {}
+    for sh in _JNTO.sheet_names:
+        if not sh.isdigit() or int(sh) < TODAY.year - 4: continue
+        df = _JNTO.parse(sh, header=None)
+        hr = next((i for i in range(10) if any(str(v).strip() == '1月' for v in df.iloc[i])), None)
+        if hr is None: continue
+        cols = {j: int(str(v).replace('月', '')) for j, v in enumerate(df.iloc[hr]) if _re.fullmatch(r'\d{1,2}月', str(v).strip())}
+        r = df[df.iloc[:, 0].astype(str).str.strip() == row]
+        if r.empty: continue
+        for j, m in cols.items():
+            v = pd.to_numeric(r.iloc[0, j], errors='coerce')
+            if pd.notna(v) and v > 0: s[f'{sh}-{m:02d}'] = float(v)
+    if not s: raise RuntimeError('JNTO 자료 0건')
+    return s, '명'
+
 # ---------------- 지표별 수집 정의(대표 시리즈가 첫 번째) ----------------
 P = ['총지수']
 SPEC = {
@@ -165,6 +191,7 @@ SPEC = {
  'ramen_exp': [('전체', lambda: customs(['1902301010'])), ('미국', lambda: customs(['1902301010'], 'US')), ('중국', lambda: customs(['1902301010'], 'CN'))],
  'snack_exp': [('전체', lambda: customs(['1704', '1905']))],
  'pulp_imp': [('수입 단가', lambda: customs(['4703'], '', 'unit')), ('수입액', lambda: customs(['4703'], '', 'impDlr'))],
+ 'jp_inbound': [('총수', lambda: jnto('総数')), ('한국', lambda: jnto('韓国')), ('중국', lambda: jnto('中国')), ('대만', lambda: jnto('台湾')), ('미국', lambda: jnto('米国'))],
  'fluting': [('수출', lambda: customs(['4805'])), ('수입', lambda: customs(['4805'], '', 'impDlr'))],
 }
 
