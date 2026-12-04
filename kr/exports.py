@@ -37,12 +37,12 @@ if KEY:
         p=f'kr/exp_raw/{sido}_{hs}.json'
         old=json.load(open(p)) if os.path.exists(p) else {}
         have={k[:6] for k in old}
-        # 최초: 2022-01부터 연 단위, 이후: 최근 13개월만 재조회(정정 반영)
+        # 최초: 2022-01부터 연 단위, 이후: 최근 12개월만 재조회(정정 반영) — API 조회기간 1년 이내 제한
         spans=[]
         if not old:
             for y in range(2022,today.year+1): spans.append((f'{y}01',min(f'{y}12',months_back(1)[-1])))
         else:
-            mb=months_back(13); spans=[(mb[0],mb[-1])]
+            mb=months_back(12); spans=[(mb[0],mb[-1])]
         for a,b in spans:
             if a>b: continue
             rows,err=fetch(sido,hs,a,b); status['calls']+=1
