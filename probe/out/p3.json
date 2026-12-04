@@ -1,0 +1,18 @@
+{
+ "https://unipass.customs.go.kr/gxt/rest/tradeStats/getSigunguPerPrlstPerAcrs{}": [
+  200,
+  "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>02</resultCode><resultMsg>인증키가 존재하지 않습니다.</resultMsg></header><body><totalCount>0</totalCount></body></response>"
+ ],
+ "https://unipass.customs.go.kr/gxt/rest/tradeStats/getSigunguPerPrlstPerAcrs{'serviceKey': 'x'}": [
+  200,
+  "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><header><resultCode>02</resultCode><resultMsg>인증키가 존재하지 않습니다.</resultMsg></header><body><totalCount>0</totalCount></body></response>"
+ ],
+ "https://apis.data.go.kr/1220000/sigunguperprlstperacrs/getSigunguPerPrlstPerAcrs{}": [
+  401,
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICE_KEY_IS_NULL</errMsg>\n  <returnAuthMsg>서비스 접근거부</returnAuthMsg>\n  <returnReasonCode>20</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n"
+ ],
+ "https://apis.data.go.kr/1220000/sigunguperprlstperacrs/getSigunguPerPrlstPerAcrs{'serviceKey': 'x'}": [
+  403,
+  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>SERVICE_KEY_IS_NOT_REGISTERED_ERROR</errMsg>\n  <returnAuthMsg>등록되지 않은 서비스키</returnAuthMsg>\n  <returnReasonCode>30</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n"
+ ]
+}
