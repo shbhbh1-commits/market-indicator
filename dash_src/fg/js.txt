@@ -1,0 +1,26 @@
+  // ---- 피어앤그리드 오실레이터 ----
+  const foD = () => { const g = dash.data('fg_osc'); return g.status === 'ok' && g.data && !Array.isArray(g.data) ? g.data : null; };
+  dash.draw('fo_asof', (el) => { const d = foD(); el.textContent = d ? d.markets.map((m) => m.name + ' ' + (m.asof || '오류')).join(' · ') : '—'; });
+  dash.draw('fo_cards', (el) => { el.replaceChildren(); const d = foD(); if (!d) { el.textContent = '—'; return; }
+    d.markets.forEach((m) => { const c = document.createElement('div'); c.className = 'fo-c';
+      const top = document.createElement('div'); top.className = 'fo-top'; const h = document.createElement('b'); h.textContent = m.name;
+      const p = document.createElement('span'); p.className = 'md-pill' + (/과열/.test(m.signal || '') ? ' bad' : /공포/.test(m.signal || '') ? ' warn' : /상승/.test(m.signal || '') ? ' up' : /하락/.test(m.signal || '') ? ' dn' : ''); p.textContent = m.error ? '수집 실패' : m.signal; top.append(h, p);
+      const k = document.createElement('div'); k.className = 'fo-k'; k.textContent = m.error ? m.error : 'F&G ' + m.fg + ' · EMA20 ' + m.ema + ' · 오실레이터 ' + d3.format('+.4f')(m.osc) + ' · 5일 전 F&G ' + m.fg_5d;
+      const ch = document.createElement('div'); ch.className = 'fo-ch'; c.append(top, k, ch); el.appendChild(c);
+      if (m.error || !m.rows) return;
+      const rows = m.rows.map((r) => ({d: new Date(r[0]), i: r[1], f: r[2], e: r[3], o: r[4]}));
+      const W = ch.clientWidth || 420, H = 240, ml = 30, mr = 44, mb = 20;
+      const svg = d3.select(ch).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', m.name + ' 공포탐욕·EMA20·오실레이터 1년');
+      const x = d3.scaleUtc(d3.extent(rows, (r) => r.d), [ml, W - mr]), y = d3.scaleLinear([0, 100], [H - mb, 6]);
+      const yo = d3.scaleLinear(d3.extent(rows, (r) => r.o), [H - mb, 6]).nice(), yi = d3.scaleLinear(d3.extent(rows, (r) => r.i), [H - mb, 6]);
+      [20, 50, 80].forEach((v) => { svg.append('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y(v)).attr('y2', y(v)).attr('stroke', 'var(--cds-chart-grid)').attr('stroke-dasharray', v === 50 ? null : '3 3'); svg.append('text').attr('x', ml - 4).attr('y', y(v) + 3).attr('text-anchor', 'end').attr('font-size', 10).attr('fill', 'var(--color-fg-muted)').text(v); });
+      svg.append('line').attr('x1', ml).attr('x2', W - mr).attr('y1', yo(0)).attr('y2', yo(0)).style('stroke', 'var(--cds-chart-reference)');
+      yo.ticks(4).forEach((v) => svg.append('text').attr('x', W - mr + 4).attr('y', yo(v) + 3).attr('font-size', 9).attr('fill', 'var(--color-fg-muted)').text(d3.format('+.2f')(v)));
+      svg.append('g').attr('transform', `translate(0,${H - mb})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 90))).tickFormat(d3.utcFormat('%y.%m'))).call((a) => { a.selectAll('text').attr('fill', 'var(--color-fg-muted)').attr('font-size', 10); a.selectAll('line,path').attr('stroke', 'var(--cds-chart-axis)'); });
+      const ln = (k, sc, col, w, op) => svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.d)).y((r) => sc(r[k]))).attr('fill', 'none').style('stroke', col).attr('stroke-width', w).attr('opacity', op || 1);
+      ln('i', yi, 'var(--cds-chart-muted)', 1.2, .8); ln('o', yo, dash.colors[3] || dash.colors[2], 1.4); ln('e', y, dash.colors[1], 1.6); ln('f', y, dash.colors[0], 1.8);
+      const L = rows[rows.length - 1]; svg.append('circle').attr('cx', x(L.d)).attr('cy', y(L.f)).attr('r', 3).style('fill', dash.colors[0]);
+      const t = tip(ch), bis = d3.bisector((r) => r.d).center;
+      svg.append('rect').attr('x', ml).attr('y', 0).attr('width', W - ml - mr).attr('height', H - mb).attr('fill', 'transparent')
+        .on('mousemove', (ev) => { const [px, py] = d3.pointer(ev, ch); const r = rows[bis(rows, x.invert(px))]; t.innerHTML = ''; const a = document.createElement('div'); a.className = 't'; a.textContent = d3.utcFormat('%Y-%m-%d')(r.d); const b = document.createElement('div'); b.textContent = 'F&G ' + r.f + ' · EMA ' + r.e + ' · 오실레이터 ' + d3.format('+.4f')(r.o) + ' · 지수 ' + d3.format(',.0f')(r.i); t.append(a, b); place(ch, t, px, py); })
+        .on('mouseleave', () => { t.hidden = true; }); }); });

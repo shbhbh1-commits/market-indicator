@@ -1,0 +1,5 @@
+  <article class="md-card" id="fg-osc">
+    <h2>피어앤그리드 오실레이터 — 코스피·코스닥·다우·나스닥</h2>
+    <p class="note">지수 하나로 계산한 공포·탐욕(0~100) = 모멘텀(125일선 대비), RSI14, 변동성(낮을수록 탐욕), 52주 위치, 브레스(업종 ETF 중 20일선 위 비율)의 평균입니다. 주황선은 EMA20, 보라선 오실레이터는 (EMA5 − EMA20)/100으로 0을 위로 뚫으면 심리 개선, 아래로 뚫으면 악화입니다. 80 이상 과열, 20 이하 공포. 기준 <b data-draw="fo_asof" data-source="fg_osc">—</b></p>
+    <div class="fo-grid" data-draw="fo_cards" data-source="fg_osc"></div>
+  </article>
