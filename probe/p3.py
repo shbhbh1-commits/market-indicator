@@ -8,3 +8,4 @@ for u in ['https://unipass.customs.go.kr/gxt/rest/tradeStats/getSigunguPerPrlstP
             r=requests.get(u,params={**qs,**extra},headers=H,timeout=30); out[u+str(extra)]=[r.status_code,r.text[:1500]]
         except Exception as e: out[u+str(extra)]=repr(e)[:200]
 json.dump(out,open('probe/out/p3.json','w'),ensure_ascii=False,indent=1)
+# r
