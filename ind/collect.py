@@ -133,10 +133,11 @@ def jnto(row='総数'):
     global _JNTO
     import io, re as _re, pandas as pd
     if _JNTO is None:
-        t = get('https://www.jnto.go.jp/statistics/data/visitors-statistics/').text
+        JH = {'User-Agent': 'Mozilla/5.0'}
+        t = requests.get('https://www.jnto.go.jp/statistics/data/visitors-statistics/', headers=JH, timeout=60).text
         u = sorted(set(_re.findall(r'/statistics/data/_files/\d+_\d+-5\.xlsx', t)))
         if not u: raise RuntimeError('JNTO 엑셀 링크 없음')
-        _JNTO = pd.ExcelFile(io.BytesIO(get('https://www.jnto.go.jp' + u[-1]).content))
+        _JNTO = pd.ExcelFile(io.BytesIO(requests.get('https://www.jnto.go.jp' + u[-1], headers=JH, timeout=90).content))
     s = {}
     for sh in _JNTO.sheet_names:
         if not sh.isdigit() or int(sh) < TODAY.year - 4: continue
