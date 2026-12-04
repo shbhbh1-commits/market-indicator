@@ -517,7 +517,7 @@
 "series": [
 "세계 반도체 매출"
 ],
-"news_updated": "2026-12-04",
+"news_updated": "2026-12-05",
 "next_release": "2026-12-07",
 "news_src": [
 {
@@ -529,9 +529,14 @@
 "title": "Global Semiconductor Sales Increase 24.1% from Q2 2026 to Q3 2026 (SIA)",
 "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-24-1-from-q2-2026-to-q3-2026/",
 "date": "2026-11-03"
+},
+{
+"title": "Global Semiconductor Sales Increase 15.8% from Q2 to Q3; Month-to-Month Sales Grow 7.0% in September (SIA)",
+"url": "https://www.semiconductors.org/global-semiconductor-sales-increase-15-8-from-q2-to-q3-month-to-month-sales-grow-7-0-in-september/",
+"date": "2025-11-03"
 }
 ],
-"note": "3Q 합계 5,177억달러(QoQ +24.1%), 전월비 +7.9%. 지역별 YoY: 미주 191.7%, 중국 124.9%, 일본 73.4% / 과거치 보강(12/4): 7월 1,479억·8월 1,597억(+144.3%). 2025-08은 654억달러. 2025-09~2026-06 월별은 미확보.",
+"note": "3Q 합계 5,177억달러(QoQ +24.1%), 전월비 +7.9%. 지역별 YoY: 미주 191.7%, 중국 124.9%, 일본 73.4% / 과거치 보강(12/4): 7월 1,479억·8월 1,597억(+144.3%). 2025-08은 654억달러. 2025-09~2026-06 월별은 미확보. / 12/5 보강: 2025-09 695억달러(최초 발표치, YoY +25.1%), 2025-10 727억달러(+27.2%) — 2026-10 전년비 기준치. 2026-09 전년비 146.8%는 수정치 기준이라 최초치(695억)로 역산 시 소폭 차이.",
 "signal_value": 146.8,
 "avg3": 145.55,
 "trend": "가속",
@@ -558,7 +563,7 @@
 "series": [
 "월매출"
 ],
-"news_updated": "2026-12-01",
+"news_updated": "2026-12-05",
 "next_release": "2026-12-10",
 "news_src": [
 {
@@ -577,7 +582,7 @@
 "date": "2026-10-08"
 }
 ],
-"note": "1~10월 누계 4조4,856억NT$(+43.3%). 2026-01~06 월별 TSMC IR 월매출표로 보강(1월 +36.8%, 2월 +22.2%, 3월 +45.2%, 4월 +17.5%, 5월 +30.1%, 6월 +67.9%), 8월 +53.3%. 2025-11·12 미수집. 11월분은 12/10 발표",
+"note": "1~10월 누계 4조4,856억NT$(+43.3%). 2026-01~06 월별 TSMC IR 월매출표로 보강(1월 +36.8%, 2월 +22.2%, 3월 +45.2%, 4월 +17.5%, 5월 +30.1%, 6월 +67.9%), 8월 +53.3%. 11월분은 12/10 발표 / 12/5 보강: 2025-11 3,436.1억NT$(YoY +24.5%), 2025-12 3,350.0억NT$(+20.4%) — 2026-11·12 전년비 기준치(TSMC PR, 약수치).",
 "signal_value": 59.7,
 "avg3": 55.88,
 "trend": "가속",
@@ -798,9 +803,9 @@
 "transform": "yoy",
 "why": "원자재 물동량·중국 수요. 팬오션.",
 "status": "보도 수집",
-"value": 3229.0,
+"value": 3298.0,
 "unit": "포인트",
-"asof": "2026-12-03",
+"asof": "2026-12-04",
 "main": "BDI",
 "basis": "전년비(%)",
 "series": [
@@ -809,28 +814,28 @@
 "파나막스",
 "수프라막스"
 ],
-"news_updated": "2026-12-04",
-"next_release": "2026-12-04",
+"news_updated": "2026-12-05",
+"next_release": "2026-12-07",
 "news_src": [
 {
-"title": "Baltic Dry Index climbs to 3229 up 89 points (Hellenic Shipping News)",
-"url": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3229-up-89-points/",
-"date": "2026-12-03"
+"title": "Baltic Dry Index climbs to 3298 up 69 points (Hellenic Shipping News)",
+"url": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3298-up-69-points/",
+"date": "2026-12-04"
 },
 {
-"title": "Baltic Dry Index Scales Near 2-Month Peak (Trading Economics)",
-"url": "https://tradingeconomics.com/commodity/baltic/news/604378",
-"date": "2026-12-02"
+"title": "Baltic dry bulk index extends winning streak, hits highest level since September (Baird Maritime)",
+"url": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-extends-winning-streak-hits-highest-level-since-september",
+"date": "2026-12-04"
 },
 {
-"title": "Baltic Dry Falls for 2nd Session (Hellenic Shipping News, Trading Economics 인용)",
-"url": "https://www.hellenicshippingnews.com/baltic-dry-falls-for-2nd-session/",
-"date": "2026-12-02"
+"title": "Baltic Dry Index climbs to 2845 up 245 points (Hellenic Shipping News)",
+"url": "https://www.hellenicshippingnews.com/?p=1115290",
+"date": "2025-12-03"
 }
 ],
-"note": "12/2 3,140(+3%), 12/3 3,229(+89p, 2개월 고점권). 12/3 선형별 지수 미확보. 11/30(월) BDI 3,079(-58p, -1.9%; 11월 월간 +13.4%), 케이프 4,846(-177p; 월간 +17.5%), 파나막스 2,345(+30; 월간 +24.1%), 수프라막스 1,814(-4; 월간 -2.7%). 11/30 전년비는 2025-11-30이 일요일이라 직전 거래일 2025-11-28(2,560) 대비 +20.3%. 11/",
-"signal_value": 20.27,
-"avg3": 26.54,
+"note": "12/4(금) BDI 3,298(+69p, +2.1%; 9월 이후 최고), 케이프 5,300(+2.8%), 파나막스 2,484(+1.9%), 수프라막스 1,858(+0.7%). 전년비: 12/4는 2025-12-04(2,814) 대비 +17.2%, 12/3은 2025-12-03(2,845) 대비 +13.5%. 12/3 선형별 지수는 여전히 미확보. 참고: 2025-12-05 주간 BDI 2,727. / 이전: 12/2 3,140(+3%), 12/3 3,229(+89p, 2개월 고점권). 12/3 선형별 지수 미확보. 11/30(월) BDI 3,079(-58p, -1.9%; 11월 월간 +13.4%), 케이프 4,846(-177p; 월간 +17.5%), 파나막스 2,345(+30; 월간 +24.1%), 수프라막스 1,814(-4; 월간 -2.7%). 11/30 전년비는 2025-11-30이 일요일이라 직전 거래일 2025-11-28(2,560) 대비 +20.3%. 11/",
+"signal_value": 17.2,
+"avg3": 16.99,
 "trend": "둔화",
 "sign_flip": false
 },
@@ -847,9 +852,9 @@
 "transform": "yoy",
 "why": "HMM 이익과 직결. 홍해·호르무즈 등 지정학이 운임을 흔든다.",
 "status": "보도 수집",
-"value": 3569.54,
+"value": 3606.44,
 "unit": "포인트",
-"asof": "2026-11-27",
+"asof": "2026-12-04",
 "main": "SCFI 종합",
 "basis": "전년비(%)",
 "series": [
@@ -860,28 +865,28 @@
 "유럽(달러/TEU)",
 "지중해(달러/TEU)"
 ],
-"news_updated": "2026-11-28",
-"next_release": "2026-12-04",
+"news_updated": "2026-12-05",
+"next_release": "2026-12-11",
 "news_src": [
 {
-"title": "最新一期數據出爐！SCFI運價指數終止連三跌 歐洲線運價大漲8.1% (經濟日報/udn)",
-"url": "https://udn.com/news/story/7241/9906349",
-"date": "2026-11-27"
+"title": "SCFI運價指數連2漲 周漲幅1.03% (經濟日報/udn)",
+"url": "https://udn.com/news/story/7241/9920681",
+"date": "2026-12-04"
 },
 {
-"title": "上海航运交易所: 截至11月27日 SCFI报3569.54点 (汇通财经, 검색결과)",
-"url": "https://news.fx678.com/202611271508319087.shtml",
-"date": "2026-11-27"
+"title": "上海航运交易所: 截至12月4日 SCFI报3606.44点 (汇通财经, 검색결과)",
+"url": "https://news.fx678.com/202612041507009088.shtml",
+"date": "2026-12-04"
 },
 {
-"title": "SCFI 2025-11-28 (工商時報)",
-"url": "https://www.ctee.com.tw/news/20251128701578-430503",
-"date": "2025-11-28"
+"title": "SCFI 2025-12-05 1,397.63 (旺得富/中時)",
+"url": "https://wantrich.chinatimes.com/news/20251205900439-420101",
+"date": "2025-12-05"
 }
 ],
-"note": "11/27 SCFI 3,569.54(+65.76p, +1.9% w/w; 전주 11/20는 역산 시 3,503.78). 유럽 +8.1%, 지중해 +15.9%, 미서안 -5.3%, 미동안 -5.9%. 전년비는 2025-11-28(1,403.13) 대비 +154.4%. 기존 11/20 이전 데이터는 유지.",
-"signal_value": 154.4,
-"avg3": 152.92,
+"note": "12/4 SCFI 3,606.44(+36.9p, +1.03% w/w, 2주 연속 상승). 유럽 2,623(+7.72%), 지중해 4,394(+3.12%), 미서안 6,091(-4.18%), 미동안 8,096(-2%). 전년비는 2025-12-05(1,397.63) 대비 +158.0%. / 이전: 11/27 SCFI 3,569.54(+65.76p, +1.9% w/w; 전주 11/20는 역산 시 3,503.78). 유럽 +8.1%, 지중해 +15.9%, 미서안 -5.3%, 미동안 -5.9%. 전년비는 2025-11-28(1,403.13) 대비 +154.4%. 기존 11/20 이전 데이터는 유지.",
+"signal_value": 158.04,
+"avg3": 154.62,
 "trend": "가속",
 "sign_flip": false
 },
@@ -1271,7 +1276,7 @@
 "status": "보도 수집",
 "value": 470.0,
 "unit": "기",
-"asof": "2026-11-25",
+"asof": "2026-12-04",
 "main": "미국 원유 시추기",
 "basis": "수준(기)",
 "series": [
@@ -1279,9 +1284,14 @@
 "미국 가스 시추기",
 "미국 총 시추기"
 ],
-"news_updated": "2026-11-26",
-"next_release": "2026-12-04",
+"news_updated": "2026-12-05",
+"next_release": "2026-12-11",
 "news_src": [
+{
+"title": "US energy firms leave total rig count unchanged for second week, says Baker Hughes (Reuters via BOE Report)",
+"url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/",
+"date": "2026-12-04"
+},
 {
 "title": "US energy firms left total rig count unchanged for the week, Baker Hughes says (Reuters via BOE Report)",
 "url": "https://boereport.com/2026/11/25/us-energy-firms-left-total-rig-count-unchanged-for-the-week-baker-hughes-says/",
@@ -1293,10 +1303,10 @@
 "date": "2026-11-23"
 }
 ],
-"note": "11/25(추수감사절 주간, 수요일 발표) 원유 470(+1, 2025년 5월 이후 최고)·가스 127(−1)·총 607(보합, 전년비 +63). 11/20 원유 469. RBN은 총 606으로 표기(정의 차이 추정)",
+"note": "12/4 원유 470·가스 127·기타 10·총 607(모두 전주 보합, 총계 2주 연속 보합; 전년비 +58기, +11%). / 이전: 11/25(추수감사절 주간, 수요일 발표) 원유 470(+1, 2025년 5월 이후 최고)·가스 127(−1)·총 607(보합, 전년비 +63). 11/20 원유 469. RBN은 총 606으로 표기(정의 차이 추정)",
 "signal_value": 470.0,
-"avg3": 469.5,
-"trend": "가속",
+"avg3": 469.67,
+"trend": "보합",
 "sign_flip": false
 },
 {
@@ -2359,8 +2369,8 @@
 "series": [
 "여객(만명)"
 ],
-"news_updated": "2026-11-28",
-"next_release": "2026-12-05",
+"news_updated": "2026-12-05",
+"next_release": "2026-12-15",
 "news_src": [
 {
 "title": "인천공항 통계보기 (인천국제공항공사, 2026년 10월 도착 3,496,526 / 출발 3,438,020 / 계 6,934,546명)",
@@ -2378,7 +2388,7 @@
 "date": "2026-10"
 }
 ],
-"note": "2026-10은 인천공항공사 통계 페이지 정확치(693.5만명). 2026-06~09는 CAPA 헤드라인의 반올림치(0.1백만명 단위)라 정밀도 낮음. 2025년 동월 월별 수치를 찾지 못해 전년비(signal)는 비움. 참고: 1Q26 1,978만명(+7%), 1H26 국제여객 3,839만명(+6.3%), 2025년 연간 7,407만명. next_release는 추정."
+"note": "12/5 재조사: 2025년 6~10월 월별 여객 수치를 1차·주요 매체에서 여전히 확보 못 해 전년비는 계속 비움(인천공항 통계 페이지 접근 불가, CAPA 2025 월별 기사 미검색, RoadGenius에 2025-08 약 660만명만 있음). 2026-11 실적 미발표, 12월 중순 공표 추정. 참고: 2025년 연간 74,071,475명(Moodie Davitt). / 이전: 2026-10은 인천공항공사 통계 페이지 정확치(693.5만명). 2026-06~09는 CAPA 헤드라인의 반올림치(0.1백만명 단위)라 정밀도 낮음. 2025년 동월 월별 수치를 찾지 못해 전년비(signal)는 비움. 참고: 1Q26 1,978만명(+7%), 1H26 국제여객 3,839만명(+6.3%), 2025년 연간 7,407만명. next_release는 추정."
 },
 {
 "id": "dutyfree",

@@ -1,5 +1,18 @@
 [
  {
+  "id": "damodaran-1201",
+  "date": "2026-12-01",
+  "name": "애스워스 다모다란",
+  "role": "뉴욕대 스턴 교수(‘밸류에이션의 대가’)",
+  "stance": "중립",
+  "topic": "11월 S&P −3.1%는 ‘더 나빴을 수도 있었다’…내재 주식위험프리미엄 3.79%→3.97%",
+  "summary": "다모다란은 X에서 11월 S&P500이 7,580에서 7,345로 3.1% 내린 것을 두고 훨씬 나빴을 수도 있었다며 안도감을 표했습니다. 그의 계산으로 내재 주식위험프리미엄은 3.79%에서 3.97%로, 기대수익률은 8.73%에서 8.93%로 올랐습니다. 같은 기간 10년물은 4.94%→4.96%로 거의 그대로였습니다.",
+  "check": "보도",
+  "src": "Stocktwits(X 게시물 인용)",
+  "url": "https://stocktwits.com/news-articles/markets/equity/ai-stocks-3-red-flags-deutsche-bank-dean-of-valuation-elief-sp500-november-slide/cNP624zR9oP",
+  "channel": "X"
+ },
+ {
   "id": "cuban-crypto-1203",
   "date": "2026-12-03",
   "name": "마크 큐번",
@@ -858,19 +871,6 @@
   "channel": "리서치 노트"
  },
  {
-  "id": "tomlee-1104",
-  "date": "2026-11-04",
-  "name": "톰 리",
-  "role": "펀드스트랫 공동창업자",
-  "stance": "강세",
-  "topic": "기술주 15~20% 반등 전망",
-  "summary": "톰 리는 CNBC 인터뷰에서 데이터센터·AI 매도세를 단기적 '반사적 반응'으로 규정하고 기술주가 최소 15%, 많게는 20% 반등할 수 있다고 내다봤습니다. AI 트레이드 자체는 훼손되지 않았고 헤지펀드 포지션도 여전히 기술주에 집중돼 있다고 봤습니다.",
-  "check": "보도",
-  "src": "CNBC 인터뷰 인용(Stocktwits)",
-  "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-expects-20-tech-rally-but-dan-ives-warns-of-more-downside/cNGLr3UR9Ec",
-  "channel": "CNBC 인터뷰"
- },
- {
   "id": "elerian-1105",
   "date": "2026-11-05",
   "name": "모하메드 엘에리언",
@@ -895,19 +895,6 @@
   "src": "WSJ 보도 인용(Moneywise/Yahoo Finance)",
   "url": "https://finance.yahoo.com/markets/stocks/articles/every-alarm-bell-warning-substantial-151500386.html",
   "channel": "엘리엇 10월 투자자 서한"
- },
- {
-  "id": "cuban-1104",
-  "date": "2026-11-04",
-  "name": "마크 큐번",
-  "role": "억만장자 투자자",
-  "stance": "신중",
-  "topic": "현금 비축 후 하락장 매수",
-  "summary": "오르는 주식을 쫓지 말고 현금을 들고 기다리라며, 코로나 급락 때 적극 매수했던 경험을 예로 들었습니다. '인내하고 현금을 좀 들고 있으라, 언젠가 돌아선다'는 취지입니다.",
-  "check": "보도",
-  "src": "TheStreet/Yahoo Finance",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-says-cash-ready-181700425.html",
-  "channel": "Diary of a CEO 팟캐스트(10/26)"
  },
  {
   "id": "qs-2026-11-09-0",
