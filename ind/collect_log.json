@@ -300,6 +300,16 @@
   ],
   "err": []
  },
+ "jp_inbound": {
+  "ok": [],
+  "err": [
+   "총수: 403 Client Error: Forbidden for url: https://www.jnto.go.jp/statistics/data/visitors-statistics/",
+   "한국: 403 Client Error: Forbidden for url: https://www.jnto.go.jp/statistics/data/visitors-statistics/",
+   "중국: 403 Client Error: Forbidden for url: https://www.jnto.go.jp/statistics/data/visitors-statistics/",
+   "대만: 403 Client Error: Forbidden for url: https://www.jnto.go.jp/statistics/data/visitors-statistics/",
+   "미국: 403 Client Error: Forbidden for url: https://www.jnto.go.jp/statistics/data/visitors-statistics/"
+  ]
+ },
  "usdjpy": {
   "ok": [
    "엔/달러"
@@ -358,7 +368,7 @@
   ],
   "err": []
  },
- "_run": "2026-12-03T22:54:32Z",
+ "_run": "2026-12-04T04:17:17Z",
  "_hs_leaf": {
   "854232": [
    "8542321010",
@@ -456,6 +466,9 @@
    "730539",
    "730590"
   ],
+  "270820": [
+   "2708200000"
+  ],
   "7306": [
    "730611",
    "730619",
@@ -468,9 +481,6 @@
    "730669",
    "730690"
   ],
-  "270820": [
-   "2708200000"
-  ],
   "8456": [
    "845611",
    "845612",
@@ -480,6 +490,11 @@
    "845650",
    "845690"
   ],
+  "8457": [
+   "845710",
+   "845720",
+   "845730"
+  ],
   "842952": [
    "8429521011",
    "8429521012",
@@ -487,11 +502,6 @@
    "8429521022",
    "8429521090",
    "8429529000"
-  ],
-  "8457": [
-   "845710",
-   "845720",
-   "845730"
   ],
   "8458": [
    "845811",
@@ -561,14 +571,14 @@
    "846269",
    "846290"
   ],
-  "1902301010": [
-   "1902301010"
-  ],
   "8463": [
    "846310",
    "846320",
    "846330",
    "846390"
+  ],
+  "1902301010": [
+   "1902301010"
   ],
   "1704": [
    "170410",
