@@ -18,6 +18,7 @@ def fetch(sido,hs,a,b):
     for t in range(3):
         try:
             r=requests.get(API,params={'serviceKey':KEY,'strtYymm':a,'endYymm':b,'HsSgn':hs,'sidoCd':sido},timeout=60)
+            DEBUG.setdefault(f'{sido}_{hs}',r.text[:1500])
             x=ET.fromstring(r.content)
             code=(x.findtext('.//resultCode') or x.findtext('.//returnReasonCode') or '')
             if code not in ('00','0','000'):
@@ -28,6 +29,7 @@ def fetch(sido,hs,a,b):
             err=repr(e)[:120]; time.sleep(3)
     return None,err
 status={'key':bool(KEY),'errors':[],'calls':0}
+DEBUG={}
 cache={}
 if KEY:
     pairs=sorted({(U['sido'][i['sido']],h) for i in U['items'] for h in i['hs']})
@@ -48,7 +50,8 @@ if KEY:
             for r in rows:
                 m=re.sub(r'\D','',r['priodTitle'])[:6]
                 if len(m)!=6 or not r['sggNm']: continue
-                old[f"{m}|{r['sggNm']}"]=round(float(r['expUsdAmt'] or 0)/1000,1)  # 천달러
+                try: old[f"{m}|{r['sggNm']}"]=round(float(str(r['expUsdAmt'] or 0).replace(',',''))/1000,1)  # 천달러
+                except Exception as e: status['errors'].append('parse '+repr(e)[:80])
             time.sleep(0.4)
         json.dump(old,open(p,'w'),ensure_ascii=False,separators=(',',':'))
         cache[(sido,hs)]=old
@@ -56,6 +59,7 @@ else:
     for f in os.listdir('kr/exp_raw'):
         s,h=f[:-5].split('_'); cache[(s,h)]=json.load(open('kr/exp_raw/'+f))
 def norm(s): return re.sub(r'\s','',s)
+json.dump(DEBUG,open('kr/exp_debug.json','w'),ensure_ascii=False,indent=0)
 out={'generated':time.strftime('%FT%TZ',time.gmtime()),'status':status,'unit':'천달러','items':[]}
 for it in U['items']:
     sido=U['sido'][it['sido']]; series={}; alt={}; top={}

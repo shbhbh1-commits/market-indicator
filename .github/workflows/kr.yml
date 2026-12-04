@@ -17,14 +17,14 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -q requests
       - run: python kr/flows.py
-      - run: python kr/exports.py
+      - run: python kr/exports.py || echo EXPORTS_FAILED
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       - name: 커밋
         run: |
           git config user.name 'github-actions'
           git config user.email 'github-actions@users.noreply.github.com'
-          git add dash/kr_flows.json dash/kr_exports.json kr/exp_raw
+          git add dash/kr_flows.json dash/kr_exports.json kr/exp_raw kr/exp_debug.json
           git diff --cached --quiet && exit 0
           git commit -qm "소부장 수출·수급 $(date -u +%F)"
           git pull --rebase -q && git push
