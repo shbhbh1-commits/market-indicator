@@ -11,7 +11,7 @@ for code in U['flows']:
         mv=next((x['value'] for x in j.get('totalInfos',[]) if x['code']=='marketValue'),None)
     except Exception: mv=None
     bd=''
-    for _ in range(3):
+    for _ in range(13 if code in U.get('flows_long',[]) else 3):
         try:
             L=requests.get(f'https://m.stock.naver.com/api/stock/{code}/trend?pageSize=20'+(f'&bizdate={bd}' if bd else ''),headers=H,timeout=20).json()
         except Exception: break
@@ -25,7 +25,7 @@ for code in U['flows']:
     def s(k,n): return sum(r[k]*r['c'] for r in rows[-n:])/1e8 if rows else None
     out['stocks'].append({'code':code,'name':name,'mcap':mv,'last':rows[-1] if rows else None,
         'sum5':{k:round(s(k,5),1) for k in 'foi'} if rows else None,'sum20':{k:round(s(k,20),1) for k in 'foi'} if rows else None,
-        'ret20':round((rows[-1]['c']/rows[-21]['c']-1)*100,1) if len(rows)>21 else None,'rows':rows[-60:]})
+        'ret20':round((rows[-1]['c']/rows[-21]['c']-1)*100,1) if len(rows)>21 else None,'rows':rows[-60:], **({'rows_long':rows} if code in U.get('flows_long',[]) else {})})
     time.sleep(0.8)
 json.dump(out,open('dash/kr_flows.json','w'),ensure_ascii=False,separators=(',',':'))
 print('flows',len(out['stocks']))
