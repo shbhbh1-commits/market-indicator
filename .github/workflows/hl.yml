@@ -1,0 +1,28 @@
+name: 52주 신고가·신저가
+on:
+  schedule:
+    - cron: '40 21 * * 1-5'   # 화~토 06:40 KST (미국 마감 뒤, 일일 갱신 07:30 전)
+  workflow_dispatch:
+  push:
+    paths: ['hl/collect.py','hl/merge.py','.github/workflows/hl.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q requests pandas numpy lxml
+      - run: python hl/collect.py
+      - run: python hl/merge.py
+      - name: 커밋
+        run: |
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add hl/raw_*.json dash/hl_*.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "52주 신고가·신저가 $(date -u +%F)"
+          git pull --rebase -q && git push
