@@ -28,7 +28,7 @@ for r in I:
         issues.append({'level': '경고' if st != '준비 중' else '정보', 'where': '산업 지표 · ' + r['name'], 'what': f"{st} {str(r.get('error') or '')[:80]}"})
 # 3) 일별 파일 신선도 (영업일 기준)
 for f, lim, nm in [('summary', 2, '시장 지표 요약'), ('history', 2, 'VIX·지수 이력'), ('vixts', 2, 'VIX 기간구조'), ('news', 2, '데일리 뉴스'), ('gurus', 4, '대가 발언'),
-                   ('brief', 2, '오늘의 해설'), ('stoic', 2, '아침의 스토아'), ('etf_moves', 3, '펀드 포트 감지'), ('fg_osc', 2, '피어앤그리드 오실레이터'), ('kr_flows', 2, '소부장 수급')]:
+                   ('brief', 2, '오늘의 해설'), ('stoic', 2, '아침의 스토아'), ('etf_moves', 3, '펀드 포트 감지'), ('fg_osc', 2, '피어앤그리드 오실레이터'), ('kr_flows', 2, '소부장 수급'), ('hl_movers', 2, '신고가·신저가·전일 강약세')]:
     d = load(f'dash/{f}.json')
     if d is None: continue
     m = maxdate(d)
@@ -36,6 +36,14 @@ for f, lim, nm in [('summary', 2, '시장 지표 요약'), ('history', 2, 'VIX·
         ds = [s['last']['d'] for s in d.get('stocks', []) if s.get('last')]; m = dt.datetime.strptime(max(ds), '%Y%m%d').date() if ds else None
     if m is None or bdays(m) > lim: issues.append({'level': '경고', 'where': nm, 'what': f'최근 자료 {m} — 영업일 {bdays(m) if m else "?"}일 지연'})
     else: ok.append(f'{nm} {m}')
+C_ = load('dash/cycle.json')
+if C_:
+    a = dt.date.fromisoformat(C_.get('asof', '2000-01-01'))
+    if (TODAY - a).days > 9: issues.append({'level': '경고', 'where': '지금은 어디쯤인가', 'what': f'기준일 {a} — 주간 갱신이 {(TODAY - a).days}일 밀림'})
+    else: ok.append(f'지금은 어디쯤인가 {a}')
+N_ = load('dash/hl_notes.json')
+if N_ and N_.get('week', {}).get('KR') and N_.get('written', '') < N_['week']['KR'][1] and TODAY.weekday() == 6:
+    issues.append({'level': '경고', 'where': '신고가·신저가 사유', 'what': f"이번 주 사유·해설 미작성(마지막 {N_.get('written')})"})
 F = load('dash/fg_osc.json')
 if F:
     for m in F.get('markets', []):
