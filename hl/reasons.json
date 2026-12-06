@@ -1,0 +1,650 @@
+{
+ "week": "2026-11-30~2026-12-04",
+ "written": "2026-12-06",
+ "verdict": [
+  "[사실] 3개 시장 이벤트 92건(신고가 74·신저가 18) 중 신고가는 PQC 보안주(한·미·일)와 헬스케어·필수소비재·보험 방어주에, 신저가는 카지노·부동산·암호화폐·AI인프라(오라클)에 몰렸다.",
+  "[판단] AI 수익성 의구심이 커지는 가운데 자금이 AI 하드웨어에서 보안(AI 응용)과 방어주로 옮겨가는 순환이 뚜렷하며, 12/4 급락은 이 흐름을 재확인한 계기로 보인다."
+ ],
+ "themes": [
+  {
+   "title": "양자내성암호(PQC) 전환 권고 → 보안주 급등·암호화폐 급락",
+   "mkts": "KR·US·JP",
+   "d": "12/2 미 NSA·CISA·백악관 ONCD가 AI발 암호 위협을 들어 PQC 조기 전환을 공동 권고하자 PANW(+14%)·ZS·CRWD 등 사이버보안주가 12/3 급등했다. 한국은 엑스게이트·아이씨티케이·한국정보인증 등이 상한가를 이어갔고 일본도 트렌드마이크로가 1년 만의 고가를 찍었다. 반대로 비트코인은 2년여 만의 저점으로 밀려 코인베이스가 신저가를 기록했다.",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334626-palo-alto-jumps-14-percent-record-461-91-nsa-encryption-warning-december-4-2026-tradingkey"
+  },
+  {
+   "title": "OpenAI 매출 정체 보도 → 12/4 AI·반도체 동반 급락",
+   "mkts": "KR·US·JP",
+   "d": "WSJ가 OpenAI 11월 말 연환산 매출이 약 500억달러로 내부 목표를 약 20% 밑돈다고 보도하자 오라클이 3년 만의 최저가로 밀리고 AMD·브로드컴·엔비디아가 7~8% 급락했다. 코스피는 −5.01%(코스닥 −5.92%, 사이드카)로 7거래일 만에 꺾였고 닛케이도 −2.7%로 6만선을 내줬다. 고쿠사이·SUMCO·레인보우로보틱스 등 장비·소재·로봇주 낙폭이 컸다.",
+   "src": "미디어스",
+   "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319389"
+  },
+  {
+   "title": "방어주 순환: 헬스케어·필수소비재·보험 신고가",
+   "mkts": "US·JP·KR",
+   "d": "AI 변동성이 커지자 자금이 P&G·스머커 같은 필수소비재와 암젠·바이오젠 등 헬스케어, 보험중개주로 옮겨 미국 신고가 상당수를 차지했다. 일본도 다케다·아스텔라스 등 제약과 도쿄해상·MS&AD 보험, 가오·시세이도가 신고가를 썼고, 한국은 급락장에서 롯데웰푸드 등 음식료가 선방했다.",
+   "src": "Finexus",
+   "url": "https://api.finexus.net/api/news/events/1feaafa6-fd26-471d-a242-4353c4d1e68d/html"
+  },
+  {
+   "title": "카지노 업황 악화: 마카오 매출 감소·중국 규제",
+   "mkts": "KR·US",
+   "d": "11월 마카오 카지노 매출이 전년 대비 11% 줄며 6개월 연속 감소했고, 중국이 2027년부터 해외도박 알선을 처벌하는 규정을 내놨다. 라스베이거스샌즈가 주간 −11.6%로 신저가를 기록했고, 한국은 롯데관광개발이 11월 카지노 매출 −26%로 주간 −26%, GKL·강원랜드도 신저가였다.",
+   "src": "Casino.org",
+   "url": "https://www.casino.org/news/macau-losing-streak-hits-six-months-november-revenue-drops-11/"
+  },
+  {
+   "title": "금리 인상 사이클 → 부동산·리츠 약세",
+   "mkts": "KR·JP",
+   "d": "한은 인상(11/26, 3.25%)과 일본은행 12월 인상 관측으로 금리 부담이 커지며 일본 부동산 업종이 주간 하위권(−1.98%)에 머물렀고 도큐부동산·도큐·게이오가 신저가를 냈다. 한국에서는 변동금리 차입 비중이 큰 ESR켄달스퀘어리츠가 목표가 하향과 함께 신저가로 밀렸다.",
+   "src": "Yahoo!ファイナンス(株探)",
+   "url": "https://finance.yahoo.co.jp/news/detail/858896b5856e20b07b7efcc6f09c7578725c5112"
+  },
+  {
+   "title": "개별 이벤트: 지분 경쟁·공개매수·임상",
+   "mkts": "KR·US",
+   "d": "한진칼은 호반그룹과 조원태 회장 측 지분 경쟁으로 두 배 넘게 올라 12/2 신고가를 찍은 뒤 12/4 −16% 급락했다. 롯데렌탈은 TPG 측 5만9천원 공개매수(12/3 종료)에 맞춰 신고가를 기록했다. 바이오젠은 루푸스 3상 일부 성공에 급등했고, 코오롱티슈진은 TG-C 3상 결과를 앞두고 급락했다.",
+   "src": "OBC 더원방송",
+   "url": "https://www.theonetv.kr/news/articleView.html?idxno=256866"
+  }
+ ],
+ "events": {
+  "KR:180640": {
+   "reason": "호반그룹과 조원태 회장 측 지분 경쟁으로 10월 말 12만원대에서 12/3 26만원대 후반까지 두 배 넘게 올라 12/2 신고가를 찍었고, 12/4에는 단기 급등 부담·차익실현으로 16% 급락했다.",
+   "basis": "보도",
+   "src": "OBC 더원방송",
+   "url": "https://www.theonetv.kr/news/articleView.html?idxno=256866"
+  },
+  "KR:089860": {
+   "reason": "TPG 측 렉시콘코리아홀드코가 주당 5만9천원에 지분 38.83% 공개매수(11/6~12/3)를 진행하면서 주가가 공개매수가 근처로 수렴해 신고가를 기록했다.",
+   "basis": "보도",
+   "src": "인베스팅닷컴",
+   "url": "https://kr.investing.com/news/stock-market-news/article-2163331"
+  },
+  "KR:356680": {
+   "reason": "[양자내성암호·보안] 12/2 미 NSA·CISA·백악관 ONCD가 양자내성암호(PQC) 조기 전환을 권고하고 국정원도 PQC 전환 지침 초안을 내놓으며 12/3·12/4 이틀 연속 상한가를 기록, 주간 +121%.",
+   "basis": "보도",
+   "src": "마켓잉크",
+   "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16400"
+  },
+  "KR:456010": {
+   "reason": "[양자내성암호·보안] PQC 보안칩 업체로 美 PQC 전환 권고 직후인 12/3 상한가(+29.96%)를 기록하는 등 양자보안 대표주로 부각됐다. 기존 BTQ 계약은 2025년 공시분이라 신규 수주는 아니다.",
+   "basis": "보도",
+   "src": "더체크",
+   "url": "https://thecheck.co.kr/?p=9180"
+  },
+  "KR:053300": {
+   "reason": "[양자내성암호·보안] NIST 표준 PQC를 적용한 공동인증서 솔루션 상용화가 부각되며 12/4 상한가(+29.94%)로 마감했다.",
+   "basis": "보도",
+   "src": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2657133"
+  },
+  "KR:263860": {
+   "reason": "[양자내성암호·보안] 美 PQC 전환 권고 이후 보안주 매수세가 몰려 12/3 +5.65%, 12/4 장초반 약 19% 오르며 신고가를 경신했다.",
+   "basis": "보도",
+   "src": "마켓잉크",
+   "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16400"
+  },
+  "KR:053800": {
+   "reason": "[양자내성암호·보안] 양자보안·보안주 동반 강세로 12/4 장중 신고가를 찍었으나, 직접 암호전환 수혜주 대비 상승폭은 작았고 주간으로는 하락 마감했다.",
+   "basis": "보도",
+   "src": "더체크",
+   "url": "https://thecheck.co.kr/?p=9180"
+  },
+  "KR:079940": {
+   "reason": "[양자내성암호·보안] 개별 뉴스 미확인 — 추정: 인증서·호스팅 업체로 PQC·보안 테마 확산 속 12/2 신고가.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "KR:012030": {
+   "reason": "개별 뉴스 미확인 — 추정: IT서비스(SI) 계열로 보안·IT서비스주 동반 강세에 올라탄 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "KR:251970": {
+   "reason": "개별 뉴스 미확인 — 추정: 화장품 용기업체로 K뷰티 수출 호조 기대가 이어지며 12/1 신고가.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "KR:290550": {
+   "reason": "개별 뉴스 미확인 — 추정: 11/30 신고가 이후 차익실현으로 주간 −14.7%, 12/4 시장 급락이 겹친 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "KR:092870": {
+   "reason": "12/3 필라델피아 반도체지수 +3.9%와 골드만삭스의 마이크론 상향, 키움증권의 사상 최대 실적·삼성 DRAM 테스터 공급 전망이 겹쳐 12/4 장중 신고가.",
+   "basis": "보도",
+   "src": "와이드경제",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=305611"
+  },
+  "KR:029460": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/3 美 반도체주 반등에 국내 반도체 장비주가 동반 강세를 보인 흐름(주간 +11.9%).",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "KR:036710": {
+   "reason": "자회사 심텍이 12/2 장중 7%대 오르는 등 반도체 기판주 강세가 지주사로 번지며 12/3 신고가(12/4 심텍은 −9%대 반락).",
+   "basis": "추정",
+   "src": "중앙이코노미뉴스",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=568128"
+  },
+  "KR:054950": {
+   "reason": "외국인 대량 순매수가 유입되며 12/1 52주 신고가를 경신했다(수급 요인).",
+   "basis": "보도",
+   "src": "네이트 뉴스",
+   "url": "https://m.news.nate.com/view/20261201n09151"
+  },
+  "KR:204620": {
+   "reason": "외국인 14거래일 연속 순매수 보도 등 수급 개선 속 신고가. 별도 실적·공시 뉴스는 미확인 — 추정: 외국인 관광객 택스리펀드 수요 기대.",
+   "basis": "추정",
+   "src": "네이트 뉴스",
+   "url": "https://m.news.nate.com/view/20261202n11911"
+  },
+  "KR:030200": {
+   "reason": "개별 뉴스 미확인 — 추정: 해킹 보상 종료·가입자 이탈 등으로 3분기 영업익이 6.1% 줄어든 실적 부진(11/10 보도)이 누적되며 신저가.",
+   "basis": "추정",
+   "src": "콕스뉴스",
+   "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=6660"
+  },
+  "KR:035250": {
+   "reason": "[카지노·마카오 부진] 개별 뉴스 미확인 — 추정: 11월 마카오 카지노 매출 −11%, 중국 해외도박 규제 발표, 동종 롯데관광개발 11월 카지노 매출 −26% 등 업종 심리 위축.",
+   "basis": "추정",
+   "src": "Casino.org",
+   "url": "https://www.casino.org/news/macau-losing-streak-hits-six-months-november-revenue-drops-11/"
+  },
+  "KR:032350": {
+   "reason": "[카지노·마카오 부진] 12/1 공시된 11월 카지노 매출이 전년 대비 26.1%(전월 대비 39.3%) 급감하며 12/1 −18.9%, 12/2 추가 하락해 주간 −26.1%.",
+   "basis": "보도",
+   "src": "잡포스트",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242474"
+  },
+  "KR:114090": {
+   "reason": "[카지노·마카오 부진] 메리츠증권이 12/1 강남코엑스점 임대차 갱신에 따른 리스이자·마케팅비 부담을 이유로 목표가를 1만7천원→1만4천원으로 낮췄다.",
+   "basis": "보도",
+   "src": "아시아경제",
+   "url": "https://view.asiae.co.kr/article/2026120115243122214"
+  },
+  "KR:365550": {
+   "reason": "[금리 인상·부동산 약세] 신한투자증권이 11/27 금리 상승에 따른 조달비용 증가(변동금리 차입 약 89%)를 이유로 목표가를 16.7% 낮췄고, 11/26 한은 인상(3.25%)도 부담.",
+   "basis": "보도",
+   "src": "서플(머니투데이 인용)",
+   "url": "https://supple.kr/news/cmwy7g53ekgtrkwp87n8cqeu5"
+  },
+  "KR:069260": {
+   "reason": "개별 뉴스 미확인 — 추정: 화학 업황 부진 지속 속 12/3 신저가.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:4704": {
+   "reason": "[양자내성암호·보안] 美 정부의 'AI 위협'·PQC 전환 권고 발표에 1년 만의 고가를 기록했다(12/4 +3%).",
+   "basis": "보도",
+   "src": "日本経済新聞(헤드라인)",
+   "url": "https://www.nikkei.com/article/DGXZQOFL041KE0U6A201C2000000/"
+  },
+  "JP:3697": {
+   "reason": "12/4 게임 테스트 신규 서비스(ネムラナイforゲームテスト) 출시 발표로 +7.6% 오르며 신고가.",
+   "basis": "보도",
+   "src": "財経新聞(株探)",
+   "url": "https://www.zaikei.co.jp/article/20261205/880710.html"
+  },
+  "JP:4307": {
+   "reason": "이번 주 상장 이래 최고가 종목 목록에 포함. 개별 뉴스 미확인 — 추정: AI·반도체 매도 속 IT서비스·보안 관련 대형주로 매수 이동.",
+   "basis": "추정",
+   "src": "株探",
+   "url": "https://s.kabutan.jp/news/n202612050149"
+  },
+  "JP:6532": {
+   "reason": "개별 뉴스 미확인 — 추정: 컨설팅·IT서비스주가 정보서비스 대형주 매수 흐름에 동반 강세(주간 +7.6%).",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:3402": {
+   "reason": "오카산증권의 목표주가 상향으로 상장 이래 최고가를 경신했다.",
+   "basis": "보도",
+   "src": "株探",
+   "url": "https://s.kabutan.jp/news/n202612050149"
+  },
+  "JP:8725": {
+   "reason": "2주 연속 상장 이래 최고가. 개별 뉴스 미확인 — 추정: 일본은행 12월 인상 기대(운용수익 개선)와 대규모 자사주 매입 등 주주환원.",
+   "basis": "추정",
+   "src": "株探",
+   "url": "https://s.kabutan.jp/news/n202612050149"
+  },
+  "JP:8766": {
+   "reason": "개별 뉴스 미확인 — 추정: 일본은행 인상 기대에 따른 운용수익 개선 기대와 방어주 선호로 보험주 동반 신고가.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:4502": {
+   "reason": "[방어주 순환] 美 헬스케어주 강세가 순풍이 되며 연초 이후 최고가를 기록했다는 보도.",
+   "basis": "보도",
+   "src": "日本経済新聞(헤드라인)",
+   "url": "https://www.nikkei.com/article/DGXZQOFL031GY0T01C26A2000000/"
+  },
+  "JP:4503": {
+   "reason": "[방어주 순환] 2주 연속 상장 이래 최고가. AI·반도체 매도 속 의약품 등 방어 업종으로 자금 이동(추정 포함).",
+   "basis": "추정",
+   "src": "株探",
+   "url": "https://s.kabutan.jp/news/n202612050149"
+  },
+  "JP:4523": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 美 헬스케어 강세와 비AI 방어주 선호에 의약품주 동반 신고가.",
+   "basis": "추정",
+   "src": "日本経済新聞(헤드라인)",
+   "url": "https://www.nikkei.com/article/DGXZQOFL031GY0T01C26A2000000/"
+  },
+  "JP:4578": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 의약품 업종 순환매에 동반 신고가.",
+   "basis": "추정",
+   "src": "日本経済新聞(헤드라인)",
+   "url": "https://www.nikkei.com/article/DGXZQOFL031GY0T01C26A2000000/"
+  },
+  "JP:4452": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: AI·반도체 급락 속 생활필수품 방어주 선호.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:4911": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 경기방어·소비주로 자금 이동 속 신고가.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:9735": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 보안서비스 방어주에 PQC·보안 테마가 겹친 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:9602": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 경기 둔감 콘텐츠·부동산 보유주로 매수 유입.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:7751": {
+   "reason": "개별 뉴스 미확인 — 추정: AI 하드웨어 매도와 달리 저평가·주주환원 대형주로 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:4901": {
+   "reason": "개별 뉴스 미확인 — 추정: 헬스케어·소재 겸업 대형주로 방어적 매수 유입.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:9009": {
+   "reason": "개별 뉴스 미확인 — 추정: 사철주 약세 속에서도 개별 수급으로 신고가(배경 미확인).",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:7201": {
+   "reason": "12/2 하루 −8% 급락해 연중 최저가. 일부 매체는 멕시코 공장 매각, EU 하이브리드차 세이프가드, 자동차 부문 영업적자 지속을 거론했다.",
+   "basis": "추정",
+   "src": "CarLife Signal(블로그)",
+   "url": "https://carlife.mekameka-tool.com/2026/12/03/%E3%80%90%E8%A1%9D%E6%92%83%E3%81%AE%E6%80%A5%E8%90%BD%E3%80%91%E6%97%A5%E7%94%A3%E8%87%AA%E5%8B%95%E8%BB%8A%E3%81%8C%E3%83%9E%E3%82%A4%E3%83%8A%E3%82%B97-97%E3%81%AE%E5%A4%A7%E5%B9%85%E5%AE%89/"
+  },
+  "JP:7211": {
+   "reason": "개별 뉴스 미확인 — 추정: 닛산 급락 등 일본 완성차 약세와 엔화 강세 우려가 겹친 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "JP:6753": {
+   "reason": "개별 뉴스 미확인 — 추정: 상반기 영업익 −55% 부진 여파 지속; 12/4 가메야마 공장 르네사스 매각 보도는 주가 영향 불분명.",
+   "basis": "추정",
+   "src": "Yahoo!ファイナンス(AI 요약)",
+   "url": "https://finance.yahoo.co.jp/quote/6753.T/ai-topics"
+  },
+  "JP:4755": {
+   "reason": "11월 라쿠텐증권 정보유출(최대 1,125만 계좌 영향 가능)로 2년여 만의 저점을 찍은 뒤 약세가 이어지며 신저가.",
+   "basis": "보도",
+   "src": "The Star(Bloomberg)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/11/18/rakuten-bank-shares-tank-as-securities-arm-faces-data-breach"
+  },
+  "JP:3289": {
+   "reason": "[금리 인상·부동산 약세] 일본은행 12월 인상 관측에 금리 상승을 꺼린 매도로 부동산주가 약세(12/2 보도), 주간 업종 수익률 최하위권(−1.98%).",
+   "basis": "보도",
+   "src": "日本経済新聞(헤드라인)",
+   "url": "https://www.nikkei.com/article/DGXZQOUB0234Z0S6A201C2000000/"
+  },
+  "JP:9005": {
+   "reason": "[금리 인상·부동산 약세] 개별 뉴스 미확인 — 추정: 부동산 비중이 큰 사철주로 금리 상승·부동산주 약세에 동반 신저가.",
+   "basis": "추정",
+   "src": "日本経済新聞(헤드라인)",
+   "url": "https://www.nikkei.com/article/DGXZQOUB0234Z0S6A201C2000000/"
+  },
+  "JP:9008": {
+   "reason": "[금리 인상·부동산 약세] 개별 뉴스 미확인 — 추정: 사철·부동산 복합주로 금리 상승 부담에 신저가.",
+   "basis": "추정",
+   "src": "日本経済新聞(헤드라인)",
+   "url": "https://www.nikkei.com/article/DGXZQOUB0234Z0S6A201C2000000/"
+  },
+  "US:PANW": {
+   "reason": "[양자내성암호·보안] 12/2 NSA·CISA·ONCD의 PQC 조기 전환 공동 권고로 12/3 +14.2% 급등해 사상 최고가($461.91) 마감, 주간 +27%.",
+   "basis": "보도",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334626-palo-alto-jumps-14-percent-record-461-91-nsa-encryption-warning-december-4-2026-tradingkey"
+  },
+  "US:OKTA": {
+   "reason": "[양자내성암호·보안] 12/1 실적(연 가이던스 상향, 4Q cRPO 둔화)엔 약세였으나 12/3 사이버보안주 급등에 +10.4% 오르며 신고가.",
+   "basis": "보도",
+   "src": "Finviz",
+   "url": "https://finviz.com/news/428918/okta-edges-past-the-whisper-and-raises-again-but-a-softer-q4-crpo-and-margin-outlook-complicates-a-crowded-rally"
+  },
+  "US:GEN": {
+   "reason": "[양자내성암호·보안] 개별 뉴스 미확인 — 추정: PQC 권고 이후 사이버보안주 동반 강세.",
+   "basis": "추정",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334626-palo-alto-jumps-14-percent-record-461-91-nsa-encryption-warning-december-4-2026-tradingkey"
+  },
+  "US:VRSN": {
+   "reason": "[양자내성암호·보안] 개별 뉴스 미확인 — 추정: 인터넷 인프라·인증 관련주로 암호 전환 수요 기대에 동반 강세.",
+   "basis": "추정",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334626-palo-alto-jumps-14-percent-record-461-91-nsa-encryption-warning-december-4-2026-tradingkey"
+  },
+  "US:MSI": {
+   "reason": "개별 뉴스 미확인 — 추정: 공공안전 통신·보안 장비주로 방어적 성장주 선호와 보안 테마 수혜.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:BIIB": {
+   "reason": "12/3 루푸스 신약 리티필리맙의 피부형(CLE) 3상 AMETHYST가 1차·주요 2차 지표를 충족해 장중 +17%(전신형 SLE 3상은 실패).",
+   "basis": "보도",
+   "src": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/biogen-stock-jumps-lupus-litifilimab-trial-results-2026-12-03"
+  },
+  "US:AMGN": {
+   "reason": "[헬스케어 순환] 웰스파고가 12/2 추가 상승 여력을 제시(상향)했고, 같은 날 헬스케어가 S&P500 최고 업종(+2% 안팎)이었다.",
+   "basis": "보도",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html"
+  },
+  "US:REGN": {
+   "reason": "[헬스케어 순환] 개별 뉴스 미확인 — 추정: AI·반도체 자금이 헬스케어로 이동하는 순환매(12/2 헬스케어 업종 1위) 속 신고가.",
+   "basis": "추정",
+   "src": "QUE.com",
+   "url": "https://que.com/the-great-rotation-dow-posts-seventh-straight-win-as-ai-stocks-stall/"
+  },
+  "US:EW": {
+   "reason": "[헬스케어 순환] 개별 뉴스 미확인 — 추정: AI·반도체 자금이 헬스케어로 이동하는 순환매(12/2 헬스케어 업종 1위) 속 신고가.",
+   "basis": "추정",
+   "src": "QUE.com",
+   "url": "https://que.com/the-great-rotation-dow-posts-seventh-straight-win-as-ai-stocks-stall/"
+  },
+  "US:LH": {
+   "reason": "[헬스케어 순환] 개별 뉴스 미확인 — 추정: AI·반도체 자금이 헬스케어로 이동하는 순환매(12/2 헬스케어 업종 1위) 속 신고가.",
+   "basis": "추정",
+   "src": "QUE.com",
+   "url": "https://que.com/the-great-rotation-dow-posts-seventh-straight-win-as-ai-stocks-stall/"
+  },
+  "US:DGX": {
+   "reason": "[헬스케어 순환] 개별 뉴스 미확인 — 추정: AI·반도체 자금이 헬스케어로 이동하는 순환매(12/2 헬스케어 업종 1위) 속 신고가.",
+   "basis": "추정",
+   "src": "QUE.com",
+   "url": "https://que.com/the-great-rotation-dow-posts-seventh-straight-win-as-ai-stocks-stall/"
+  },
+  "US:WAT": {
+   "reason": "[헬스케어 순환] 개별 뉴스 미확인 — 추정: AI·반도체 자금이 헬스케어로 이동하는 순환매(12/2 헬스케어 업종 1위) 속 신고가.",
+   "basis": "추정",
+   "src": "QUE.com",
+   "url": "https://que.com/the-great-rotation-dow-posts-seventh-straight-win-as-ai-stocks-stall/"
+  },
+  "US:PG": {
+   "reason": "[방어주 순환] OpenAI 매출 부진 보도로 AI주가 흔들리자 필수소비재로 자금이 이동하는 이른바 '치약 랠리' 속 신고가.",
+   "basis": "보도",
+   "src": "Finexus",
+   "url": "https://api.finexus.net/api/news/events/1feaafa6-fd26-471d-a242-4353c4d1e68d/html"
+  },
+  "US:SJM": {
+   "reason": "[방어주 순환] 11/24 FY27 조정 EPS 가이던스 상향(관세 환급 효과 포함) 이후 필수소비재 선호가 겹치며 주간 +7.3% 신고가. 이번 주 개별 뉴스는 미확인.",
+   "basis": "추정",
+   "src": "J.M. Smucker IR",
+   "url": "https://investors.jmsmucker.com/news/news-details/2026/The-J-M--Smucker-Co--Announces-Fiscal-Year-2027-Second-Quarter-Results-and-Updates-Full-Year-Fiscal-2027-Outlook/default.aspx"
+  },
+  "US:TGT": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 필수소비 유통주로 방어적 매수 유입.",
+   "basis": "추정",
+   "src": "Finexus",
+   "url": "https://api.finexus.net/api/news/events/1feaafa6-fd26-471d-a242-4353c4d1e68d/html"
+  },
+  "US:DIS": {
+   "reason": "[방어주 순환] P&G와 함께 방어주 랠리 속 52주 신고가를 기록했다는 보도(헤드라인 기준).",
+   "basis": "보도",
+   "src": "Kalkine",
+   "url": "https://kalkine.com/news/general-news/how-procter-gamble-and-disney-hit-52-week-highs-as-defensive-stocks-rallied"
+  },
+  "US:AWK": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 수도 유틸리티로 금리·AI 변동성 속 방어 수요.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:WEC": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 전력 유틸리티로 금리·AI 변동성 속 방어 수요.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:AJG": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 경기·AI 민감도가 낮은 보험중개주로 순환매가 이어진 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:MRSH": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 경기·AI 민감도가 낮은 보험중개주로 순환매가 이어진 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:WTW": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 경기·AI 민감도가 낮은 보험중개주로 순환매가 이어진 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:AIZ": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 보험주 방어 선호 속 11/30 신고가.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:ICE": {
+   "reason": "개별 뉴스 미확인 — 추정: 변동성 확대에 따른 거래량 증가 기대와 안정적 데이터 수익의 방어적 성격.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:NDAQ": {
+   "reason": "개별 뉴스 미확인 — 추정: 변동성 확대에 따른 거래량 증가 기대와 안정적 데이터 수익의 방어적 성격.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:DRI": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 외식 소비주로 AI주에서 빠진 자금이 유입된 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:SBUX": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 외식 소비주로 AI주에서 빠진 자금이 유입된 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:YUM": {
+   "reason": "[방어주 순환] 개별 뉴스 미확인 — 추정: 외식 소비주로 AI주에서 빠진 자금이 유입된 흐름.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:ADP": {
+   "reason": "개별 뉴스 미확인 — 추정: AI 고밸류주 대비 저평가·현금흐름 안정 종목으로 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:VLTO": {
+   "reason": "개별 뉴스 미확인 — 추정: AI 고밸류주 대비 저평가·현금흐름 안정 종목으로 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:EXPD": {
+   "reason": "개별 뉴스 미확인 — 추정: AI 고밸류주 대비 저평가·현금흐름 안정 종목으로 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:OMC": {
+   "reason": "개별 뉴스 미확인 — 추정: AI 고밸류주 대비 저평가·현금흐름 안정 종목으로 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:CDW": {
+   "reason": "개별 뉴스 미확인 — 추정: AI 고밸류주 대비 저평가·현금흐름 안정 종목으로 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:BBY": {
+   "reason": "개별 뉴스 미확인 — 추정: AI 고밸류주 대비 저평가·현금흐름 안정 종목으로 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:LYV": {
+   "reason": "개별 뉴스 미확인 — 추정: AI 고밸류주 대비 저평가·현금흐름 안정 종목으로 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:ALLE": {
+   "reason": "개별 뉴스 미확인 — 추정: 산업재·소재 대형주로 비AI 경기민감주 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:MAS": {
+   "reason": "개별 뉴스 미확인 — 추정: 산업재·소재 대형주로 비AI 경기민감주 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:APD": {
+   "reason": "개별 뉴스 미확인 — 추정: 산업재·소재 대형주로 비AI 경기민감주 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:DD": {
+   "reason": "개별 뉴스 미확인 — 추정: 산업재·소재 대형주로 비AI 경기민감주 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:NDSN": {
+   "reason": "개별 뉴스 미확인 — 추정: 산업재·소재 대형주로 비AI 경기민감주 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:EMR": {
+   "reason": "개별 뉴스 미확인 — 추정: 산업재·소재 대형주로 비AI 경기민감주 순환매.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  },
+  "US:COIN": {
+   "reason": "[양자내성암호·보안] 빅테크의 암호 강화 공동 촉구가 암호화폐 보안 우려로 번져 12/3 비트코인 −10.6%(2년여 만의 저점), 코인베이스 −9.9%.",
+   "basis": "보도",
+   "src": "TIKR",
+   "url": "https://www.tikr.com/blog/coinbase-sank-10-as-encryption-fears-hit-bitcoin-jefferies-sees-55-upside-from-here"
+  },
+  "US:ORCL": {
+   "reason": "[AI·반도체 급락] 12/4 WSJ의 OpenAI 연환산 매출 약 500억달러 정체(내부 목표 대비 약 20% 미달) 보도로 핵심 고객 리스크가 부각돼 −9.4%, 3년 만에 100달러 밑.",
+   "basis": "보도",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/"
+  },
+  "US:LVS": {
+   "reason": "[카지노·마카오 부진] 11월 마카오 카지노 매출 −11%(6개월 연속 감소)와 중국의 해외도박 규제 발표, 11/30 대형 IB의 투자의견 하향이 겹쳐 주간 −11.6%.",
+   "basis": "보도",
+   "src": "Casino.org",
+   "url": "https://www.casino.org/news/macau-losing-streak-hits-six-months-november-revenue-drops-11/"
+  },
+  "US:HRL": {
+   "reason": "12/3 4분기 매출·EPS가 예상을 밑돌고 FY27 EPS 가이던스($1.32~1.42)도 컨센서스를 하회해 약 −12%, 2013년 이후 최저.",
+   "basis": "보도",
+   "src": "Motley Fool",
+   "url": "https://fool.com/investing/2026/12/03/why-hormel-stock-tanked-by-almost-12-today"
+  },
+  "US:HBAN": {
+   "reason": "개별 뉴스 미확인 — 추정: 연준 인상 예상 속 지역은행 조달비용·신용 우려로 12/3 신저가.",
+   "basis": "추정",
+   "src": "",
+   "url": ""
+  }
+ },
+ "movers": {
+  "2026-12-04:US:FTNT": "정부·빅테크의 PQC 전환 촉구로 방화벽 교체 수요 기대가 커지며 사이버보안주 강세 지속(TradingKey).",
+  "2026-12-04:US:AKAM": "개별 뉴스 미확인 — 추정: SentinelOne 호실적·PQC 권고로 사이버보안주 동반 강세.",
+  "2026-12-04:US:ULTA": "3분기 매출 +7.8%·EPS $5.90로 예상을 넘고 연간 가이던스를 올렸다(Unusual Whales).",
+  "2026-12-04:US:F": "모건스탠리가 에너지저장 사업 가치와 원가 하락을 들어 투자의견을 올렸다(StocksToTrade).",
+  "2026-12-04:US:COO": "12/3 4분기·연간 실적(연 FCF +64%)과 1분기 가이던스 발표 후 상승(Vision Monday).",
+  "2026-12-04:US:COHR": "OpenAI 매출 목표 미달 보도로 AI 데이터센터 광부품 수요 둔화 우려(TIKR).",
+  "2026-12-04:US:ORCL": "핵심 고객 OpenAI의 매출 정체 보도에 3년 만의 최저가, 회사채 금리도 급등(Motley Fool).",
+  "2026-12-04:US:MPWR": "OpenAI 보도발 고밸류 반도체 매도와 AI 전력칩 점유율 우려가 겹침(TradingKey).",
+  "2026-12-04:US:AMD": "OpenAI 연환산 매출 정체 보도로 AI 반도체 일제 급락(미디어스·WSJ 보도 인용).",
+  "2026-12-04:US:AVGO": "OpenAI 매출 정체 보도와 실적 발표 앞둔 경계로 AI 반도체 동반 급락(미디어스).",
+  "2026-12-04:JP:3697": "게임 테스트 신규 서비스 출시 발표(株探).",
+  "2026-12-04:JP:6702": "양자컴퓨터 관련주 강세가 지지(株探).",
+  "2026-12-04:JP:4307": "개별 뉴스 미확인 — 추정: 정보서비스 대형주·보안 관련 매수 흐름.",
+  "2026-12-04:JP:4704": "美 NSA의 보안 강화 권고에 1년 만의 고가(株探·日経).",
+  "2026-12-04:JP:9064": "개별 뉴스 미확인 — 추정: AI주 급락 속 내수 방어주로 매수.",
+  "2026-12-04:JP:6525": "OpenAI 매출 정체 보도로 반도체 장비주 급락, 닛케이 6만 붕괴(OANDA).",
+  "2026-12-04:JP:3436": "AI·반도체 관련주 일제 하락 속 −10%(LIMO).",
+  "2026-12-04:JP:4004": "개별 뉴스 미확인 — 추정: OpenAI 보도발 AI·반도체 소재주 동반 급락.",
+  "2026-12-04:JP:5706": "개별 뉴스 미확인 — 추정: AI·반도체 소재 차익실현(주간 비철금속 업종은 +8.6%).",
+  "2026-12-04:JP:5016": "AI·반도체 관련주 일제 하락 속 −8.6%(LIMO).",
+  "2026-12-04:KR:065350": "새 검증 결과 없이 초전도체 테마 매수로 상한가(이투데이).",
+  "2026-12-04:KR:089970": "美 반도체지수 +3.9%·마이크론 상향에 반도체 장비주 동반 강세(와이드경제).",
+  "2026-12-04:KR:280360": "급락장 속 음식료 방어주 선호와 연말 수요·K푸드 수출 기대(핀포인트뉴스).",
+  "2026-12-04:KR:001800": "개별 뉴스 미확인 — 추정: 급락장 속 음식료 방어주로 매수 유입.",
+  "2026-12-04:KR:081660": "개별 뉴스 미확인 — 추정: 소비 방어주 매수와 11/30 대신증권 목표가 5.2만원 리포트.",
+  "2026-12-04:KR:347700": "공시·뉴스 없이 단기 차익실현으로 −17.6%(재경일보 추정).",
+  "2026-12-04:KR:180640": "지분경쟁 기대에 두 배 넘게 오른 뒤 차익실현으로 −16%(OBC 더원방송).",
+  "2026-12-04:KR:950160": "이달 TG-C 美 3상 결과 발표를 앞둔 불확실성에 급락(뉴스1).",
+  "2026-12-04:KR:277810": "AI 수익성 우려 속 코스닥 로봇주 급락, 사이드카 발동(미디어스).",
+  "2026-12-04:KR:437730": "개별 뉴스 미확인 — 추정: 로봇·AI 부품주 동반 급락과 적자 지속 부담."
+ },
+ "movers_line": "전일(12/4) 강세: 美 FTNT·AKAM(PQC·보안 수요), ULTA(실적·가이던스 상향), F(투자의견 상향); 日 SHIFT(신규 서비스)·후지쯔(양자); 韓 신성델타테크(초전도체 테마)·브이엠(반도체장비). 약세: OpenAI 매출 정체 보도에 ORCL·AMD·AVGO·COHR, 고쿠사이·SUMCO 급락; 韓 한진칼 차익실현, 코오롱티슈진 임상 경계, 레인보우로보틱스 로봇주 급락.",
+ "lead_note": [
+  "[사실] 반도체: 메모리 수출 증가율(3개월 합 전년비)은 10월 +293%로 아직 오르는데, 반도체 주가의 전년비는 5월에 정점을 찍고 내려왔습니다. 주가를 2~4개월 앞당겨 맞출 때 상관이 가장 높습니다(한국 장비·부품 r 0.96, 21개월).",
+  "[사실] 전력기기·기계·강관도 같은 모양입니다. 주가는 4~5월에 꺾였고 변압기(+38%)·공작기계(+17%)·강관 대미(+152%) 수출은 10월까지 개선 중입니다.",
+  "[사실] 자동차는 반대입니다. 자동차 수출 증가율은 2025년 9월에 먼저 꺾였고 주가는 2026년 2월에 뒤따랐습니다. 화장품·음식료는 수출과 주가가 함께 좋아지는 중입니다.",
+  "[판단] 이번 하락에서 주가는 수출 지표보다 평균 2~5개월 먼저 꺾였습니다. 수출이 아직 좋다는 이유만으로 버티기보다, 수출 증가율이 꺾이는 시점(관세청 매월 1·11·21일)과 주가 저점이 맞물리는지를 봐야 합니다. 표본이 21개월뿐이고 모든 상승기를 한 번만 담고 있어 시차 수치는 참고용입니다."
+ ],
+ "couple_note": [
+  "[사실] 반도체·장비·전력기기는 한·미·일이 같이 움직입니다(최근 13주 주간수익률 상관 0.76~0.95). 12/4 오픈AI 매출 보도로 세 나라 AI·반도체가 동시에 빠졌습니다.",
+  "[사실] 한국만 따로 간 곳은 소프트웨어(4주 +23%, 미국 +2%)와 운송(13주 +17%)입니다. 양자내성암호 테마와 한진칼 지분 경쟁처럼 국내 재료가 컸습니다. 반대로 미국·일본에서 신고가가 나온 제약·보험·필수소비재 같은 방어주는 한국에서 신고가가 거의 없습니다.",
+  "[판단] 하락장의 방어주 피난처가 한국에는 약합니다. 한국이 미·일보다 낙폭이 큰 이유 중 하나입니다."
+ ]
+}

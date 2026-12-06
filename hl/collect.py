@@ -38,8 +38,8 @@ US_RULES = [
     ('미디어·엔터·게임', ['movies', 'broadcasting', 'cable', 'publishing', 'advertising', 'interactive home', 'entertainment']),
     ('통신', ['telecom']), ('자동차·부품', ['automobile', 'automotive parts', 'tires', 'motorcycle']),
     ('전력기기·전선', ['electrical components', 'heavy electrical']), ('방산·항공우주', ['aerospace']),
-    ('기계·설비', ['machinery', 'industrial', 'trading companies']), ('건설·건자재', ['building', 'construction', 'homebuilding']),
-    ('화학', ['chemical', 'fertilizer', 'industrial gases']), ('정유·에너지', ['oil', 'gas refining', 'coal']),
+    ('화학', ['chemical', 'fertilizer', 'industrial gases']),
+    ('기계·설비', ['machinery', 'industrial conglomerates', 'trading companies', 'electrical', 'diversified support']), ('건설·건자재', ['building', 'construction', 'homebuilding']), ('정유·에너지', ['oil', 'gas refining', 'coal']),
     ('철강·비철·소재', ['steel', 'copper', 'gold', 'aluminum', 'metals', 'mining', 'paper', 'packaging', 'containers']),
     ('제약·바이오·헬스', ['pharma', 'biotech', 'health', 'life sciences', 'managed']),
     ('금융', ['bank', 'insurance', 'capital markets', 'asset management', 'exchanges', 'consumer finance', 'investment banking', 'transaction', 'financial', 'reinsurance', 'insurance brokers']),
@@ -52,7 +52,7 @@ JP_RULES = [
     ('화장품·음식료', ['foods', 'fishery']), ('유통·소비재', ['textile', 'retail', 'services', 'other manufacturing']),
     ('철강·비철·소재', ['pulp', 'glass', 'steel', 'nonferrous', 'mining', 'rubber']), ('화학', ['chemical']),
     ('제약·바이오·헬스', ['pharma']), ('정유·에너지', ['petroleum']), ('상사·지주·기타', ['trading']),
-    ('건설·건자재', ['construction']), ('기계·설비', ['machinery']) , ('IT하드웨어·전자', ['electric machinery', 'precision']),
+    ('건설·건자재', ['construction']), ('IT하드웨어·전자', ['electric machinery', 'precision']), ('기계·설비', ['machinery']),
     ('조선', ['shipbuilding']), ('자동차·부품', ['automobile', 'other transportation']),
     ('금융', ['bank', 'financ', 'securities', 'insurance']), ('부동산', ['real estate']),
     ('운송·물류', ['railway', 'land transport', 'marine transport', 'air transport', 'warehous']),
@@ -63,7 +63,7 @@ JP_FIX = {'8035': '반도체장비·부품', '6857': '반도체장비·부품', 
           '7011': '방산·항공우주', '7012': '방산·항공우주', '7013': '방산·항공우주', '5801': '전력기기·전선', '5802': '전력기기·전선', '5803': '전력기기·전선',
           '6501': '전력기기·전선', '6503': '전력기기·전선', '9984': '소프트웨어·인터넷', '4755': '소프트웨어·인터넷', '4689': '소프트웨어·인터넷', '6098': '소프트웨어·인터넷',
           '4704': '소프트웨어·인터넷', '9613': '소프트웨어·인터넷', '4307': '소프트웨어·인터넷', '7974': '미디어·엔터·게임', '9766': '미디어·엔터·게임', '9697': '미디어·엔터·게임',
-          '7832': '미디어·엔터·게임', '6758': '미디어·엔터·게임', '4911': '화장품·음식료', '4452': '화장품·음식료', '6752': 'IT하드웨어·전자'}
+          '7832': '미디어·엔터·게임', '6758': '미디어·엔터·게임', '4911': '화장품·음식료', '4452': '화장품·음식료', '6752': 'IT하드웨어·전자', '3697': '소프트웨어·인터넷', '9602': '미디어·엔터·게임', '6532': '소프트웨어·인터넷', '6702': '소프트웨어·인터넷', '6701': 'IT하드웨어·전자', '9984': '소프트웨어·인터넷'}
 KR_RULES = [
     ('반도체장비·부품', ['반도체', '디스플레이장비']), ('IT하드웨어·전자', ['전자장비', '전자제품', '핸드셋', '컴퓨터', '사무용전자', '디스플레이패널', '통신장비', '가정용기기']),
     ('소프트웨어·인터넷', ['소프트웨어', 'it서비스', '양방향미디어', '인터넷']), ('미디어·엔터·게임', ['게임', '방송', '광고', '출판', '엔터']),
@@ -293,7 +293,8 @@ def lead_lag(bidx):
                 rows.append({'bucket': b, 'mkt': m, 'export': title, 'export_id': sid, 'lag': best[0], 'corr': round(best[1], 2), 'n': best[2], 'cors': cors,
                              'exp_yoy': round(float(ey.iloc[-1]), 1), 'exp_month': str(ey.index[-1]), 'exp_chg3m': round(float(ed), 1) if ed is not None else None,
                              'px_yoy': round(float(py.iloc[-1]), 1), 'px_chg3m': round(float(pd_), 1) if pd_ is not None else None,
-                             'exp_peak': ep, 'exp_trough': et, 'px_peak': pp, 'px_trough': pt, 'off_hi': round(float(sec_now), 1), 'state': state})
+                             'exp_peak': ep, 'exp_trough': et, 'px_peak': pp, 'px_trough': pt, 'off_hi': round(float(sec_now), 1), 'state': state,
+                             'ser': [{'m': str(k), 'px': round(float(py[k]), 1) if k in py.index else None, 'ex': round(float(ey[k]), 1) if k in ey.index else None} for k in sorted(set(py.index[-30:]) | set(ey.index[-30:]))]})
     return rows
 
 if __name__ == '__main__':
