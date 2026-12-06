@@ -59,11 +59,12 @@ if E_:
 # 5) GitHub Actions 최근 실행 실패
 try:
     runs = requests.get('https://api.github.com/repos/shbhbh1-commits/market-indicator/actions/runs?per_page=50', timeout=30).json()['workflow_runs']
-    seen = set()
+    seen = set(); KO = {'failure': '실패', 'cancelled': '취소(시간 초과 등)', 'timed_out': '시간 초과', 'startup_failure': '시작 실패'}
     for r in runs:
         if r['name'] in seen or r['name'].startswith('probe') or 'probe' in r['name']: continue
+        if r['status'] != 'completed': continue  # 진행 중이면 직전 완료분으로 판정
         seen.add(r['name'])
-        if r['conclusion'] == 'failure': issues.append({'level': '심각', 'where': 'GitHub 수집 · ' + r['name'], 'what': f"최근 실행 실패 {r['created_at'][:16]}"})
+        if r['conclusion'] in KO: issues.append({'level': '심각', 'where': 'GitHub 수집 · ' + r['name'], 'what': f"최근 실행 {KO[r['conclusion']]} {r['created_at'][:16]}"})
 except Exception as e:
     issues.append({'level': '정보', 'where': 'GitHub Actions 조회', 'what': str(e)[:100]})
 out = {'checked_at': NOW.strftime('%Y-%m-%d %H:%M KST'), 'n_issues': len([i for i in issues if i['level'] != '정보']), 'issues': issues, 'ok': ok}
