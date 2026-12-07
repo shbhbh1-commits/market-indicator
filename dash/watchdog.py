@@ -7,6 +7,7 @@ KST = dt.timezone(dt.timedelta(hours=9))
 ALL, TUE_SAT = range(7), range(1, 6)  # 월=0
 # 파일, 이름, 매일 이 시각(KST)까지는 시작했어야 함, 요일
 JOBS = [('kr.yml', '소부장 수출·수급', (6, 0), TUE_SAT), ('ind.yml', '산업 지표 수집', (6, 5), ALL), ('liquidity.yml', '유동성·거시 데이터', (6, 17), ALL),
+        ('cyc.yml', '사이클 복기 데이터', (6, 25), range(1, 7)),
         ('hl.yml', '52주 신고가·신저가', (6, 40), TUE_SAT), ('etf.yml', '액티브 ETF 구성종목', (6, 50), TUE_SAT)]
 MAX_TRY = 3
 
