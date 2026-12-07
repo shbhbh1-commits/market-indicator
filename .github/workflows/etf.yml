@@ -20,10 +20,4 @@ jobs:
       - run: python etf/collect.py
       - run: python etf/weekly.py
       - name: 커밋
-        run: |
-          git config user.name 'github-actions'
-          git config user.email 'github-actions@users.noreply.github.com'
-          git add etf/snap dash/etf_moves.json
-          git diff --cached --quiet && exit 0
-          git commit -m "액티브 ETF 구성종목 $(date -u +%F)"
-          git pull --rebase -q && git push
+        run: bash dash/push.sh "액티브 ETF 구성종목 $(date -u +%F)" etf/snap dash/etf_moves.json

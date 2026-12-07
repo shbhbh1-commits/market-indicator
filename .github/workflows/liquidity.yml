@@ -23,10 +23,4 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       - name: 커밋
-        run: |
-          git config user.name 'github-actions'
-          git config user.email 'github-actions@users.noreply.github.com'
-          git add dash/fg_osc.json dash/liq_series.json dash/liq_summary.json dash/liq_log.json dash/liq_keys.json
-          git diff --cached --quiet && exit 0
-          git commit -m "유동성·거시 데이터 $(date -u +%F)"
-          git pull --rebase -q && git push
+        run: bash dash/push.sh "유동성·거시 데이터 $(date -u +%F)" dash/fg_osc.json dash/liq_series.json dash/liq_summary.json dash/liq_log.json dash/liq_keys.json

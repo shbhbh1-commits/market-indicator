@@ -67,6 +67,23 @@ try:
         if r['conclusion'] in KO: issues.append({'level': '심각', 'where': 'GitHub 수집 · ' + r['name'], 'what': f"최근 실행 {KO[r['conclusion']]} {r['created_at'][:16]}"})
 except Exception as e:
     issues.append({'level': '정보', 'where': 'GitHub Actions 조회', 'what': str(e)[:100]})
+# 6) 오늘 돌았어야 할 수집이 안 돈 경우
+try:
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import watchdog
+    W = watchdog.check(grace=20)
+    for w in W:
+        if w['state'] in ('missing', 'failed'): issues.append({'level': '심각', 'where': 'GitHub 수집 · ' + w['name'], 'what': f"{w['due']} 예정 수집이 {'안 돎' if w['state'] == 'missing' else '실패'}"})
+    ok.append(f"예정 수집 {sum(w['state'] in ('ok', 'running') for w in W)}/{len(W)}개 실행 확인")
+except Exception as e:
+    issues.append({'level': '경고', 'where': '예정 수집 확인', 'what': f'확인 실패: {e}'[:120]})
+# 7) 보도 기반 산업 지표: 발표일이 지났거나 값이 오래됨
+for r in I:
+    if r.get('src') != 'news': continue
+    nm = '산업 지표 · ' + r['name']; nr, a = r.get('next_release'), r.get('asof')
+    if not a: issues.append({'level': '정보', 'where': nm, 'what': '수집된 값 없음'}); continue
+    age = (TODAY - dt.date.fromisoformat(a if len(a) == 10 else a + '-01')).days
+    if nr and (TODAY - dt.date.fromisoformat(nr)).days > 3: issues.append({'level': '경고', 'where': nm, 'what': f'발표 예정일 {nr} 지남(값 {a})'})
+    elif age > (30 if len(a) == 10 else 120): issues.append({'level': '경고', 'where': nm, 'what': f'최근 값 {a} — {age}일 전'})
 out = {'checked_at': NOW.strftime('%Y-%m-%d %H:%M KST'), 'n_issues': len([i for i in issues if i['level'] != '정보']), 'issues': issues, 'ok': ok}
 json.dump(out, open('dash/health.json', 'w'), ensure_ascii=False, indent=1)
 print(out['n_issues'], 'issues'); [print(' ', i) for i in issues]
