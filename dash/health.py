@@ -44,6 +44,13 @@ if C_:
 N_ = load('dash/hl_notes.json')
 if N_ and N_.get('week', {}).get('KR') and N_.get('written', '') < N_['week']['KR'][1] and TODAY.weekday() == 6:
     issues.append({'level': '경고', 'where': '신고가·신저가 사유', 'what': f"이번 주 사유·해설 미작성(마지막 {N_.get('written')})"})
+Y = load('dash/cyc_calc.json')
+if Y:
+    a = dt.date.fromisoformat(Y['kospi_date'])
+    if bdays(a) > 4: issues.append({'level': '경고', 'where': '반도체 사이클 복기', 'what': f'주가 기준일 {a} — 영업일 {bdays(a)}일 지연'})
+    else: ok.append(f"반도체 사이클 복기 {a}")
+Z = load('dash/semi_notes.json')
+if Z and (TODAY - dt.date.fromisoformat(Z['asof'])).days > 9: issues.append({'level': '경고', 'where': '반도체 사이클 해설', 'what': f"기준일 {Z['asof']} — 주간 갱신 밀림"})
 F = load('dash/fg_osc.json')
 if F:
     for m in F.get('markets', []):

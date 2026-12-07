@@ -2,8 +2,8 @@
 import os, re, json, time, datetime as dt, requests
 UA={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36'}
 FK=os.environ.get('FRED_API_KEY','').strip(); DK=os.environ.get('DATA_GO_KR_KEY','').strip(); KK=os.environ.get('KOSIS_API_KEY','').strip()
-T=dt.date.today(); P='cyc/raw.json'
-old=json.load(open(P)) if os.path.exists(P) else {}
+T=dt.date.today(); P='cyc/raw.json'; C='cyc/customs.json'   # raw.json(일별 3MB)은 저장소에 올리지 않고, 다시 받기 느린 관세청 자료만 보관
+old={'series':json.load(open(C))} if os.path.exists(C) else {}
 out={'series':dict(old.get('series',{})),'log':{}}
 def get(u,p=None,tries=3,t=(15,90)):
     e=None
@@ -61,5 +61,7 @@ for k,s in [('kospi','%5EKS11'),('kosdaq','%5EKQ11'),('sox','%5ESOX'),('samsung'
 for k,s in [('exp_oecd','XTEXVA01KRM667N'),('exp_oecd_sa','XTEXVA01KRM667S'),('fedfunds','DFEDTARU'),('fedfunds_old','DFEDTAR'),('us2y','DGS2'),('us10y','DGS10'),('kr10y','IRLTLT01KRM156N'),('kr3m','IR3TIB01KRM156N'),('krcall','IRSTCI01KRM156N'),('usdkrw','EXKOUS')]: run(k,fred(s))
 for hs in ['8542','854232','8541']:
     k,f=customs(hs); run(k,f)
-out['generated']=dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')
+out['generated']=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 json.dump(out,open(P,'w'),ensure_ascii=False,separators=(',',':'))
+json.dump({k:v for k,v in out['series'].items() if k.startswith('exp_hs')},open(C,'w'),separators=(',',':'))
+json.dump({'generated':out['generated'],'log':out['log']},open('cyc/log.json','w'),ensure_ascii=False,indent=1)
