@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "kfood",
@@ -127,18 +127,18 @@
     "point": "11월 농수산식품 수출 11.9억달러(+15.2%)로 증가세가 이어졌습니다."
    },
    {
+    "date": "2026-11-19",
+    "title": "K-푸드 수출 120억달러 돌파...미국서 'K-푸드 대도약' 선언",
+    "src": "머니투데이방송(MTN)",
+    "url": "https://news.mtn.co.kr/article/2026111916002590274",
+    "point": "K-푸드(+) 수출이 11월 중순 연간 120억 달러를 넘어 역대 최고치를 경신(농식품부 발표 인용)."
+   },
+   {
     "date": "2026-11-22",
     "title": "중·미 넘어 유럽·중남미까지…K-라면 연간 수출 20억달러 육박",
     "src": "연합뉴스(한민족센터 게재)",
     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1443146",
     "point": "1~10월 라면 수출 15억8,510만 달러(+26.3%)로 이미 2025년 연간(15.2억 달러)을 넘었고, 멕시코 +190.4%·네덜란드 +41.3% 등 신흥 시장이 빠르게 늘었습니다."
-   },
-   {
-    "date": "2026-11-20",
-    "title": "[수출 1조달러 달성]불닭 의존도 90%…'라면 쏠림' 뚜렷한 K푸드 명암",
-    "src": "아시아경제",
-    "url": "https://view.asiae.co.kr/article/2026112011132603808",
-    "point": "1~10월 라면 수출은 15.85억달러로 이미 작년 연간(15.2억달러)을 넘었으며, 삼양식품 해외매출이 라면 수출액의 약 90%에 해당한다."
    }
   ],
   "news_q": [
@@ -147,7 +147,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "macro_cli",
@@ -228,7 +228,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "build_start",
@@ -320,83 +320,9 @@
    "PHC파일 수요",
    "시멘트 출하량"
   ],
-  "prev_lamp": "하락 점등",
-  "new": true,
-  "asof": "2026-12-04"
- },
- {
-  "id": "gas_coal",
-  "sector": "chem",
-  "title": "가스값 급등 → 석탄·LNG로 번짐",
-  "lamp": "상승 조짐",
-  "side": "상승",
-  "look": "석탄(발전용 대체 수요), LNG 수출·운송",
-  "action": "유럽 가스 저장률·한파 예보 확인",
-  "lag": "0~3개월",
-  "why": "가스가 비싸지면 발전소가 석탄으로 갈아타 석탄 값도 오른다.",
-  "confirm": "확인 지표 1/1개 같은 방향",
-  "triggers": [
-   {
-    "ind": "natgas",
-    "name": "미국 천연가스",
-    "role": "핵심",
-    "invert": false,
-    "raw": "상승 조짐",
-    "read": "상승 조짐",
-    "cur": 1.8,
-    "asof": "2026-12",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "coking_coal",
-    "name": "호주 석탄",
-    "role": "확인",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 42.42,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "lng_rate",
-    "name": "LNG선 스팟 운임",
-    "role": "확인",
-    "invert": false,
-    "raw": "판단 보류",
-    "read": "판단 보류",
-    "cur": null,
-    "asof": null,
-    "basis": "수준(달러/일, Spark30S 대서양)",
-    "kind": "수준 변화"
-   }
-  ],
-  "case": null,
-  "news": [
-   {
-    "date": "2026-12-03",
-    "title": "European gas price falls 4.5% as LNG cargoes turn toward Europe",
-    "src": "PiQ Markets(AI 생성 기사)",
-    "url": "https://piqmarkets.com/story/european-gas-price-falls-4-5-as-lng-cargoes-turn-toward-europe",
-    "point": "TTF 근월물이 12/3 오전 4.46% 내린 83유로/MWh(1년 전 약 30유로)였고, 호르무즈에서 LNG선 피격(UKMTO) 속에도 미국산 현물 LNG가 유럽으로 몰리고 있습니다."
-   },
-   {
-    "date": "2026-12-02",
-    "title": "Energy Market Report - 02 December 2026",
-    "src": "Prestige Business Energy",
-    "url": "https://www.prestigebusiness.energy/marketreports/energy-market-update02-dec2026",
-    "point": "12/1 헨리허브 1월물 약 3% 오른 3.48달러/MMBtu, JKM 25.75달러(주간 −10%+), API2 석탄 2027년물 132.94달러 보합, EU 저장률 64.49%."
-   }
-  ],
-  "news_q": [
-   "천연가스 가격",
-   "석탄 가격 뉴캐슬"
-  ],
-  "prev_lamp": "꺼짐",
-  "new": true,
-  "asof": "2026-12-04"
+  "prev_lamp": "상승 조짐",
+  "new": false,
+  "asof": "2026-12-05"
  },
  {
   "id": "consumer",
@@ -477,7 +403,100 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
+ },
+ {
+  "id": "japan_yen",
+  "sector": "japan",
+  "title": "엔저 지속 → 방일 관광·일본 인바운드 소비",
+  "lamp": "상승 조짐",
+  "side": "상승",
+  "look": "일본 백화점 면세·돈키호테, 일본 여행 LCC·여행사",
+  "action": "엔/달러 150엔 이상 유지와 방일객 증가가 함께 가는지 확인",
+  "lag": "0~3개월",
+  "why": "엔이 약하면 외국인에게 일본 물건이 싸진다. 방일객 → 면세·백화점 매출로 이어진다.",
+  "confirm": "확인 지표 1/2개 같은 방향",
+  "triggers": [
+   {
+    "ind": "usdjpy",
+    "name": "엔/달러",
+    "role": "핵심",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 0.13,
+    "asof": "2026-12",
+    "basis": "수준 (전년비 참고)",
+    "kind": "수준 변화"
+   },
+   {
+    "ind": "jp_inbound",
+    "name": "방일 외래객(국적별)",
+    "role": "핵심",
+    "invert": false,
+    "raw": "상승 조짐",
+    "read": "상승 조짐",
+    "cur": 0.41,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "jp_dept",
+    "name": "일본 백화점 매출·면세 매출",
+    "role": "확인",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 6.0,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "ppih",
+    "name": "돈키호테(PPIH) 월차 매출",
+    "role": "확인",
+    "invert": false,
+    "raw": "하락 조짐",
+    "read": "하락 조짐",
+    "cur": 3.0,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   }
+  ],
+  "case": null,
+  "news": [
+   {
+    "date": "2026-11-30",
+    "title": "엔화 환율 829원대로 하락…11월 최저",
+    "src": "톱스타뉴스(하나은행 고시)",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16289818",
+    "point": "11월 30일 원/100엔 환율은 829.19원으로 11월 최저였고, 엔/달러는 159.5엔대에서 거래됐다."
+   },
+   {
+    "date": "2026-11-18",
+    "title": "방일 외국인 10월 391만명, 단월 사상 최대…3개월 만에 전년 상회 (JNTO 속보)",
+    "src": "트래블보이스(Travel Voice)",
+    "url": "https://www.travelvoice.jp/20261118-160889",
+    "point": "10월 방일 외국인은 391만2,500명(+0.4%)으로 단월 최대였고, 한국인은 103만5,800명(+19.4%)으로 1위를 차지했다."
+   },
+   {
+    "date": "2026-11-12",
+    "title": "18년만에 100엔당 830원대까지 하락…달러당 160엔 뚫린 日",
+    "src": "미주중앙일보",
+    "url": "https://www.koreadaily.com/article/20261112225747174",
+    "point": "엔/달러 환율이 뉴욕에서 160.03엔까지 올랐고, 원/100엔 기준환율은 837.45원으로 18년 만의 최저 수준이다."
+   }
+  ],
+  "news_q": [
+   "방일 외국인",
+   "엔저 면세 매출"
+  ],
+  "prev_lamp": "꺼짐",
+  "new": true,
+  "asof": "2026-12-05"
  },
  {
   "id": "build_unsold",
@@ -556,9 +575,83 @@
    "미분양 감소",
    "준공 후 미분양"
   ],
+  "prev_lamp": "꺼짐",
+  "new": false,
+  "asof": "2026-12-05"
+ },
+ {
+  "id": "gas_coal",
+  "sector": "chem",
+  "title": "가스값 급등 → 석탄·LNG로 번짐",
+  "lamp": "꺼짐",
+  "side": "하락",
+  "look": "가스·석탄 가격 하락 전환은 석탄·LNG 이익 축소",
+  "action": "에너지 원자재 포지션 점검",
+  "lag": "0~3개월",
+  "why": "가스가 비싸지면 발전소가 석탄으로 갈아타 석탄 값도 오른다.",
+  "confirm": "확인 지표 0/1개 같은 방향",
+  "triggers": [
+   {
+    "ind": "natgas",
+    "name": "미국 천연가스",
+    "role": "핵심",
+    "invert": false,
+    "raw": "하락 지속",
+    "read": "하락 지속",
+    "cur": -1.8,
+    "asof": "2026-12",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "coking_coal",
+    "name": "호주 석탄",
+    "role": "확인",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 42.42,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "lng_rate",
+    "name": "LNG선 스팟 운임",
+    "role": "확인",
+    "invert": false,
+    "raw": "판단 보류",
+    "read": "판단 보류",
+    "cur": null,
+    "asof": null,
+    "basis": "수준(달러/일, Spark30S 대서양)",
+    "kind": "수준 변화"
+   }
+  ],
+  "case": null,
+  "news": [
+   {
+    "date": "2026-12-03",
+    "title": "European gas price falls 4.5% as LNG cargoes turn toward Europe",
+    "src": "PiQ Markets(AI 생성 기사)",
+    "url": "https://piqmarkets.com/story/european-gas-price-falls-4-5-as-lng-cargoes-turn-toward-europe",
+    "point": "TTF 근월물이 12/3 오전 4.46% 내린 83유로/MWh(1년 전 약 30유로)였고, 호르무즈에서 LNG선 피격(UKMTO) 속에도 미국산 현물 LNG가 유럽으로 몰리고 있습니다."
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Energy Market Report - 02 December 2026",
+    "src": "Prestige Business Energy",
+    "url": "https://www.prestigebusiness.energy/marketreports/energy-market-update02-dec2026",
+    "point": "12/1 헨리허브 1월물 약 3% 오른 3.48달러/MMBtu, JKM 25.75달러(주간 −10%+), API2 석탄 2027년물 132.94달러 보합, EU 저장률 64.49%."
+   }
+  ],
+  "news_q": [
+   "천연가스 가격",
+   "석탄 가격 뉴캐슬"
+  ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "food_cost",
@@ -629,100 +722,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-04"
- },
- {
-  "id": "japan_yen",
-  "sector": "japan",
-  "title": "엔저 지속 → 방일 관광·일본 인바운드 소비",
-  "lamp": "꺼짐",
-  "side": "상승",
-  "look": "일본 백화점 면세·돈키호테, 일본 여행 LCC·여행사",
-  "action": "엔/달러 150엔 이상 유지와 방일객 증가가 함께 가는지 확인",
-  "lag": "0~3개월",
-  "why": "엔이 약하면 외국인에게 일본 물건이 싸진다. 방일객 → 면세·백화점 매출로 이어진다.",
-  "confirm": "확인 지표 1/2개 같은 방향",
-  "triggers": [
-   {
-    "ind": "usdjpy",
-    "name": "엔/달러",
-    "role": "핵심",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 0.14,
-    "asof": "2026-12",
-    "basis": "수준 (전년비 참고)",
-    "kind": "수준 변화"
-   },
-   {
-    "ind": "jp_inbound",
-    "name": "방일 외래객(국적별)",
-    "role": "핵심",
-    "invert": false,
-    "raw": "판단 보류",
-    "read": "판단 보류",
-    "cur": null,
-    "asof": null,
-    "basis": null,
-    "kind": "자료 부족"
-   },
-   {
-    "ind": "jp_dept",
-    "name": "일본 백화점 매출·면세 매출",
-    "role": "확인",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 6.0,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "ppih",
-    "name": "돈키호테(PPIH) 월차 매출",
-    "role": "확인",
-    "invert": false,
-    "raw": "하락 조짐",
-    "read": "하락 조짐",
-    "cur": 3.0,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   }
-  ],
-  "case": null,
-  "news": [
-   {
-    "date": "2026-11-30",
-    "title": "엔화 환율 829원대로 하락…11월 최저",
-    "src": "톱스타뉴스(하나은행 고시)",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16289818",
-    "point": "11월 30일 원/100엔 환율은 829.19원으로 11월 최저였고, 엔/달러는 159.5엔대에서 거래됐다."
-   },
-   {
-    "date": "2026-11-18",
-    "title": "방일 외국인 10월 391만명, 단월 사상 최대…3개월 만에 전년 상회 (JNTO 속보)",
-    "src": "트래블보이스(Travel Voice)",
-    "url": "https://www.travelvoice.jp/20261118-160889",
-    "point": "10월 방일 외국인은 391만2,500명(+0.4%)으로 단월 최대였고, 한국인은 103만5,800명(+19.4%)으로 1위를 차지했다."
-   },
-   {
-    "date": "2026-11-12",
-    "title": "18년만에 100엔당 830원대까지 하락…달러당 160엔 뚫린 日",
-    "src": "미주중앙일보",
-    "url": "https://www.koreadaily.com/article/20261112225747174",
-    "point": "엔/달러 환율이 뉴욕에서 160.03엔까지 올랐고, 원/100엔 기준환율은 837.45원으로 18년 만의 최저 수준이다."
-   }
-  ],
-  "news_q": [
-   "방일 외국인",
-   "엔저 면세 매출"
-  ],
-  "prev_lamp": "꺼짐",
-  "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "machine_capex",
@@ -793,7 +793,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "paper_board",
@@ -869,7 +869,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "power_grid",
@@ -926,7 +926,7 @@
     "invert": false,
     "raw": "하락 조짐",
     "read": "하락 조짐",
-    "cur": 0.76,
+    "cur": 0.41,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -941,7 +941,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "semi_cycle",
@@ -1013,7 +1013,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "semi_equip",
@@ -1072,7 +1072,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "ship_price",
@@ -1135,7 +1135,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "kculture",
@@ -1212,7 +1212,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "battery_ev",
@@ -1271,7 +1271,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "refining",
@@ -1318,7 +1318,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "ship_freight",
@@ -1339,10 +1339,10 @@
     "invert": false,
     "raw": "판단 보류",
     "read": "판단 보류",
-    "cur": null,
+    "cur": 158.04,
     "asof": null,
     "basis": "전년비(%)",
-    "kind": "수준 변화"
+    "kind": "신호"
    },
    {
     "ind": "bdi",
@@ -1351,7 +1351,7 @@
     "invert": false,
     "raw": "판단 보류",
     "read": "판단 보류",
-    "cur": 20.27,
+    "cur": 17.2,
     "asof": null,
     "basis": "전년비(%)",
     "kind": "신호"
@@ -1365,7 +1365,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  },
  {
   "id": "steel_spread",
@@ -1436,6 +1436,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-04"
+  "asof": "2026-12-05"
  }
 ]

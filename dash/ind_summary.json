@@ -509,17 +509,22 @@
 "transform": "yoy",
 "why": "한국 수출과 같이 보면 한국 점유율 변화를 알 수 있다.",
 "status": "보도 수집",
-"value": 172.6,
+"value": 182.7,
 "unit": "십억달러(3개월 이동평균)",
-"asof": "2026-09",
+"asof": "2026-10",
 "main": "세계 반도체 매출",
 "basis": "전년비(%)",
 "series": [
 "세계 반도체 매출"
 ],
-"news_updated": "2026-12-05",
-"next_release": "2026-12-07",
+"news_updated": "2026-12-08",
+"next_release": "2027-01-08",
 "news_src": [
+{
+"title": "Global Semiconductor Sales Increase 5.9% Month-to-Month in October (SIA)",
+"url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
+"date": "2026-12-04"
+},
 {
 "title": "Year-to-Date Global Semiconductor Sales Top $1 Trillion Through August (SIA)",
 "url": "https://www.semiconductors.org/?p=31603",
@@ -529,16 +534,11 @@
 "title": "Global Semiconductor Sales Increase 24.1% from Q2 2026 to Q3 2026 (SIA)",
 "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-24-1-from-q2-2026-to-q3-2026/",
 "date": "2026-11-03"
-},
-{
-"title": "Global Semiconductor Sales Increase 15.8% from Q2 to Q3; Month-to-Month Sales Grow 7.0% in September (SIA)",
-"url": "https://www.semiconductors.org/global-semiconductor-sales-increase-15-8-from-q2-to-q3-month-to-month-sales-grow-7-0-in-september/",
-"date": "2025-11-03"
 }
 ],
-"note": "3Q 합계 5,177억달러(QoQ +24.1%), 전월비 +7.9%. 지역별 YoY: 미주 191.7%, 중국 124.9%, 일본 73.4% / 과거치 보강(12/4): 7월 1,479억·8월 1,597억(+144.3%). 2025-08은 654억달러. 2025-09~2026-06 월별은 미확보. / 12/5 보강: 2025-09 695억달러(최초 발표치, YoY +25.1%), 2025-10 727억달러(+27.2%) — 2026-10 전년비 기준치. 2026-09 전년비 146.8%는 수정치 기준이라 최초치(695억)로 역산 시 소폭 차이.",
-"signal_value": 146.8,
-"avg3": 145.55,
+"note": "10월 1,827억달러(전월비 +5.9%, 전년비 +149.9%). 2025-10은 SIA 수정치 731억. / 3Q 합계 5,177억달러(QoQ +24.1%), 전월비 +7.9%. 지역별 YoY: 미주 191.7%, 중국 124.9%, 일본 73.4% / 과거치 보강(12/4): 7월 1,479억·8월 1,597억(+144.3%). 2025-08은 654억달러. 2025-09~2026-06 월별은 미확보. / 12/5 보강: 2025-09 695억달러(최초 발표치, YoY +25.1%), 2025-10 727억달러(+27.2%) — 2026-10 전년비 기준치. 2026-09 전년비 146.8%는 수정치 기준이라 최초치(695억)로 역산 시 소폭 차이.",
+"signal_value": 149.9,
+"avg3": 147.0,
 "trend": "가속",
 "sign_flip": false
 },
@@ -757,17 +757,22 @@
 "transform": "level",
 "why": "선가가 오르면 2~3년 뒤 조선사 마진 개선. 조선주 주가의 핵심 선행.",
 "status": "보도 수집",
-"value": 187.2,
+"value": 187.33,
 "unit": "포인트",
-"asof": "2026-10",
+"asof": "2026-11",
 "main": "클락슨 신조선가지수",
 "basis": "수준(포인트)",
 "series": [
 "클락슨 신조선가지수"
 ],
-"news_updated": "2026-12-01",
-"next_release": "2026-12-07",
+"news_updated": "2026-12-08",
+"next_release": "2027-01-07",
 "news_src": [
+{
+"title": "한국 조선업 11월 수주 점유율 14% (세계일보, 클락슨)",
+"url": "https://www.segye.com/newsView/20261204513320",
+"date": "2026-12-04"
+},
 {
 "title": "6월말 신조선가지수 185.15 (뉴데일리)",
 "url": "https://biz.newdaily.co.kr/site/data/html/2026/07/06/2026070600086.amp.html",
@@ -777,16 +782,11 @@
 "title": "Clarksons 신조선가지수 10월말 187.2 사상 최고 (iMarineNews)",
 "url": "https://www.imarinenews.com/40688.html",
 "date": "2026-11-08"
-},
-{
-"title": "8월말 186.34 (Xinde Marine News)",
-"url": "https://www.xindemarinenews.com/news/2096835347565785089",
-"date": "2026-09-07"
 }
 ],
-"note": "월말 기준. 10월 187.2(사상 최고)·9월 186.59·8월 186.34·7월 185.49. 10월 LNG선(17.4만㎥) 2.45억 달러·VLCC 1.315억 달러·2.2~2.4만TEU 컨선 2.40억 달러. 6월말 185.15·5월말 185.01 보강(뉴데일리, 클락슨 인용). 11월 값(12월 초 발표)과 2026년 1~4월은 미수집",
-"signal_value": 187.2,
-"avg3": 186.71,
+"note": "11월말 187.33(+0.13). LNG선 2.45억·VLCC 1.32억·초대형 컨선 2.37억 달러. / 월말 기준. 10월 187.2(사상 최고)·9월 186.59·8월 186.34·7월 185.49. 10월 LNG선(17.4만㎥) 2.45억 달러·VLCC 1.315억 달러·2.2~2.4만TEU 컨선 2.40억 달러. 6월말 185.15·5월말 185.01 보강(뉴데일리, 클락슨 인용). 2026년 1~4월은 미수집",
+"signal_value": 187.33,
+"avg3": 187.04,
 "trend": "가속",
 "sign_flip": false
 },
@@ -803,9 +803,9 @@
 "transform": "yoy",
 "why": "원자재 물동량·중국 수요. 팬오션.",
 "status": "보도 수집",
-"value": 3298.0,
+"value": 3295.0,
 "unit": "포인트",
-"asof": "2026-12-04",
+"asof": "2026-12-07",
 "main": "BDI",
 "basis": "전년비(%)",
 "series": [
@@ -814,9 +814,14 @@
 "파나막스",
 "수프라막스"
 ],
-"news_updated": "2026-12-05",
-"next_release": "2026-12-07",
+"news_updated": "2026-12-08",
+"next_release": "2026-12-08",
 "news_src": [
+{
+"title": "Baltic Dry Index falls to 3295 down 3 points",
+"url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3295-down-3-points/",
+"date": "2026-12-07"
+},
 {
 "title": "Baltic Dry Index climbs to 3298 up 69 points (Hellenic Shipping News)",
 "url": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3298-up-69-points/",
@@ -826,16 +831,11 @@
 "title": "Baltic dry bulk index extends winning streak, hits highest level since September (Baird Maritime)",
 "url": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-extends-winning-streak-hits-highest-level-since-september",
 "date": "2026-12-04"
-},
-{
-"title": "Baltic Dry Index climbs to 2845 up 245 points (Hellenic Shipping News)",
-"url": "https://www.hellenicshippingnews.com/?p=1115290",
-"date": "2025-12-03"
 }
 ],
-"note": "12/4(금) BDI 3,298(+69p, +2.1%; 9월 이후 최고), 케이프 5,300(+2.8%), 파나막스 2,484(+1.9%), 수프라막스 1,858(+0.7%). 전년비: 12/4는 2025-12-04(2,814) 대비 +17.2%, 12/3은 2025-12-03(2,845) 대비 +13.5%. 12/3 선형별 지수는 여전히 미확보. 참고: 2025-12-05 주간 BDI 2,727. / 이전: 12/2 3,140(+3%), 12/3 3,229(+89p, 2개월 고점권). 12/3 선형별 지수 미확보. 11/30(월) BDI 3,079(-58p, -1.9%; 11월 월간 +13.4%), 케이프 4,846(-177p; 월간 +17.5%), 파나막스 2,345(+30; 월간 +24.1%), 수프라막스 1,814(-4; 월간 -2.7%). 11/30 전년비는 2025-11-30이 일요일이라 직전 거래일 2025-11-28(2,560) 대비 +20.3%. 11/",
-"signal_value": 17.2,
-"avg3": 16.99,
+"note": "12/7 3,295(−3p), 선형별 미확보. 전년비는 직전 거래일 2025-12-05(2,727) 대비. / 12/4(금) BDI 3,298(+69p, +2.1%; 9월 이후 최고), 케이프 5,300(+2.8%), 파나막스 2,484(+1.9%), 수프라막스 1,858(+0.7%). 전년비: 12/4는 2025-12-04(2,814) 대비 +17.2%, 12/3은 2025-12-03(2,845) 대비 +13.5%. 12/3 선형별 지수는 여전히 미확보. 참고: 2025-12-05 주간 BDI 2,727. / 이전: 12/2 3,140(+3%), 12/3 3,229(+89p, 2개월 고점권). 12/3 선형별 지수 미확보. 11/30(월) BDI 3,079(-58p, -1.9%; 11월 월간 +13.4%), 케이프 4,846(-177p; 월간 +17.5%), 파나막스 2,345(+30; 월간 +24.1%), 수프라막스 1,814(-4; 월간 -2.7%). 11/30 전년비는 2025-11-30이 일요일이라 직전 거래일 2025-11-28(2,560) 대비 +20.3%. 11/",
+"signal_value": 20.8,
+"avg3": 17.17,
 "trend": "둔화",
 "sign_flip": false
 },
@@ -903,38 +903,38 @@
 "transform": "level",
 "why": "LNG선 발주 사이클.",
 "status": "보도 수집",
-"value": 20250.0,
+"value": 12500.0,
 "unit": "달러/일",
-"asof": "2026-11-20",
+"asof": "2026-12-04",
 "main": "Spark30S 대서양",
 "basis": "수준(달러/일, Spark30S 대서양)",
 "series": [
 "Spark30S 대서양",
 "Spark25S 태평양"
 ],
-"news_updated": "2026-12-04",
-"next_release": "2026-12-07",
+"news_updated": "2026-12-08",
+"next_release": "2026-12-08",
 "news_src": [
+{
+"title": "Latest Spark Assessment 12/04",
+"url": "https://lngshiphorizon.substack.com/p/latest-spark-assessment-de2",
+"date": "2026-12-05"
+},
+{
+"title": "Latest Spark Assessment 12/01",
+"url": "https://lngshiphorizon.substack.com/p/latest-spark-assessment-33a",
+"date": "2026-12-01"
+},
 {
 "title": "Latest Spark assessment 11/19 (LNG Ship Horizon)",
 "url": "https://lngshiphorizon.substack.com/p/latest-spark-assessment-763",
 "date": "2026-11-19"
-},
-{
-"title": "Latest Spark assessment 11/17 (LNG Ship Horizon)",
-"url": "https://lngshiphorizon.substack.com/p/latest-spark-assessment-bf2",
-"date": "2026-11-17"
-},
-{
-"title": "Latest Spark assessment 11/16 (LNG Ship Horizon)",
-"url": "https://lngshiphorizon.substack.com/p/latest-spark-assessment-98b",
-"date": "2026-11-16"
 }
 ],
-"note": "Spark 평가치(LNG Ship Horizon). 11월 일별 보강(11/3~11/19). 최신 확인치는 11/20 대서양 20,250·태평양 49,750 — 11/23 이후 평가치 미확인. 11/18→11/19 대서양 급락(30,500→20,500대) | 11/28: 11/26~27 Fearnleys 수치 미확인(LNG Prime 11/27: Spark 대서양·태평양 운임 3주 연속 하락, 수치는 유료). / 12/4 회차: 11/20 이후 Spark 공개 게시물 미확보.",
-"signal_value": 20250.0,
-"avg3": 20250.0,
-"trend": null,
+"note": "12/4 대서양 12,500(+1,000)·태평양 36,750(−4,000). 11/23~11/30은 미확보. / Spark 평가치(LNG Ship Horizon). 11월 일별 보강(11/3~11/19). 최신 확인치는 11/20 대서양 20,250·태평양 49,750 — 11/23 이후 평가치 미확인. 11/18→11/19 대서양 급락(30,500→20,500대) | 11/28: 11/26~27 Fearnleys 수치 미확인(LNG Prime 11/27: Spark 대서양·태평양 운임 3주 연속 하락, 수치는 유료). / 12/4 회차: 11/20 이후 Spark 공개 게시물 미확보.",
+"signal_value": 12500.0,
+"avg3": 14750.0,
+"trend": "가속",
 "sign_flip": false
 },
 {
@@ -2509,7 +2509,34 @@
 "release": "익월 셋째 수",
 "transform": "yoy",
 "why": "엔저면 줄어든다. 한국행 일본인과 연결.",
-"status": "보도 기반"
+"status": "보도 수집",
+"value": 127.18,
+"unit": "만명",
+"asof": "2026-10",
+"main": "출국 일본인",
+"basis": "전년비(%)",
+"series": [
+"출국 일본인"
+],
+"news_updated": "2026-12-08",
+"next_release": "2026-12-16",
+"news_src": [
+{
+"title": "訪日外客数・出国日本人数 2026年10月 (JNTO)",
+"url": "https://www.jnto.go.jp/statistics/data/_files/20261118_1615-1.pdf",
+"date": "2026-11-18"
+},
+{
+"title": "日本人出国者数 2026年10月 127万人 (トラベルボイス)",
+"url": "https://www.travelvoice.jp/20261118-160890",
+"date": "2026-11-18"
+}
+],
+"note": "2026년 9·10월은 잠정치.",
+"signal_value": 2.3,
+"avg3": 1.67,
+"trend": "둔화",
+"sign_flip": false
 },
 {
 "id": "usdjpy",
