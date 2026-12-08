@@ -1,748 +1,325 @@
 {
- "run": "2026-11-16 04:32:03",
- "m:DT_1F02031": {
-  "ITEM": {
-   "name": "항목",
-   "n": 6,
-   "items": [
-    [
-     "T10",
-     "산업생산지수(원지수)"
-    ],
-    [
-     "T11",
-     "생산자제품 출하지수(원지수)"
-    ],
-    [
-     "T12",
-     "생산자제품 재고지수(원지수)"
-    ],
-    [
-     "T20",
-     "산업생산지수(계절조정)"
-    ],
-    [
-     "T21",
-     "생산자제품 출하지수(계절조정)"
-    ],
-    [
-     "T22",
-     "생산자제품 재고지수(계절조정)"
-    ]
-   ]
-  },
-  "O": {
-   "name": "광역권별",
-   "n": 6,
-   "items": []
-  },
-  "B": {
-   "name": "산업별",
-   "n": 34,
-   "items": [
-    [
-     "A",
-     "광업 및 제조업"
-    ],
-    [
-     "C",
-     "제조업"
-    ],
-    [
-     "C10",
-     "식료품 제조업"
-    ],
-    [
-     "C11",
-     "음료 제조업"
-    ],
-    [
-     "C12",
-     "담배 제조업"
-    ],
-    [
-     "C13",
-     "섬유제품 제조업; 의복 제외"
-    ],
-    [
-     "C14",
-     "의복 의복액세서리 및 모피제품 제조업"
-    ],
-    [
-     "C15",
-     "가죽 가방 및 신발 제조업"
-    ],
-    [
-     "C16",
-     "목재 및 나무제품 제조업; 가구 제외"
-    ],
-    [
-     "C17",
-     "펄프 종이 및 종이제품 제조업"
-    ],
-    [
-     "C19",
-     "코크스 연탄 및 석유정제품 제조업"
-    ],
-    [
-     "C20",
-     "화학 물질 및 화학제품 제조업; 의약품 제외"
-    ],
-    [
-     "C21",
-     "의료용 물질 및 의약품 제조업"
-    ],
-    [
-     "C22",
-     "고무 및 플라스틱제품 제조업"
-    ],
-    [
-     "C23",
-     "비금속 광물제품 제조업"
-    ],
-    [
-     "C24",
-     "1차 금속 제조업"
-    ],
-    [
-     "C25",
-     "금속 가공제품 제조업; 기계 및 가구 제외"
-    ],
-    [
-     "C26",
-     "전자 부품 컴퓨터 영상 음향 및 통신장비 제조업"
-    ],
-    [
-     "C27",
-     "의료 정밀 광학 기기 및 시계 제조업"
-    ],
-    [
-     "C28",
-     "전기장비 제조업"
-    ],
-    [
-     "C29",
-     "기타 기계 및 장비 제조업"
-    ],
-    [
-     "C30",
-     "자동차 및 트레일러 제조업"
-    ],
-    [
-     "C31",
-     "기타 운송장비 제조업"
-    ],
-    [
-     "C32",
-     "가구 제조업"
-    ],
-    [
-     "C33",
-     "기타 제품 제조업"
-    ]
-   ]
-  }
+ "run": "2026-12-08 23:17:00",
+ "swagger": {
+  "/3076421/v1/uddi:3557abb2-6aed-4f1f-aefa-87dd7fbd054d_201909171018": "한국환경공단_재활용가능자원 가격조사_201908",
+  "/3076421/v1/uddi:783ce6b0-fea3-4841-b4ed-da2c1d8b636c_201909171016": "한국환경공단_재활용가능자원 가격조사_201907",
+  "/3076421/v1/uddi:ccf22129-89b7-45bb-96a1-ee2c3d7c0056_201909171015": "한국환경공단_재활용가능자원 가격조사_201906",
+  "/3076421/v1/uddi:151b572c-801f-4cac-bba5-e5e661c82b59_201909171014": "한국환경공단_재활용가능자원 가격조사_201905",
+  "/3076421/v1/uddi:1a20c7b5-18a1-4cb2-b34b-a97bd9dcc63e_201909171013": "한국환경공단_재활용가능자원 가격조사_201904",
+  "/3076421/v1/uddi:78e189aa-a4ab-4848-93ac-ebe883a5b8a6_201909171012": "한국환경공단_재활용가능자원 가격조사_201903",
+  "/3076421/v1/uddi:3655ad7e-3e18-472a-969d-810863dead1d_201909171011": "한국환경공단_재활용가능자원 가격조사_201902",
+  "/3076421/v1/uddi:d5536db4-102e-4473-82e2-8a798976ca74_201909171010": "재활용가능자원 가격조사(2019.1)",
+  "/3076421/v1/uddi:a328a105-05e1-4bf2-81fa-f64bd7b1ef69_201909171009": "재활용가능자원 가격조사(2018.12)",
+  "/3076421/v1/uddi:27f79132-18c6-4e8c-af50-809b0ec88498_201909171008": "재활용가능자원 가격조사(2018.11)",
+  "/3076421/v1/uddi:b334b489-cd72-43fd-a093-efa54addadef_201909171007": "재활용가능자원 가격조사(2018.10)",
+  "/3076421/v1/uddi:2485c961-6202-4964-8717-980fd49a90be_201909171006": "2011년 ~ 2013년 재활용가능자원 시장동향",
+  "/3076421/v1/uddi:7306493e-f0a4-4d1c-b75a-a123fa67cd80_201909171006": "재활용가능자원 가격조사(2014.07~2016.04)",
+  "/3076421/v1/uddi:7d59d43f-f8e8-4665-bfe0-bfa76c494155_201909171004": "재활용가능자원 가격조사(2016.05~2016.09)",
+  "/3076421/v1/uddi:0b9c5480-9e7f-42b1-8926-ebdb25c61b53_201909171003": "재활용가능자원 가격조사(2016.10~2016.11)",
+  "/3076421/v1/uddi:67defbe1-1ad5-4c3e-9c95-ddac380e6242_201909171002": "재활용가능자원 가격조사(2016.12)",
+  "/3076421/v1/uddi:c4dddcf3-5dfa-41c2-9d46-99e0fa317e06_201909171001": "재활용가능자원 가격조사(2017.02~2017.05)",
+  "/3076421/v1/uddi:8bf3eb99-7de5-43d7-be55-d92b249798d1_201909171000": "재활용가능자원 가격조사(2017.06)",
+  "/3076421/v1/uddi:7a0f4ad4-6c7c-4a88-b586-9c930fccc1c3_201909170959": "재활용가능자원 시장동향(2014.01 ~2014.06)",
+  "/3076421/v1/uddi:69255d9b-05b6-45c9-963d-9d36cdae2e8d_201909170957": "재활용가능자원 가격조사(2017.11)",
+  "/3076421/v1/uddi:7931be67-4ed8-4710-ae9e-b0df48fb7013_201909170955": "재활용가능자원 가격조사(2017.12)",
+  "/3076421/v1/uddi:5dbe95ef-5201-4070-a994-9cb1dd64f634_201909170955": "재활용가능자원 가격조사(2017.01)",
+  "/3076421/v1/uddi:bb74ecc7-df74-4048-996d-d5edf627e402_201909170954": "재활용가능자원 가격조사(2018.1)",
+  "/3076421/v1/uddi:a681b090-2d7f-429b-a168-b1cd665150c4_201909170953": "재활용가능자원 가격조사(2018.9)",
+  "/3076421/v1/uddi:f5c7b91e-857b-488f-b61b-ec99902e3462_201909170952": "재활용가능자원 가격조사(2018.8)",
+  "/3076421/v1/uddi:5ac2f8cf-06c1-4c80-974e-ef4f9cc08c4c_201909170951": "재활용가능자원 가격조사(2018.7)",
+  "/3076421/v1/uddi:7352bbd8-1cd6-497b-9b7d-f71b57fdec5e_201909170950": "재활용가능자원 가격조사(2018.6)",
+  "/3076421/v1/uddi:b8b44ad2-1de4-496a-9f92-a1b62c1409af_201909170949": "재활용가능자원 가격조사(2018.5)",
+  "/3076421/v1/uddi:d2718f91-9981-4daa-b4de-f40afd0d54ac_201909170949": "재활용가능자원 가격조사(2018.4)",
+  "/3076421/v1/uddi:90159d15-b8f5-4e9a-a32b-f300eda4a194_201909170948": "재활용가능자원 가격조사(2018.3)",
+  "/3076421/v1/uddi:494a2e09-2a35-42c0-954e-d06aaf8113d5_201909170947": "재활용가능자원 가격조사(2018.2)",
+  "/3076421/v1/uddi:3679003f-0d1b-409c-ab6f-900089a95b8c_201909170946": "재활용가능자원 가격조사(2017.10)",
+  "/3076421/v1/uddi:99353d85-f7ba-469f-ba53-8be4388d0668_201909170945": "재활용가능자원 가격조사(2017.09)",
+  "/3076421/v1/uddi:915fe881-d672-4603-910a-c9d8a5d54914_201909170944": "재활용가능자원 가격조사(2017.08)",
+  "/3076421/v1/uddi:81886515-00e1-4ce5-838e-9218a4c0ad2b_201909170942": "재활용가능자원 가격조사(2017.07)",
+  "/3076421/v1/uddi:dca0303e-bc6c-4db6-a0ed-dbfd68b331ef": "재활용가능자원 가격조사_20190925",
+  "/3076421/v1/uddi:1247c00a-79e5-41a0-b08a-f384874f1c05": "재활용가능자원 가격조사_20191025",
+  "/3076421/v1/uddi:c6e91ac9-675a-47de-9275-bf3002d4a23a": "재활용가능자원 가격조사_20191125",
+  "/3076421/v1/uddi:d684f6e1-88bb-4af8-bd96-d98c0f0541c5": "재활용가능자원 가격조사_20191226",
+  "/3076421/v1/uddi:6153a614-7742-4abb-a3f0-e782e801125b": "재활용가능자원 가격조사_20200128",
+  "/3076421/v1/uddi:0b0c5193-3f8b-40b8-889e-fd279283207e": "재활용가능자원 가격조사_20200225",
+  "/3076421/v1/uddi:9daf2556-594a-475b-89b6-d23990479e2c": "한국환경공단_재활용가능자원 가격조사_202003",
+  "/3076421/v1/uddi:2a66b000-b109-4aee-94df-d2d14768e4b1": "한국환경공단_재활용가능자원 가격조사_20200625",
+  "/3076421/v1/uddi:fb95e0b5-9516-46c8-9bb5-f55231ee5724": "한국환경공단_재활용가능자원 가격조사_20200727",
+  "/3076421/v1/uddi:549f4483-860a-4329-9ab9-b08a241e69b3": "한국환경공단_재활용가능자원 가격조사_20200825",
+  "/3076421/v1/uddi:5edc60f6-a1e7-4e50-a1bd-fd0328fc1c20": "한국환경공단_재활용가능자원 가격조사_20201026",
+  "/3076421/v1/uddi:e427b4cb-0758-432f-99fc-f504d2644d3b": "한국환경공단_재활용가능자원 가격조사_20201125",
+  "/3076421/v1/uddi:d761454c-89ce-49c1-8a94-86821997d077": "한국환경공단_재활용가능자원 가격조사_20201228",
+  "/3076421/v1/uddi:29ad6e71-dbce-498f-a426-8045c5a6f699": "한국환경공단_재활용가능자원 가격조사_20210126",
+  "/3076421/v1/uddi:5cd881a8-e7d6-461b-be89-b041d159ed0c": "재활용가능자원 가격조사_20200427",
+  "/3076421/v1/uddi:a6161534-187c-45f0-b877-94c01cad4658": "한국환경공단_재활용가능자원 가격조사_20200525",
+  "/3076421/v1/uddi:809ad517-b3de-4764-af9e-b1ce7f6379d2": "한국환경공단_재활용가능자원 가격조사_20200925",
+  "/3076421/v1/uddi:35ed9494-6266-40e9-95ac-c98664e20e9e": "한국환경공단_재활용가능자원 가격조사_20210426",
+  "/3076421/v1/uddi:3de19ce6-8dbe-49da-afa8-85bc874b4905": "한국환경공단_재활용가능자원 가격조사_20210226",
+  "/3076421/v1/uddi:da3064d0-6943-4012-a3dd-fc1c0d5f4ad9": "한국환경공단_재활용가능자원 가격조사_20210326",
+  "/3076421/v1/uddi:db31d24f-76c6-47fa-93fe-a84a25209d07": "한국환경공단_재활용가능자원 가격조사_20210526",
+  "/3076421/v1/uddi:6dba6f48-8e02-4371-8db2-f1220ee4b4b6": "한국환경공단_재활용가능자원 가격조사_20210625",
+  "/3076421/v1/uddi:d009e7a9-7329-4bd9-aa57-f06803f428a4": "한국환경공단_재활용가능자원 가격조사_20210726",
+  "/3076421/v1/uddi:00004c58-e124-4419-a7c9-c33d6833a282": "한국환경공단_재활용가능자원 가격조사_20210826",
+  "/3076421/v1/uddi:843f58c9-c21b-4082-9f4c-ff41ae09ed2e": "한국환경공단_재활용가능자원 가격조사_20210927",
+  "/3076421/v1/uddi:3c1d8b4b-7580-4096-9583-b850b566670c": "한국환경공단_재활용가능자원 가격조사_20211026",
+  "/3076421/v1/uddi:6c155724-0b0d-472e-a914-d8704da3f373": "한국환경공단_재활용가능자원 가격조사_20211126",
+  "/3076421/v1/uddi:dfeafa48-33f7-49e6-94f3-a596b1c4e763": "한국환경공단_재활용가능자원 가격조사_20211227",
+  "/3076421/v1/uddi:cf918dc3-b80c-417b-aa6d-ccab94f8a1d7": "한국환경공단_재활용가능자원 가격조사_20220126",
+  "/3076421/v1/uddi:8cb748f1-58f2-4a6d-a894-9b1ce5acdbd5": "한국환경공단_재활용가능자원 가격조사_20220228",
+  "/3076421/v1/uddi:13e73d8f-3662-4d20-9f15-f4f534bcd75e": "한국환경공단_재활용가능자원 가격조사_20220328",
+  "/3076421/v1/uddi:e3c04a56-04e8-4a7c-b8a5-a11ff93bff3e": "한국환경공단_재활용가능자원 가격조사_20220426",
+  "/3076421/v1/uddi:44cca8d5-e5cf-4f7b-9772-8487060f8f49": "한국환경공단_재활용가능자원 가격조사_20220526",
+  "/3076421/v1/uddi:d09ce98b-58ab-48d0-bdb6-e758c7f4c47f": "한국환경공단_재활용가능자원 가격조사_20220627",
+  "/3076421/v1/uddi:9e1e6c48-7477-4a81-b946-95652484e29e": "한국환경공단_재활용가능자원 가격조사_20220729",
+  "/3076421/v1/uddi:5854ce06-215b-43f9-9671-99df74145db4": "한국환경공단_재활용가능자원 가격조사_20230926",
+  "/3076421/v1/uddi:fa8c2ef6-f112-48e9-852a-bcbb8ae30274": "한국환경공단_재활용가능자원 가격조사_20231026",
+  "/3076421/v1/uddi:59351974-e0ac-479b-baee-e82ed41cd1e9": "한국환경공단_재활용가능자원 가격조사_20231126",
+  "/3076421/v1/uddi:633d6c8d-5b89-4f00-a21d-cdd66156f369": "한국환경공단_재활용가능자원 가격조사_20231226",
+  "/3076421/v1/uddi:fdbe2b36-3b4c-4d2b-b851-986d43352e6a": "한국환경공단_재활용가능자원 가격조사_20240126",
+  "/3076421/v1/uddi:67fd6d62-aac1-4616-8a3a-ea2fad76c62b": "한국환경공단_재활용가능자원 가격조사_20240226",
+  "/3076421/v1/uddi:5eb5a8f2-5762-4b3d-8c3a-95c99b509d43": "한국환경공단_재활용가능자원 가격조사_20240326",
+  "/3076421/v1/uddi:7b637468-fac4-436e-9df5-8e914e0c3187": "한국환경공단_재활용가능자원 가격조사_20240426",
+  "/3076421/v1/uddi:c48b4abc-a2e2-478e-8399-c669e2bbfc4f": "한국환경공단_재활용가능자원 가격조사_20240527",
+  "/3076421/v1/uddi:19f128cb-5a3e-4dac-be98-ff6792e27b3c": "한국환경공단_재활용가능자원 가격조사_20240626",
+  "/3076421/v1/uddi:275cb54d-33ec-4bbb-bf21-edcc65d76b86": "한국환경공단_재활용가능자원 가격조사_20240726",
+  "/3076421/v1/uddi:60ef3e75-89d4-42e3-b490-f8abf2c36318": "한국환경공단_재활용가능자원 가격조사_20240826",
+  "/3076421/v1/uddi:64ba92ab-78ee-4341-8df4-bec3647e3e72": "한국환경공단_재활용가능자원 가격조사_20240926",
+  "/3076421/v1/uddi:5b31bf01-4ecb-4948-90ee-dead61be1499": "한국환경공단_재활용가능자원 가격조사_20241024",
+  "/3076421/v1/uddi:a4629840-218a-46fe-8374-92138184f265": "한국환경공단_재활용가능자원 가격조사_20241126",
+  "/3076421/v1/uddi:e167b621-320e-425f-a1da-8994424f0e0d": "한국환경공단_재활용가능자원 가격조사_20241226",
+  "/3076421/v1/uddi:a0a0fa8d-433e-4078-9c53-ced40d983f10": "한국환경공단_재활용가능자원 가격조사_20250124",
+  "/3076421/v1/uddi:9e9671de-1aae-4b91-8b66-d3659ca9ffe3": "한국환경공단_재활용가능자원 가격조사_20250226",
+  "/3076421/v1/uddi:a6d4fb8b-6e23-4b2f-b3de-b26ce2befa97": "한국환경공단_재활용가능자원 가격조사_20250326",
+  "/3076421/v1/uddi:68b99e0f-6b56-4276-8b88-c1e8bbb990c9": "한국환경공단_재활용가능자원 가격조사_20250426",
+  "/3076421/v1/uddi:95ac5753-4af2-4702-aa4b-fc4f5c70f317": "한국환경공단_재활용가능자원 가격조사_20250523",
+  "/3076421/v1/uddi:ee0733db-9934-47ed-9b3c-dcc887be9006": "한국환경공단_재활용가능자원 가격조사_20250626",
+  "/3076421/v1/uddi:4e05ba73-737d-4d6d-bb32-fab804426525": "한국환경공단_재활용가능자원 가격조사_20250725",
+  "/3076421/v1/uddi:1fb92b21-84a7-4c53-b477-f230758e0342": "한국환경공단_재활용가능자원 가격조사_20250825",
+  "/3076421/v1/uddi:dbb69333-cf9e-459b-bcbd-b335a21e2526": "한국환경공단_재활용가능자원 가격조사_20250926",
+  "/3076421/v1/uddi:d8ebe2f4-533e-4be1-a967-c21427f10bd7": "한국환경공단_재활용가능자원 가격조사_20251027",
+  "/3076421/v1/uddi:c5de60c5-dc7c-499f-96e5-921d19c17be8": "한국환경공단_재활용가능자원 가격조사_20251126",
+  "/3076421/v1/uddi:a956a270-3198-4357-84fa-ba239e06d445": "한국환경공단_재활용가능자원 가격조사_20251226",
+  "/3076421/v1/uddi:10f136f6-0e1f-4180-a903-9c6a6d073357": "한국환경공단_재활용가능자원 가격조사_20260126",
+  "/3076421/v1/uddi:3b4dd6f1-1c19-42b4-b8b1-93007f00d661": "한국환경공단_재활용가능자원 가격조사_20260226",
+  "/3076421/v1/uddi:0bbae197-9c51-4e1e-a85f-ce6564332c9f": "한국환경공단_재활용가능자원 가격조사_20260326",
+  "/3076421/v1/uddi:43e0ec07-dfc3-49e1-8de7-b238901a00a8": "한국환경공단_재활용가능자원 가격조사_20260427",
+  "/3076421/v1/uddi:41ae2e4e-fb9e-4336-8fd7-8d84b7a44ac7": "한국환경공단_재활용가능자원 가격조사_20260526",
+  "/3076421/v1/uddi:21737844-11c8-4e4a-b06b-f7ed996c2dac": "한국환경공단_재활용가능자원 가격조사_20260626",
+  "/3076421/v1/uddi:1b08e7ea-6a2f-424d-b3fd-97e0f292aff5": "한국환경공단_재활용가능자원 가격조사_20260727",
+  "/3076421/v1/uddi:fae5d86e-c7b7-4421-84e9-ced11696801e": "한국환경공단_재활용가능자원 가격조사_20260826",
+  "/3076421/v1/uddi:f4b2dda1-53e9-4e6c-a3e4-fc9f4bcac0bd": "한국환경공단_재활용가능자원 가격조사_20260928",
+  "/3076421/v1/uddi:050acdbd-25ff-4443-8ee1-e31fdeb48cad": "한국환경공단_재활용가능자원 가격조사_20220930",
+  "/3076421/v1/uddi:a79a4d96-894b-4b30-b320-90ed0aaca73b": "한국환경공단_재활용가능자원 가격조사_20220826",
+  "/3076421/v1/uddi:0c4e860d-5394-4cef-8cb3-ebd07ca94145": "한국환경공단_재활용가능자원 가격조사_20221128",
+  "/3076421/v1/uddi:445d7ac4-58f5-4847-a7c7-9d71b8c2470a": "한국환경공단_재활용가능자원 가격조사_20221226",
+  "/3076421/v1/uddi:8ca1558e-75a8-45ad-acd1-de953fb3f061": "한국환경공단_재활용가능자원 가격조사_20221026",
+  "/3076421/v1/uddi:dfc1d9ad-98cb-4b30-bee2-fb5a325c998b": "한국환경공단_재활용가능자원 가격조사_20261026",
+  "/3076421/v1/uddi:ca524e1d-1fa6-43cf-b0ca-de13758cfb84": "한국환경공단_재활용가능자원 가격조사_20230826",
+  "/3076421/v1/uddi:17d52696-5623-46fe-9cf5-ebc197643c71": "한국환경공단_재활용가능자원 가격조사_20230526",
+  "/3076421/v1/uddi:89402cb8-336b-491c-813a-fb4f6293eb66": "한국환경공단_재활용가능자원 가격조사_20230626",
+  "/3076421/v1/uddi:e7c7fd1c-e532-427d-96c5-8d1192e0eed7": "한국환경공단_재활용가능자원 가격조사_20230327",
+  "/3076421/v1/uddi:24c1a563-c17e-455e-8487-a78fea50046b": "한국환경공단_재활용가능자원 가격조사_20230726",
+  "/3076421/v1/uddi:1cbb395c-d80f-4522-8e32-bc8c72d70427": "한국환경공단_재활용가능자원 가격조사_20230126",
+  "/3076421/v1/uddi:df0f6282-116f-4321-b9aa-931cfc30a4b8": "한국환경공단_재활용가능자원 가격조사_20230227",
+  "/3076421/v1/uddi:d5a64622-23c2-410b-af28-e5bf21528349": "한국환경공단_재활용가능자원 가격조사_20230426"
  },
- "m:DT_1F02016": {
-  "ITEM": {
-   "name": "항목",
-   "n": 4,
-   "items": [
-    [
-     "T10",
-     "내수출하지수(원지수)"
-    ],
-    [
-     "T11",
-     "수출출하지수(원지수)"
-    ],
-    [
-     "T20",
-     "내수출하지수(계절조정)"
-    ],
-    [
-     "T21",
-     "수출출하지수(계절조정)"
-    ]
-   ]
-  },
-  "B": {
-   "name": "산업별",
-   "n": 39,
-   "items": [
-    [
-     "A",
-     "광업 및 제조업"
-    ],
-    [
-     "C",
-     "제조업"
-    ],
-    [
-     "C10",
-     "식료품 제조업"
-    ],
-    [
-     "C11",
-     "음료 제조업"
-    ],
-    [
-     "C12",
-     "담배 제조업"
-    ],
-    [
-     "C13",
-     "섬유제품 제조업; 의복 제외"
-    ],
-    [
-     "C14",
-     "의복 의복액세서리 및 모피제품 제조업"
-    ],
-    [
-     "C15",
-     "가죽 가방 및 신발 제조업"
-    ],
-    [
-     "C16",
-     "목재 및 나무제품 제조업; 가구 제외"
-    ],
-    [
-     "C17",
-     "펄프 종이 및 종이제품 제조업"
-    ],
-    [
-     "C19",
-     "코크스 연탄 및 석유정제품 제조업"
-    ],
-    [
-     "C20",
-     "화학 물질 및 화학제품 제조업; 의약품 제외"
-    ],
-    [
-     "C21",
-     "의료용 물질 및 의약품 제조업"
-    ],
-    [
-     "C22",
-     "고무 및 플라스틱제품 제조업"
-    ],
-    [
-     "C23",
-     "비금속 광물제품 제조업"
-    ],
-    [
-     "C24",
-     "1차 금속 제조업"
-    ],
-    [
-     "C25",
-     "금속 가공제품 제조업; 기계 및 가구 제외"
-    ],
-    [
-     "C26",
-     "전자 부품 컴퓨터 영상 음향 및 통신장비 제조업"
-    ],
-    [
-     "C261",
-     "반도체 제조업"
-    ],
-    [
-     "C262",
-     "전자 부품 제조업"
-    ],
-    [
-     "C263",
-     "컴퓨터 및 주변 장치 제조업"
-    ],
-    [
-     "C264",
-     "통신 및 방송장비 제조업"
-    ],
-    [
-     "C265",
-     "영상 및 음향 기기 제조업"
-    ],
-    [
-     "C27",
-     "의료 정밀 광학 기기 및 시계 제조업"
-    ],
-    [
-     "C28",
-     "전기장비 제조업"
-    ],
-    [
-     "C29",
-     "기타 기계 및 장비 제조업"
-    ],
-    [
-     "C30",
-     "자동차 및 트레일러 제조업"
-    ],
-    [
-     "C31",
-     "기타 운송장비 제조업"
-    ],
-    [
-     "C32",
-     "가구 제조업"
-    ],
-    [
-     "C33",
-     "기타 제품 제조업"
-    ]
-   ]
-  }
- },
- "m:DT_1F02001": {
-  "ITEM": {
-   "name": "항목",
-   "n": 6,
-   "items": [
-    [
-     "T10",
-     "생산지수(원지수)"
-    ],
-    [
-     "T11",
-     "생산자제품 출하지수(원지수)"
-    ],
-    [
-     "T12",
-     "생산자제품 재고지수(원지수)"
-    ],
-    [
-     "T20",
-     "생산지수(계절조정)"
-    ],
-    [
-     "T21",
-     "생산자제품 출하지수(계절조정)"
-    ],
-    [
-     "T22",
-     "생산자제품 재고지수(계절조정)"
-    ]
-   ]
-  },
-  "A": {
-   "name": "시도별",
-   "n": 18,
-   "items": [
-    [
-     "00",
-     "전국"
-    ]
-   ]
-  },
-  "B": {
-   "name": "산업별",
-   "n": 115,
-   "items": [
-    [
-     "A",
-     "광업 및 제조업"
-    ],
-    [
-     "C",
-     "제조업"
-    ],
-    [
-     "C10",
-     "식료품 제조업"
-    ],
-    [
-     "C104",
-     "동물성 및 식물성 유지 제조업"
-    ],
-    [
-     "C105",
-     "낙농제품 및 식용 빙과류 제조업"
-    ],
-    [
-     "C106",
-     "곡물 가공품 전분 및 전분제품 제조업"
-    ],
-    [
-     "C107",
-     "기타 식품 제조업"
-    ],
-    [
-     "C108",
-     "동물용 사료 및 조제식품 제조업"
-    ],
-    [
-     "C11",
-     "음료 제조업"
-    ],
-    [
-     "C111",
-     "알코올 음료 제조업"
-    ],
-    [
-     "C112",
-     "비알코올 음료 및 얼음 제조업"
-    ],
-    [
-     "C12",
-     "담배 제조업"
-    ],
-    [
-     "C120",
-     "담배 제조업"
-    ],
-    [
-     "C13",
-     "섬유제품 제조업; 의복 제외"
-    ],
-    [
-     "C131",
-     "방적 및 가공사 제조업"
-    ],
-    [
-     "C132",
-     "직물 직조 및 직물제품 제조업"
-    ],
-    [
-     "C133",
-     "편조 원단 제조업"
-    ],
-    [
-     "C139",
-     "기타 섬유제품 제조업"
-    ],
-    [
-     "C14",
-     "의복 의복액세서리 및 모피제품 제조업"
-    ],
-    [
-     "C141",
-     "봉제의복 제조업"
-    ],
-    [
-     "C15",
-     "가죽 가방 및 신발 제조업"
-    ],
-    [
-     "C151",
-     "가죽 가방 및 유사 제품 제조업"
-    ],
-    [
-     "C152",
-     "신발 및 신발 부분품 제조업"
-    ],
-    [
-     "C16",
-     "목재 및 나무제품 제조업; 가구 제외"
-    ],
-    [
-     "C162",
-     "나무제품 제조업"
-    ],
-    [
-     "C17",
-     "펄프 종이 및 종이제품 제조업"
-    ],
-    [
-     "C171",
-     "펄프 종이 및 판지 제조업"
-    ],
-    [
-     "C172",
-     "골판지 종이 상자 및 종이 용기 제조업"
-    ],
-    [
-     "C179",
-     "기타 종이 및 판지 제품 제조업"
-    ],
-    [
-     "C19",
-     "코크스 연탄 및 석유정제품 제조업"
-    ],
-    [
-     "C191",
-     "코크스 및 연탄 제조업"
-    ],
-    [
-     "C192",
-     "석유 정제품 제조업"
-    ],
-    [
-     "C20",
-     "화학 물질 및 화학제품 제조업; 의약품 제외"
-    ],
-    [
-     "C201",
-     "기초 화학물질 제조업"
-    ],
-    [
-     "C202",
-     "합성고무 및 플라스틱 물질 제조업"
-    ],
-    [
-     "C203",
-     "비료 농약 및 살균ㆍ살충제 제조업"
-    ],
-    [
-     "C204",
-     "기타 화학제품 제조업"
-    ],
-    [
-     "C205",
-     "화학섬유 제조업"
-    ],
-    [
-     "C21",
-     "의료용 물질 및 의약품 제조업"
-    ],
-    [
-     "C212",
-     "의약품 제조업"
-    ],
-    [
-     "C22",
-     "고무 및 플라스틱제품 제조업"
-    ],
-    [
-     "C221",
-     "고무제품 제조업"
-    ],
-    [
-     "C222",
-     "플라스틱 제품 제조업"
-    ],
-    [
-     "C23",
-     "비금속 광물제품 제조업"
-    ],
-    [
-     "C231",
-     "유리 및 유리제품 제조업"
-    ],
-    [
-     "C233",
-     "시멘트 석회 플라스터 및 그 제품 제조업"
-    ],
-    [
-     "C239",
-     "기타 비금속 광물제품 제조업"
-    ],
-    [
-     "C24",
-     "1차 금속 제조업"
-    ],
-    [
-     "C241",
-     "1차 철강 제조업"
-    ],
-    [
-     "C242",
-     "1차 비철금속 제조업"
-    ],
-    [
-     "C25",
-     "금속 가공제품 제조업; 기계 및 가구 제외"
-    ],
-    [
-     "C251",
-     "구조용 금속제품 탱크 및 증기발생기 제조업"
-    ],
-    [
-     "C252",
-     "무기 및 총포탄 제조업"
-    ],
-    [
-     "C259",
-     "기타 금속 가공제품 제조업"
-    ],
-    [
-     "C26",
-     "전자 부품 컴퓨터 영상 음향 및 통신장비 제조업"
-    ],
-    [
-     "C261",
-     "반도체 제조업"
-    ],
-    [
-     "C262",
-     "전자 부품 제조업"
-    ],
-    [
-     "C263",
-     "컴퓨터 및 주변 장치 제조업"
-    ],
-    [
-     "C264",
-     "통신 및 방송장비 제조업"
-    ],
-    [
-     "C265",
-     "영상 및 음향 기기 제조업"
-    ],
-    [
-     "C27",
-     "의료 정밀 광학 기기 및 시계 제조업"
-    ],
-    [
-     "C271",
-     "의료용 기기 제조업"
-    ],
-    [
-     "C272",
-     "측정 시험 항해 제어 및 기타 정밀 기기 제조업; 광학 기기 제외"
-    ],
-    [
-     "C273",
-     "사진장비 및 광학 기기 제조업"
-    ],
-    [
-     "C28",
-     "전기장비 제조업"
-    ],
-    [
-     "C281",
-     "전동기 발전기 및 전기 변환ㆍ공급ㆍ제어 장치 제조업"
-    ],
-    [
-     "C282",
-     "일차전지 및 축전지 제조업"
-    ],
-    [
-     "C283",
-     "절연선 및 케이블 제조업"
-    ],
-    [
-     "C284",
-     "전구 및 조명장치 제조업"
-    ],
-    [
-     "C285",
-     "가정용 기기 제조업"
-    ],
-    [
-     "C289",
-     "기타 전기장비 제조업"
-    ],
-    [
-     "C29",
-     "기타 기계 및 장비 제조업"
-    ],
-    [
-     "C291",
-     "일반 목적용 기계 제조업"
-    ],
-    [
-     "C292",
-     "특수 목적용 기계 제조업"
-    ],
-    [
-     "C30",
-     "자동차 및 트레일러 제조업"
-    ],
-    [
-     "C301",
-     "자동차용 엔진 및 자동차 제조업"
-    ],
-    [
-     "C302",
-     "자동차 차체 및 트레일러 제조업"
-    ],
-    [
-     "C303",
-     "자동차 신품 부품 제조업"
-    ],
-    [
-     "C304",
-     "자동차 재제조 부품 제조업"
-    ],
-    [
-     "C31",
-     "기타 운송장비 제조업"
-    ],
-    [
-     "C312",
-     "철도장비 제조업"
-    ],
-    [
-     "C313",
-     "항공기 우주선 및 부품 제조업"
-    ],
-    [
-     "C319",
-     "그 외 기타 운송장비 제조업"
-    ],
-    [
-     "C32",
-     "가구 제조업"
-    ],
-    [
-     "C320",
-     "가구 제조업"
-    ],
-    [
-     "C33",
-     "기타 제품 제조업"
-    ],
-    [
-     "C331",
-     "귀금속 및 장신용품 제조업"
-    ],
-    [
-     "C333",
-     "운동 및 경기용구 제조업"
-    ],
-    [
-     "C334",
-     "인형 장난감 및 오락용품 제조업"
-    ],
-    [
-     "C339",
-     "그 외 기타 제품 제조업"
-    ]
-   ]
-  }
- },
- "m:1J22001": {
-  "ITEM": {
-   "name": "항목",
-   "n": 1,
-   "items": [
-    [
-     "T",
-     "소비자물가지수"
-    ]
-   ]
-  },
-  "C": {
-   "name": "시도별",
-   "n": 19,
-   "items": [
-    [
-     "T10",
-     "전국"
-    ]
-   ]
-  },
-  "I": {
-   "name": "지출목적별",
-   "n": 581,
-   "items": [
-    [
-     "0",
-     "0 총지수"
-    ],
-    [
-     "A",
-     "01 식료품 및 비주류음료"
-    ],
-    [
-     "A01",
-     "01.1 식료품"
-    ],
-    [
-     "A019",
-     "기타 식료품"
-    ]
-   ]
-  }
+ "odc:/3076421/v1/uddi:df0f6282-116f-4321-b9aa-931cfc30a4b8": [
+  401,
+  "{\"code\":-4,\"msg\":\"등록되지 않은 인증키 입니다.\"}\n"
+ ],
+ "odc:/3076421/v1/uddi:d5a64622-23c2-410b-af28-e5bf21528349": [
+  401,
+  "{\"code\":-4,\"msg\":\"등록되지 않은 인증키 입니다.\"}\n"
+ ],
+ "page": [
+  199350,
+  [
+   "    <input type=\"hidden\" id=\"publicDataDetailPk\" name=\"publicDataDetailPk\" value=\"uddi:dfc1d9ad-98cb-4b30-bee2-fb5a325c998b\" />",
+   "                                                            onclick=\"fileDetailObj.fn_fileDataDown('3076421', 'uddi:dfc1d9ad-98cb-4b30-bee2-fb5a325c998b', '','1', '1')\">",
+   "    <button type=\"button\" onclick=\"fn_callDataImproveReportPopup('', 'F', '3076421','uddi:dfc1d9ad-98cb-4b30-bee2-fb5a325c998b', '');\" class=\"krds-btn text small\" data-target=\"modal_p00-011\">데이터 개선요청<i class=\"svg-icon ico-angle right\"></i></button>",
+   "    <button type=\"button\" onclick=\"fn_callErrorReportPopup('', 'F', '3076421','uddi:dfc1d9ad-98cb-4b30-bee2-fb5a325c998b', '');\" class=\"krds-btn text small\" data-target=\"modal_p00-012\">오류신고 및 문의<i class=\"svg-icon ico-angle right\"></i></button>",
+   "                <button type=\"button\" class=\"krds-btn xsmall tertiary\" onclick=\"window.open('/download/uddi:dfc1d9ad-98cb-4b30-bee2-fb5a325c998b/columnDefExcel.do?fileName=%ED%95%9C%EA%B5%AD%ED%99%98%EA%B2%BD%EA%B3%B5%EB%8B%A8_%EC%9E%AC%ED%99%9C%EC%9A%A9%EA%B0%80%EB%",
+   "        const detailPk = \"uddi:dfc1d9ad-98cb-4b30-bee2-fb5a325c998b\";",
+   "    \t\t\t\tatchFileId: $('#limitAtchFileId').val(),",
+   "    \t\t\t\tfileDetailSn: $('#limitFileDetailSn').val()"
+  ]
+ ],
+ "opinet": {
+  "st": 200,
+  "len": 47629,
+  "forms": [
+   "<form id=\"glopopdVO\" name=\"form1\" action=\"/glopopdSelect.do\" method=\"post\">",
+   "<form id=\"cunfVO2\" name=\"form3\" action=\"/gloptotSelect.do\" method=\"post\">",
+   "<form id=\"ofdoptdVo2\" name=\"form4\" action=\"/gloptotSelect.do\" method=\"post\">",
+   "<form id=\"priVo\" action=\"/download.do\" method=\"post\">"
+  ],
+  "inputs": [
+   "<input type=\"hidden\" name=\"h_maxYY\" id=\"h_maxYY\" value=\"2026\"/>\r\n\t\t\t\t",
+   "<input type=\"hidden\" name=\"h_maxDD\" id=\"h_maxDD_from\" value=\"20261204\"/>\r\n\t\t\t\t",
+   "<input type=\"hidden\" name=\"h_maxDD\" id=\"h_maxDD_to\" value=\"20261207\"/>\r\n\t\t\t\t",
+   "<input type=\"hidden\" name=\"h_maxMM\" id=\"h_maxMM\" value=\"202612\"/>\r\n\t\t\t\t",
+   "<input type=\"hidden\" name=\"h_maxWW\" id=\"h_maxWW\" value=\"2026122\"/>\r\n\t\t\t\t",
+   "<input type=\"radio\" class=\"input_radio\" checked=\"checked\" id=\"TERM_D\" name=\"TERM\" value=\"D\" />",
+   "<input type=\"radio\" class=\"input_radio\" id=\"TERM_W\" name=\"TERM\" value=\"W\" />",
+   "<input type=\"radio\" class=\"input_radio\" id=\"TERM_M\" name=\"TERM\" value=\"M\" />",
+   "<input type=\"radio\" class=\"input_radio\" id=\"TERM_Y\" name=\"TERM\" value=\"Y\" />",
+   "<input type=\"radio\" class=\"input_radio\" checked=\"checked\" id=\"HOLIDAY_YN\" name=\"HOLIDAY_YN\" value=\"Y\" />",
+   "<input type=\"radio\" class=\"input_radio\" id=\"HOLIDAY\" name=\"HOLIDAY_YN\" value=\"N\" />",
+   "<select class=\"w_76\" name=\"STA_Y\" id=\"STA_Y\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t",
+   "<option value='2008' >2008",
+   "<option value='2009' >2009",
+   "<option value='2010' >2010",
+   "<option value='2011' >2011",
+   "<option value='2012' >2012",
+   "<option value='2013' >2013",
+   "<option value='2014' >2014",
+   "<option value='2015' >2015",
+   "<option value='2016' >2016",
+   "<option value='2017' >2017",
+   "<option value='2018' >2018",
+   "<option value='2019' >2019",
+   "<option value='2020' >2020",
+   "<option value='2021' >2021",
+   "<option value='2022' >2022",
+   "<option value='2023' >2023",
+   "<option value='2024' >2024",
+   "<option value='2025' >2025",
+   "<option value='2026' selected='selected'>2026",
+   "<select class=\"w_45\" name=\"STA_M\" id=\"STA_M\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t",
+   "<option value='01' >1",
+   "<option value='02' >2",
+   "<option value='03' >3",
+   "<option value='04' >4",
+   "<option value='05' >5",
+   "<option value='06' >6",
+   "<option value='07' >7",
+   "<option value='08' >8",
+   "<option value='09' >9",
+   "<option value='10' >10",
+   "<option value='11' >11",
+   "<option value='12' selected='selected'>12",
+   "<select class=\"w_45\" name=\"STA_W\" id=\"STA_W\" style=\"display: none\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t",
+   "<option value='1' selected='selected'>1",
+   "<option value='2' >2",
+   "<option value='3' >3",
+   "<option value='4' >4",
+   "<option value='5' >5",
+   "<select class=\"w_45\"  id=\"STA_D\" name=\"STA_D\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t",
+   "<option value='01' >1",
+   "<option value='02' >2",
+   "<option value='03' >3",
+   "<option value='04'  selected='selected'>4",
+   "<option value='05' >5",
+   "<option value='06' >6",
+   "<option value='07' >7",
+   "<option value='08' >8",
+   "<option value='09' >9",
+   "<option value='10' >10",
+   "<option value='11' >11",
+   "<option value='12' >12",
+   "<option value='13' >13",
+   "<option value='14' >14",
+   "<option value='15' >15",
+   "<option value='16' >16",
+   "<option value='17' >17",
+   "<option value='18' >18",
+   "<option value='19' >19",
+   "<option value='20' >20",
+   "<option value='21' >21",
+   "<option value='22' >22",
+   "<option value='23' >23",
+   "<option value='24' >24",
+   "<option value='25' >25",
+   "<option value='26' >26",
+   "<option value='27' >27",
+   "<option value='28' >28",
+   "<option value='29' >29",
+   "<option value='30' >30",
+   "<option value='31' >31",
+   "<input type=\"text\" id=\"span_start_date_picker\" title=\"시작일 달력\" /> -->",
+   "<select class=\"w_76\" name=\"END_Y\" id=\"END_Y\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t",
+   "<option value='2008' >2008",
+   "<option value='2009' >2009",
+   "<option value='2010' >2010",
+   "<option value='2011' >2011",
+   "<option value='2012' >2012",
+   "<option value='2013' >2013",
+   "<option value='2014' >2014",
+   "<option value='2015' >2015",
+   "<option value='2016' >2016",
+   "<option value='2017' >2017",
+   "<option value='2018' >2018",
+   "<option value='2019' >2019",
+   "<option value='2020' >2020",
+   "<option value='2021' >2021",
+   "<option value='2022' >2022",
+   "<option value='2023' >2023",
+   "<option value='2024' >2024",
+   "<option value='2025' >2025",
+   "<option value='2026' selected='selected'>2026",
+   "<select class=\"w_45\" id=\"END_M\" name=\"END_M\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t",
+   "<option value='01' >1",
+   "<option value='02' >2",
+   "<option value='03' >3",
+   "<option value='04' >4",
+   "<option value='05' >5",
+   "<option value='06' >6",
+   "<option value='07' >7",
+   "<option value='08' >8",
+   "<option value='09' >9",
+   "<option value='10' >10",
+   "<option value='11' >11",
+   "<option value='12' selected='selected'>12",
+   "<select class=\"w_45\" name=\"END_W\" id=\"END_W\" style=\"display: none\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t",
+   "<option value='1' selected='selected'>1",
+   "<option value='2' >2",
+   "<option value='3' >3",
+   "<option value='4' >4",
+   "<option value='5' >5",
+   "<select class=\"w_45\" name=\"END_D\" id=\"END_D\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t",
+   "<option value='01' >1",
+   "<option value='02' >2",
+   "<option value='03' >3",
+   "<option value='04' >4",
+   "<option value='05' >5",
+   "<option value='06' >6",
+   "<option value='07'  selected='selected'>7",
+   "<option value='08' >8",
+   "<option value='09' >9",
+   "<option value='10' >10",
+   "<option value='11' >11",
+   "<option value='12' >12",
+   "<option value='13' >13",
+   "<option value='14' >14",
+   "<option value='15' >15",
+   "<option value='16' >16",
+   "<option value='17' >17",
+   "<option value='18' >18",
+   "<option value='19' >19",
+   "<option value='20' >20",
+   "<option value='21' >21",
+   "<option value='22' >22",
+   "<option value='23' >23",
+   "<option value='24' >24",
+   "<option value='25' >25",
+   "<option value='26' >26",
+   "<option value='27' >27"
+  ],
+  "js": [
+   "\t\t\t\t$(\"#glopopdVO\").attr({\"action\":\"/glopopdSelect.do\", \"target\":\"_self\"}).submit();\r",
+   "\t\t\t\t$(\"#glopopdVO\").attr({\"action\":\"/glopopd_excel.do\", \"target\":\"_self\"}).submit();\r",
+   "\t\t\t\t$(\"#glopopdVO\").attr({\"action\":\"/glopopd_csv.do\", \"target\":\"_self\"}).submit();\r",
+   "\t\t\t\t$(\"#glopopdVO\").attr({\"action\":\"/glopopd_print.do\", \"target\":\"popUp\"}).submit();\r",
+   "\t\t\t\t\t<a href=\"/loginView.do\" class=\"btn_login\">로그인</a>\r",
+   "\t\t\t\t\t<a href=\"/meJoinContract.do\" class=\"btn_member\">회원가입</a>\r",
+   "\t\t\t<form id=\"glopopdVO\" name=\"form1\" action=\"/glopopdSelect.do\" method=\"post\">\r",
+   "\t\t\t<li><a href=\"/user/dopospdrg/dopOsPdrgAreaView.do\" class=\"m3\"><span class=\"ic_m3\"></span>지역별<br />주유소통계</a></li>\r",
+   "\t\t\t<li><a href=\"/user/dopospdrg/dopOsPdrgSelect.do\" class=\"m4\"><span class=\"ic_m4\"></span>제품별<br />주유소통계</a></li>\r",
+   "\t<form id=\"cunfVO2\" name=\"form3\" action=\"/gloptotSelect.do\" method=\"post\">\r",
+   "\t<form id=\"ofdoptdVo2\" name=\"form4\" action=\"/gloptotSelect.do\" method=\"post\">\r",
+   "\t<form id=\"priVo\" action=\"/download.do\" method=\"post\">\r",
+   "\t\t$(\"#priVo\").attr({\"action\":\"/download.do\"}).submit();\r"
+  ],
+  "tables": "<table class=\"tbl_type10\" > <caption>국제유가 석유제품 결과 : 기간, 휘발유, 등유, 경유, 고유황중유, 나프타 등을 확인 할 수 있습니다</caption> <colgroup> <col style=\"width:120px;\"> <col style=\"\"> <col style=\"\"> <col style=\"\"> <col style=\"\"> <col style=\"\"> <col style=\"\"> <col style=\"\"> </colgroup> <thead> <tr> <th class=\"nobd_l\" scope=\"col\">기간</th> <th scope=\"col\">휘발유<br />(95RON)</th> <th scope=\"col\">휘발유<br />(92RON)</th> <th scope=\"col\">등유</th> <th scope=\"col\">경유<br />(0.001%)</th> <th scope=\"col\">경유<br />(0.05%)</th> <th scope=\"col\">고유황중유<br />(180cst/3.5%)</th> <th scope=\"col\">나프타</th> </tr> </thead> <tbody id=\"tbody1\" style=\"display: none\"> <tr> <td class=\"nobd_l\" >26년12월04일</td> <td style=\"text-align:right\"> 824.91 </td> <td style=\"text-align:right\"> 795.08 </td> <td style=\"text-align:right\"> 1094.38 </td> <td style=\"text-align:right\"> 1103.51 </td> <td style=\"text-align:right\"> 1101.44 </td> <td style=\"text-align:right\"> 711.00 </td> <td style=\"text-align:right\"> 727.03 </td> </tr> <tr> <td class=\"nobd_l\" >26년12월05일</td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> </tr> <tr> <td class=\"nobd_l\" >26년12월06일</td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> </tr> <tr> <td class=\"nobd_l\" >26년12월07일</td> <td style=\"text-align:right\"> 835.45 </td> <td style=\"text-align:right\"> 800.23 </td> <td style=\"text-align:right\"> 1081.95 </td> <td style=\"text-align:right\"> 1095.95 </td> <td style=\"text-align:right\"> 1093.88 </td> <td style=\"text-align:right\"> 719.53 </td> <td style=\"text-align:right\"> 737.76 </td> </tr> </tbody> <tbody id=\"tbody2\" > <tr> <td class=\"nobd_l\" >26년12월04일</td> <td style=\"text-align:right\"> 99.28 </td> <td style=\"text-align:right\"> 95.69 </td> <td style=\"text-align:right\"> 131.71 </td> <td style=\"text-align:right\"> 132.81 </td> <td style=\"text-align:right\"> 132.56 </td> <td style=\"text-align:right\"> 85.57 </td> <td style=\"text-align:right\"> 87.50 </td> </tr> <tr> <td class=\"nobd_l\" >26년12월05일</td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> </tr> <tr> <td class=\"nobd_l\" >26년12월06일</td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> <td style=\"text-align:right\"> - </td> </tr> <tr> <td class=\"nobd_l\" >26년12월07일</td> <td style=\"text-align:right\"> 100.83 </td> <td style=\"text-align:right\"> 96.58 </td> <td style=\"text-align:right\"> 130.58 </td> <td style=\"text-align:right\"> 132.27 </td> <td style=\"text-align:right\"> 132.02 </td> <td style=\"text-align:right\"> 86.84 </td> <td style=\"text-align:right\"> 89.04 </td> </tr> </tbody> </table>"
  }
 }
