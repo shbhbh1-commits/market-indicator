@@ -1,30 +1,27 @@
-# 접속 점검: 폐골판지(공공데이터포털 3076421)·국제 석유제품가(오피넷). 키 내용은 기록하지 않는다.
-import requests, json, time, os, re
+# 접속 점검 2: 공개 파일 내려받기·오피넷 기간 조회
+import requests, json, time, re
 out = {'run': time.strftime('%Y-%m-%d %H:%M:%S')}
-K = os.environ.get('DATA_GO_KR_KEY', '').strip()
-H = {'User-Agent': 'Mozilla/5.0'}
-def clean(s): return s.replace(K, '***').replace(requests.utils.quote(K, safe=''), '***') if K else s
+S = requests.Session(); S.headers['User-Agent'] = 'Mozilla/5.0'
 def rec(k, f):
-    for a in range(2):
-        try: out[k] = f(); break
-        except Exception as e: out[k] = 'ERR ' + clean(repr(e))[:300]; time.sleep(3)
+    try: out[k] = f()
+    except Exception as e: out[k] = 'ERR ' + repr(e)[:300]
     json.dump(out, open('ind/probe_out.json', 'w'), ensure_ascii=False, indent=1)
-def swagger():
-    r = requests.get('https://infuser.odcloud.kr/oas/docs', params={'namespace': '3076421/v1'}, headers=H, timeout=60)
-    j = r.json()
-    return {p: (v.get('get') or {}).get('summary') for p, v in j['paths'].items()}
-rec('swagger', swagger)
-def odc(p):
-    r = requests.get('https://api.odcloud.kr/api' + p, params={'page': 1, 'perPage': 100, 'returnType': 'JSON', 'serviceKey': requests.utils.unquote(K)}, headers=H, timeout=60)
-    return [r.status_code, clean(r.text)[:6000]]
-if isinstance(out['swagger'], dict):
-    for p in list(out['swagger'])[-2:]: rec('odc:' + p, lambda p=p: odc(p))
-def page():
-    t = requests.get('https://www.data.go.kr/data/3076421/fileData.do', headers=H, timeout=60).text
-    return [len(t), re.findall(r'.{0,120}(?:uddi|atchFileId|fileDetailSn|fn_fileDataDown|contentUrl).{0,160}', t)[:20]]
-rec('page', page)
-def op():
-    r = requests.get('https://www.opinet.co.kr/glopopdSelect.do', headers=H, timeout=60); r.encoding = r.apparent_encoding
-    t = r.text
-    return {'st': r.status_code, 'len': len(t), 'forms': re.findall(r'<form[^>]*>', t), 'inputs': re.findall(r'<(?:input|select|option)[^>]*>[^<]*', t)[:150], 'js': re.findall(r'.{0,100}(?:\.do|submit\().{0,100}', t)[-40:], 'tables': re.sub(r'\s+', ' ', ' '.join(re.findall(r'<table.*?</table>', t, re.S)))[:6000]}
-rec('opinet', op)
+def dl(pk):
+    r = S.get('https://www.data.go.kr/tcs/dss/selectFileDataDownload.do', params={'publicDataPk': '3076421', 'publicDataDetailPk': pk, 'fileDetailSn': '1'}, timeout=60)
+    j = r.json(); o = {'keys': str(j)[:700]}
+    a = j.get('atchFileId') or (j.get('fileDataRegistVO') or {}).get('atchFileId'); n = j.get('fileDetailSn') or 1
+    b = S.get('https://www.data.go.kr/cmm/cmm/fileDownload.do', params={'atchFileId': a, 'fileDetailSn': n}, timeout=60)
+    o['st'] = b.status_code; o['head'] = str(dict(b.headers))[:300]
+    for e in ('utf-8-sig', 'cp949'):
+        try: o['txt'] = b.content.decode(e)[:2500]; break
+        except Exception: pass
+    return o
+for n, pk in [('2610', 'uddi:dfc1d9ad-98cb-4b30-bee2-fb5a325c998b'), ('2510', 'uddi:d8ebe2f4-533e-4be1-a967-c21427f10bd7'), ('2601', 'uddi:10f136f6-0e1f-4180-a903-9c6a6d073357')]:
+    rec(n, lambda: dl(pk))
+P = dict(TERM='D', HOLIDAY_YN='N', STA_Y='2026', STA_M='09', STA_D='01', END_Y='2026', END_M='12', END_D='08', STA_W='1', END_W='1')
+def op(u, p):
+    r = S.post('https://www.opinet.co.kr/' + u, data=p, timeout=60); t = r.text
+    return {'st': r.status_code, 'names': sorted(set(re.findall(r'name="(\w+)"', t))), 'checked': re.findall(r'<input[^>]*checkbox[^>]*>', t)[:20], 'head': re.findall(r'<th[^>]*>.*?</th>', t, re.S)[:10],
+            'rows': [re.sub(r'<[^>]+>|\s+', ' ', x)[:150] for tb in re.findall(r'<tbody id="tbody.*?</tbody>', t, re.S) for x in (re.findall(r'<tr>.*?</tr>', tb, re.S)[:3] + re.findall(r'<tr>.*?</tr>', tb, re.S)[-2:])]}
+rec('prod', lambda: op('glopopdSelect.do', P))
+for u in ('glopcoilSelect.do',): rec(u, lambda: op(u, P))
