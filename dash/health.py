@@ -83,6 +83,10 @@ try:
     ok.append(f"예정 수집 {sum(w['state'] in ('ok', 'running') for w in W)}/{len(W)}개 실행 확인")
 except Exception as e:
     issues.append({'level': '경고', 'where': '예정 수집 확인', 'what': f'확인 실패: {e}'[:120]})
+# 6-2) 정제마진·폐골판지(자동 수집) 값이 오래됨
+for r in I:
+    lim = {'refining_margin': 10, 'oldpaper': 120}.get(r['id']); a = r.get('asof')
+    if lim and a and r.get('src') != 'news' and (TODAY - dt.date.fromisoformat(a if len(a) == 10 else a + '-01')).days > lim: issues.append({'level': '경고', 'where': '산업 지표 · ' + r['name'], 'what': f'최근 값 {a}'})
 # 7) 보도 기반 산업 지표: 발표일이 지났거나 값이 오래됨
 for r in I:
     if r.get('src') != 'news': continue

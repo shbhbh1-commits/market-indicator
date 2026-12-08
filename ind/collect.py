@@ -153,6 +153,82 @@ def jnto(row='総数'):
     if not s: raise RuntimeError('JNTO 자료 0건')
     return s, '명'
 
+# ---------------- 폐골판지: 한국환경공단 월간 공개 파일(공공데이터포털, 키 불필요) ----------------
+OLDP = '폐골판지(8개 권역 평균)'
+def oldpaper():
+    import csv, io
+    s = {}
+    try:   # 이미 받은 달은 지난 결과를 다시 쓴다
+        for p in json.load(open(os.path.join(ROOT, 'dash', 'ind_series.json'))):
+            if p['id'] == 'oldpaper' and p['label'] == OLDP: s[p['date'][:7]] = p['value']
+    except Exception: pass
+    paths = get('https://infuser.odcloud.kr/oas/docs', dict(namespace='3076421/v1')).json()['paths']
+    files = {}
+    for path, v in paths.items():
+        m = re.search(r'_(20\d{4})\d{0,2}$', (v.get('get') or {}).get('summary') or '')
+        if m: files[ym(m.group(1))] = path.split('/')[-1]
+    want = [k for k in sorted(files) if k >= shift(TODAY.strftime('%Y-%m'), -37)]
+    if not want: raise RuntimeError('파일 목록 0건')
+    miss = []
+    for k in want:
+        if k in s and k != want[-1]: continue
+        try:
+            with DG_LOCK:
+                j = get('https://www.data.go.kr/tcs/dss/selectFileDataDownload.do', dict(publicDataPk='3076421', publicDataDetailPk=files[k], fileDetailSn='1')).json()
+                b = get('https://www.data.go.kr/cmm/cmm/fileDownload.do', dict(atchFileId=j['atchFileId'], fileDetailSn=j.get('fileDetailSn') or 1)).content
+            try: t = b.decode('utf-8-sig')
+            except UnicodeDecodeError: t = b.decode('cp949')
+            n0 = len(s)
+            for r in csv.reader(io.StringIO(t)):
+                if len(r) >= 10 and '골판지' in r[1]:
+                    v = [float(x) for x in r[2:10] if re.fullmatch(r'[\d.]+', x.strip())]
+                    if len(v) >= 5: s[ym(r[0])] = round(sum(v) / len(v), 2); break
+            else: raise RuntimeError('골판지 행 없음')
+        except Exception as e: miss.append(f'{k} {str(e)[:60]}')
+    if miss: print(' 폐골판지 못 받은 달', miss)
+    if want[-1] in [m[:7] for m in miss]: raise RuntimeError('최신 파일 실패: ' + miss[-1])
+    if not s: raise RuntimeError('자료 0건')
+    return dict(sorted(s.items())), '원/kg'
+
+# ---------------- 정제마진: 오피넷 국제 석유제품·원유 일별가로 계산(주간 평균) ----------------
+# 증권사·로이터의 복합정제마진과 산식이 달라 수준은 다를 수 있다. 방향을 보는 용도.
+YIELD = {'휘발유(92RON)': .25, '등유': .15, '경유(0.001%)': .30, '고유황중유(180cst/3.5%)': .20, '나프타': .10}
+_OPI = None; OPI_LOCK = threading.Lock()
+def opinet(page):
+    out = {}
+    for y in range(TODAY.year - 3, TODAY.year + 1):
+        e = min(dt.date(y, 12, 31), TODAY - dt.timedelta(days=1))
+        if e.year < y: continue
+        p = dict(TERM='D', HOLIDAY_YN='N', STA_Y=y, STA_M='01', STA_D='01', STA_W='1', END_Y=y, END_M=f'{e.month:02d}', END_D=f'{e.day:02d}', END_W='1')
+        for a in range(3):
+            try: r = requests.post('https://www.opinet.co.kr/' + page, data=p, headers=UA, timeout=(15, 90)); r.raise_for_status(); break
+            except Exception:
+                if a == 2: raise
+                time.sleep(5)
+        tb = next(t for t in re.findall(r'<table.*?</table>', r.text, re.S) if '기간' in t)
+        hd = [re.sub(r'<[^>]+>|\s+', '', h) for h in re.findall(r'<th[ >].*?</th>', tb, re.S)]
+        body = next(b for b in re.findall(r'<tbody id="tbody[^>]*>.*?</tbody>', tb, re.S) if 'display: none' not in b[:60])  # 화면에 보이는 쪽 = 달러/배럴
+        for tr in re.findall(r'<tr.*?</tr>', body, re.S):
+            td = [re.sub(r'<[^>]+>|\s+|,', '', c) for c in re.findall(r'<td.*?</td>', tr, re.S)]
+            m = re.match(r'(\d\d)년(\d\d)월(\d\d)일', td[0]) if td else None
+            if m: out['20%s-%s-%s' % m.groups()] = {h: float(v) for h, v in zip(hd[1:], td[1:]) if re.fullmatch(r'[\d.]+', v)}
+    return out
+
+def margin(kind):
+    global _OPI
+    with OPI_LOCK:
+        if _OPI is None: _OPI = (opinet('glopopdSelect.do'), opinet('glopcoilSelect.do'))
+    prod, crude = _OPI
+    wk = {}
+    for d, x in sorted(prod.items()):
+        c = next((v for k, v in crude.get(d, {}).items() if 'Dubai' in k or '두바이' in k), None)
+        if c is None or not 20 < c < 250: continue
+        w = YIELD if kind == '복합' else {kind: 1.0}
+        if any(k not in x or not 10 < x[k] < 350 for k in w): continue
+        wk.setdefault(dt.date.fromisoformat(d).isocalendar()[:2], []).append((d, sum(x[k] * r for k, r in w.items()) - c))
+    if not wk: raise RuntimeError(f'자료 0건(제품 {len(prod)}일·원유 {len(crude)}일, 원유 열 {list(next(iter(crude.values()), {}))})')
+    return {v[-1][0]: round(sum(b for _, b in v) / len(v), 2) for v in wk.values()}, '달러/배럴'
+
 # ---------------- 지표별 수집 정의(대표 시리즈가 첫 번째) ----------------
 P = ['총지수']
 SPEC = {
@@ -193,6 +269,8 @@ SPEC = {
  'snack_exp': [('전체', lambda: customs(['1704', '1905']))],
  'pulp_imp': [('수입 단가', lambda: customs(['4703'], '', 'unit')), ('수입액', lambda: customs(['4703'], '', 'impDlr'))],
  'jp_inbound': [('총수', lambda: jnto('総数')), ('한국', lambda: jnto('韓国')), ('중국', lambda: jnto('中国')), ('대만', lambda: jnto('台湾')), ('미국', lambda: jnto('米国'))],
+ 'oldpaper': [(OLDP, oldpaper)],
+ 'refining_margin': [('복합 정제마진(자체 계산)', lambda: margin('복합')), ('경유 마진', lambda: margin('경유(0.001%)')), ('휘발유 마진', lambda: margin('휘발유(92RON)'))],
  'fluting': [('수출', lambda: customs(['4805'])), ('수입', lambda: customs(['4805'], '', 'impDlr'))],
 }
 
