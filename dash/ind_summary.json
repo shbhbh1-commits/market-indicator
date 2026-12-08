@@ -803,9 +803,9 @@
 "transform": "yoy",
 "why": "원자재 물동량·중국 수요. 팬오션.",
 "status": "보도 수집",
-"value": 3295.0,
+"value": 3336.0,
 "unit": "포인트",
-"asof": "2026-12-07",
+"asof": "2026-12-08",
 "main": "BDI",
 "basis": "전년비(%)",
 "series": [
@@ -814,9 +814,14 @@
 "파나막스",
 "수프라막스"
 ],
-"news_updated": "2026-12-08",
-"next_release": "2026-12-08",
+"news_updated": "2026-12-09",
+"next_release": "2026-12-09",
 "news_src": [
+{
+"title": "Baltic Dry Index climbs to 3336 up 41 points",
+"url": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3336-up-41-points/",
+"date": "2026-12-08"
+},
 {
 "title": "Baltic Dry Index falls to 3295 down 3 points",
 "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3295-down-3-points/",
@@ -826,17 +831,12 @@
 "title": "Baltic Dry Index climbs to 3298 up 69 points (Hellenic Shipping News)",
 "url": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3298-up-69-points/",
 "date": "2026-12-04"
-},
-{
-"title": "Baltic dry bulk index extends winning streak, hits highest level since September (Baird Maritime)",
-"url": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-extends-winning-streak-hits-highest-level-since-september",
-"date": "2026-12-04"
 }
 ],
-"note": "12/7 3,295(−3p), 선형별 미확보. 전년비는 직전 거래일 2025-12-05(2,727) 대비. / 12/4(금) BDI 3,298(+69p, +2.1%; 9월 이후 최고), 케이프 5,300(+2.8%), 파나막스 2,484(+1.9%), 수프라막스 1,858(+0.7%). 전년비: 12/4는 2025-12-04(2,814) 대비 +17.2%, 12/3은 2025-12-03(2,845) 대비 +13.5%. 12/3 선형별 지수는 여전히 미확보. 참고: 2025-12-05 주간 BDI 2,727. / 이전: 12/2 3,140(+3%), 12/3 3,229(+89p, 2개월 고점권). 12/3 선형별 지수 미확보. 11/30(월) BDI 3,079(-58p, -1.9%; 11월 월간 +13.4%), 케이프 4,846(-177p; 월간 +17.5%), 파나막스 2,345(+30; 월간 +24.1%), 수프라막스 1,814(-4; 월간 -2.7%). 11/30 전년비는 2025-11-30이 일요일이라 직전 거래일 2025-11-28(2,560) 대비 +20.3%. 11/",
-"signal_value": 20.8,
-"avg3": 17.17,
-"trend": "둔화",
+"note": "12/8 3,336(+41). 전년비는 확보된 가장 가까운 2025-12-05(2,727) 대비 근사. / 12/7 3,295(−3p), 선형별 미확보. 전년비는 직전 거래일 2025-12-05(2,727) 대비. / 12/4(금) BDI 3,298(+69p, +2.1%; 9월 이후 최고), 케이프 5,300(+2.8%), 파나막스 2,484(+1.9%), 수프라막스 1,858(+0.7%). 전년비: 12/4는 2025-12-04(2,814) 대비 +17.2%, 12/3은 2025-12-03(2,845) 대비 +13.5%. 12/3 선형별 지수는 여전히 미확보. 참고: 2025-12-05 주간 BDI 2,727. / 이전: 12/2 3,140(+3%), 12/3 3,229(+89p, 2개월 고점권). 12/3 선형별 지수 미확보. 11/30(월) BDI 3,079(-58p, -1.9%; 11월 월간 +13.4%), 케이프 4,846(-177p; 월간 +17.5%), 파나막스 2,345(+30; 월간 +24.1%), 수프라막스 1,814(-4; 월간 -2.7%). 11/30 전년비는 2025-11-30이 일요일이라 직전 거래일 2025-11-28(2,560) 대비 +20.3%. 11/",
+"signal_value": 22.3,
+"avg3": 20.1,
+"trend": "보합",
 "sign_flip": false
 },
 {
@@ -912,8 +912,8 @@
 "Spark30S 대서양",
 "Spark25S 태평양"
 ],
-"news_updated": "2026-12-08",
-"next_release": "2026-12-08",
+"news_updated": "2026-12-09",
+"next_release": "2026-12-10",
 "news_src": [
 {
 "title": "Latest Spark Assessment 12/04",
@@ -931,7 +931,7 @@
 "date": "2026-11-19"
 }
 ],
-"note": "12/4 대서양 12,500(+1,000)·태평양 36,750(−4,000). 11/23~11/30은 미확보. / Spark 평가치(LNG Ship Horizon). 11월 일별 보강(11/3~11/19). 최신 확인치는 11/20 대서양 20,250·태평양 49,750 — 11/23 이후 평가치 미확인. 11/18→11/19 대서양 급락(30,500→20,500대) | 11/28: 11/26~27 Fearnleys 수치 미확인(LNG Prime 11/27: Spark 대서양·태평양 운임 3주 연속 하락, 수치는 유료). / 12/4 회차: 11/20 이후 Spark 공개 게시물 미확보.",
+"note": "12/9 조사: 12/7·12/8 평가치를 찾지 못해 12/4 값 유지. / 12/4 대서양 12,500(+1,000)·태평양 36,750(−4,000). 11/23~11/30은 미확보. / Spark 평가치(LNG Ship Horizon). 11월 일별 보강(11/3~11/19). 최신 확인치는 11/20 대서양 20,250·태평양 49,750 — 11/23 이후 평가치 미확인. 11/18→11/19 대서양 급락(30,500→20,500대) | 11/28: 11/26~27 Fearnleys 수치 미확인(LNG Prime 11/27: Spark 대서양·태평양 운임 3주 연속 하락, 수치는 유료). / 12/4 회차: 11/20 이후 Spark 공개 게시물 미확보.",
 "signal_value": 12500.0,
 "avg3": 14750.0,
 "trend": "가속",
@@ -1430,7 +1430,7 @@
 "세계 조강생산",
 "중국 조강생산"
 ],
-"news_updated": "2026-11-27",
+"news_updated": "2026-12-09",
 "next_release": "2026-12-22",
 "news_src": [
 {
@@ -1451,7 +1451,7 @@
 ],
 "note": "signal=세계 전년비. 10월 세계 142.4Mt(−1.1%), 중국 70.8Mt(−1.6%, NBS 70.83Mt). 9월 세계 −0.2%, 중국 +0.1%. 1~10월 세계 1,509.3Mt(−0.8%). 다음 발표일은 추정",
 "signal_value": -1.1,
-"avg3": -0.65,
+"avg3": -0.83,
 "trend": "둔화",
 "sign_flip": false
 },
@@ -2049,9 +2049,9 @@
 "transform": "yoy",
 "why": "중국 인프라 경기. 두산밥캣·HD현대건설기계.",
 "status": "보도 수집",
-"value": 20225.0,
+"value": 20600.0,
 "unit": "대",
-"asof": "2026-10",
+"asof": "2026-11",
 "main": "굴삭기 판매(대)",
 "basis": "전년비(%)",
 "series": [
@@ -2059,29 +2059,29 @@
 "내수(대)",
 "수출(대)"
 ],
-"news_updated": "2026-11-28",
-"next_release": "2026-12-08",
+"news_updated": "2026-12-09",
+"next_release": "2027-01-08",
 "news_src": [
+{
+"title": "11月销售各类挖掘机20600台 (界面新闻)",
+"url": "https://www.jiemian.com/article/15421242.html",
+"date": "2026-12-08"
+},
+{
+"title": "挖机上半年销量 (澎湃)",
+"url": "https://www.thepaper.cn/newsDetail_forward_33544186",
+"date": "2026-07-08"
+},
 {
 "title": "2026年10月挖掘机销量 (格隆汇)",
 "url": "https://m.gelonghui.com/live/2750677",
 "date": "2026-11-06"
-},
-{
-"title": "2026年9月挖掘机销量 (新浪)",
-"url": "https://news.sina.cn/2026-10-14/detail-inivffth4530206.d.html",
-"date": "2026-10-14"
-},
-{
-"title": "2026年8月挖掘机销量 (21世纪经济报道)",
-"url": "https://www.sfccn.com/2026/9-8/zNMDE1MjBfMjIzNDUzNg.html",
-"date": "2026-09-08"
 }
 ],
-"note": "CCMA 주요 업체 기준. 10월 20,225대(+11.8%; 내수 9,501 +12.2%, 수출 10,724 +11.4%). 1~9월 누적 214,274대(+23.1%). 2025-11~2026-06 월간 수치는 미확보. 전년비는 협회 발표치.",
-"signal_value": 11.8,
-"avg3": 15.17,
-"trend": "가속",
+"note": "11월 20,600대(+2.86%; 내수 9,393 −4.56%, 수출 11,207 +10%). 1~11월 255,099대(+20.2%). 2025-12~2026-04 월간은 미확보(5·6월은 12/9 보강).",
+"signal_value": 2.86,
+"avg3": 9.69,
+"trend": "둔화",
 "sign_flip": false
 },
 {
@@ -2361,17 +2361,22 @@
 "transform": "yoy",
 "why": "항공사 실적의 가장 빠른 지표.",
 "status": "보도 수집",
-"value": 693.5,
+"value": 656.0,
 "unit": "만명",
-"asof": "2026-10",
+"asof": "2026-11",
 "main": "여객(만명)",
 "basis": "전년비(%)",
 "series": [
 "여객(만명)"
 ],
-"news_updated": "2026-12-05",
-"next_release": "2026-12-15",
+"news_updated": "2026-12-09",
+"next_release": "2027-01-15",
 "news_src": [
+{
+"title": "11월 인천공항 여객 656만명 (인포스탁데일리)",
+"url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219325",
+"date": "2026-12-08"
+},
 {
 "title": "인천공항 통계보기 (인천국제공항공사, 2026년 10월 도착 3,496,526 / 출발 3,438,020 / 계 6,934,546명)",
 "url": "https://www.airport.kr/co_ko/651/subview.do",
@@ -2381,14 +2386,13 @@
 "title": "Seoul Incheon International Airport handles 6.9m pax in Oct-2026 (CAPA)",
 "url": "https://centreforaviation.com/news/seoul-incheon-international-airport-handles-69m-pax-in-oct-2026-1379054",
 "date": "2026-11"
-},
-{
-"title": "Seoul Incheon International Airport handles 6.3m pax in Sep-2026 (CAPA)",
-"url": "https://centreforaviation.com/news/seoul-incheon-international-airport-handles-63m-pax-in-sep-2026-1375016",
-"date": "2026-10"
 }
 ],
-"note": "12/5 재조사: 2025년 6~10월 월별 여객 수치를 1차·주요 매체에서 여전히 확보 못 해 전년비는 계속 비움(인천공항 통계 페이지 접근 불가, CAPA 2025 월별 기사 미검색, RoadGenius에 2025-08 약 660만명만 있음). 2026-11 실적 미발표, 12월 중순 공표 추정. 참고: 2025년 연간 74,071,475명(Moodie Davitt). / 이전: 2026-10은 인천공항공사 통계 페이지 정확치(693.5만명). 2026-06~09는 CAPA 헤드라인의 반올림치(0.1백만명 단위)라 정밀도 낮음. 2025년 동월 월별 수치를 찾지 못해 전년비(signal)는 비움. 참고: 1Q26 1,978만명(+7%), 1H26 국제여객 3,839만명(+6.3%), 2025년 연간 7,407만명. next_release는 추정."
+"note": "11월 656만 명(+9%), 환승 69만 명(+39%). 일본 +22%·중국 +23%·동남아 −5%(인포스탁데일리 12/8). / 12/5 재조사: 2025년 6~10월 월별 여객 수치를 1차·주요 매체에서 여전히 확보 못 해 전년비는 계속 비움(인천공항 통계 페이지 접근 불가, CAPA 2025 월별 기사 미검색, RoadGenius에 2025-08 약 660만명만 있음). 2026-11 실적 미발표, 12월 중순 공표 추정. 참고: 2025년 연간 74,071,475명(Moodie Davitt). / 이전: 2026-10은 인천공항공사 통계 페이지 정확치(693.5만명). 2026-06~09는 CAPA 헤드라인의 반올림치(0.1백만명 단위)라 정밀도 낮음. 2025년 동월 월별 수치를 찾지 못해 전년비(signal)는 비움. 참고: 1Q26 1,978만명(+7%), 1H26 국제여객 3,839만명(+6.3%), 2025년 연간 7,407만명. next_release는 추정.",
+"signal_value": 9.0,
+"avg3": 9.0,
+"trend": null,
+"sign_flip": false
 },
 {
 "id": "dutyfree",

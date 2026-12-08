@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "kfood",
@@ -147,7 +147,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "macro_cli",
@@ -228,100 +228,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-08"
- },
- {
-  "id": "japan_yen",
-  "sector": "japan",
-  "title": "엔저 지속 → 방일 관광·일본 인바운드 소비",
-  "lamp": "엇갈림",
-  "side": "상승",
-  "look": "일본 백화점 면세·돈키호테, 일본 여행 LCC·여행사",
-  "action": "엔/달러 150엔 이상 유지와 방일객 증가가 함께 가는지 확인",
-  "lag": "0~3개월",
-  "why": "엔이 약하면 외국인에게 일본 물건이 싸진다. 방일객 → 면세·백화점 매출로 이어진다.",
-  "confirm": "확인 지표 1/2개 같은 방향",
-  "triggers": [
-   {
-    "ind": "usdjpy",
-    "name": "엔/달러",
-    "role": "핵심",
-    "invert": false,
-    "raw": "하락 조짐",
-    "read": "하락 조짐",
-    "cur": -0.38,
-    "asof": "2026-12",
-    "basis": "수준 (전년비 참고)",
-    "kind": "수준 변화"
-   },
-   {
-    "ind": "jp_inbound",
-    "name": "방일 외래객(국적별)",
-    "role": "핵심",
-    "invert": false,
-    "raw": "상승 조짐",
-    "read": "상승 조짐",
-    "cur": 0.41,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "jp_dept",
-    "name": "일본 백화점 매출·면세 매출",
-    "role": "확인",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 6.0,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "ppih",
-    "name": "돈키호테(PPIH) 월차 매출",
-    "role": "확인",
-    "invert": false,
-    "raw": "하락 조짐",
-    "read": "하락 조짐",
-    "cur": 3.0,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   }
-  ],
-  "case": null,
-  "news": [
-   {
-    "date": "2026-12-08",
-    "title": "역대급 엔저 속 버티는 원화…연말 금융시장 가를 변수는",
-    "src": "데일리안",
-    "url": "https://www.dailian.co.kr/news/view/1724159/%EC%97%AD%EB%8C%80%EA%B8%89-%EC%97%94%EC%A0%80-%EC%86%8D-%EB%B2%84%ED%8B%B0-%EC%9B%90%ED%99%94%EC%97%B0%EB%A7%90-%EA%B8%88%EC%9C%B5%EC%8B%9C-2026",
-    "point": "12/7 원/100엔이 820원대로 19년 만의 최저권이며, 일본은행이 12/17~18 회의에서 1.50%로 올릴 것이라는 보도가 있습니다."
-   },
-   {
-    "date": "2026-11-30",
-    "title": "엔화 환율 829원대로 하락…11월 최저",
-    "src": "톱스타뉴스(하나은행 고시)",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16289818",
-    "point": "11월 30일 원/100엔 환율은 829.19원으로 11월 최저였고, 엔/달러는 159.5엔대에서 거래됐다."
-   },
-   {
-    "date": "2026-11-18",
-    "title": "방일 외국인 10월 391만명, 단월 사상 최대…3개월 만에 전년 상회 (JNTO 속보)",
-    "src": "트래블보이스(Travel Voice)",
-    "url": "https://www.travelvoice.jp/20261118-160889",
-    "point": "10월 방일 외국인은 391만2,500명(+0.4%)으로 단월 최대였고, 한국인은 103만5,800명(+19.4%)으로 1위를 차지했다."
-   }
-  ],
-  "news_q": [
-   "방일 외국인",
-   "엔저 면세 매출"
-  ],
-  "prev_lamp": "상승 조짐",
-  "new": true,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "build_start",
@@ -415,7 +322,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "consumer",
@@ -496,7 +403,100 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
+ },
+ {
+  "id": "japan_yen",
+  "sector": "japan",
+  "title": "엔저 지속 → 방일 관광·일본 인바운드 소비",
+  "lamp": "상승 조짐",
+  "side": "상승",
+  "look": "일본 백화점 면세·돈키호테, 일본 여행 LCC·여행사",
+  "action": "엔/달러 150엔 이상 유지와 방일객 증가가 함께 가는지 확인",
+  "lag": "0~3개월",
+  "why": "엔이 약하면 외국인에게 일본 물건이 싸진다. 방일객 → 면세·백화점 매출로 이어진다.",
+  "confirm": "확인 지표 1/2개 같은 방향",
+  "triggers": [
+   {
+    "ind": "usdjpy",
+    "name": "엔/달러",
+    "role": "핵심",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 0.03,
+    "asof": "2026-12",
+    "basis": "수준 (전년비 참고)",
+    "kind": "수준 변화"
+   },
+   {
+    "ind": "jp_inbound",
+    "name": "방일 외래객(국적별)",
+    "role": "핵심",
+    "invert": false,
+    "raw": "상승 조짐",
+    "read": "상승 조짐",
+    "cur": 0.41,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "jp_dept",
+    "name": "일본 백화점 매출·면세 매출",
+    "role": "확인",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 6.0,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "ppih",
+    "name": "돈키호테(PPIH) 월차 매출",
+    "role": "확인",
+    "invert": false,
+    "raw": "하락 조짐",
+    "read": "하락 조짐",
+    "cur": 3.0,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   }
+  ],
+  "case": null,
+  "news": [
+   {
+    "date": "2026-12-08",
+    "title": "USD/JPY Rises to 160.53 as Dollar Rebounds Ahead of Fed",
+    "src": "FinScans",
+    "url": "https://finscans.com/news/2026/12/08/usdjpy-rises-to-16053-as-dollar-rebounds-ahead-of-fed",
+    "point": "엔/달러가 160.53엔으로 올라 엔저가 이어졌습니다."
+   },
+   {
+    "date": "2026-12-07",
+    "title": "BOJ set to raise rates in December, cautious of back-to-back hike",
+    "src": "Reuters(GBAF)",
+    "url": "https://www.globalbankingandfinance.com/boj-set-raise-rates-december-cautious-back-to-back-hike/",
+    "point": "일본은행이 12/17~18 회의에서 1.50%로 인상할 전망이라 엔저 흐름의 변수입니다."
+   },
+   {
+    "date": "2026-11-18",
+    "title": "방일 외국인 10월 391만명, 단월 사상 최대…3개월 만에 전년 상회 (JNTO 속보)",
+    "src": "트래블보이스(Travel Voice)",
+    "url": "https://www.travelvoice.jp/20261118-160889",
+    "point": "10월 방일 외국인은 391만2,500명(+0.4%)으로 단월 최대였고, 한국인은 103만5,800명(+19.4%)으로 1위를 차지했다."
+   }
+  ],
+  "news_q": [
+   "방일 외국인",
+   "엔저 면세 매출"
+  ],
+  "prev_lamp": "엇갈림",
+  "new": true,
+  "asof": "2026-12-09"
  },
  {
   "id": "build_unsold",
@@ -577,7 +577,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "gas_coal",
@@ -598,7 +598,7 @@
     "invert": false,
     "raw": "하락 지속",
     "read": "하락 지속",
-    "cur": -3.18,
+    "cur": -0.53,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -651,7 +651,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "food_cost",
@@ -722,7 +722,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "machine_capex",
@@ -734,7 +734,7 @@
   "action": "중국·미국 설비투자 지표와 함께 확인",
   "lag": "1~3분기",
   "why": "기업이 설비를 늘리려면 공작기계를 먼저 주문한다. 굴삭기는 인프라 공사의 첫 장비다.",
-  "confirm": "확인 지표 2/3개 같은 방향",
+  "confirm": "확인 지표 1/3개 같은 방향",
   "triggers": [
    {
     "ind": "jmtba",
@@ -765,10 +765,10 @@
     "name": "중국 굴삭기 판매",
     "role": "확인",
     "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 11.8,
-    "asof": "2026-10",
+    "raw": "하락 조짐",
+    "read": "하락 조짐",
+    "cur": 2.86,
+    "asof": "2026-11",
     "basis": "전년비(%)",
     "kind": "신호"
    },
@@ -793,7 +793,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "paper_board",
@@ -869,7 +869,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "power_grid",
@@ -926,7 +926,7 @@
     "invert": false,
     "raw": "하락 턴",
     "read": "하락 턴",
-    "cur": -1.13,
+    "cur": -0.94,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -941,7 +941,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "semi_cycle",
@@ -1013,7 +1013,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "semi_equip",
@@ -1072,7 +1072,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "ship_price",
@@ -1135,7 +1135,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "kculture",
@@ -1147,7 +1147,7 @@
   "action": "방한 외래객 국적 구성(중국 단체 vs 개별·미국·일본)과 외국인 카드 결제 보도 확인",
   "lag": "0~6개월",
   "why": "K-pop·드라마 인기가 방한 관광과 한국 화장품·미용 소비로 이어진다. 화장품 수출(미국·일본)은 국내 방문 없이도 K-뷰티 수요를 보여 준다.",
-  "confirm": "확인 지표 1/2개 같은 방향",
+  "confirm": "확인 지표 0/2개 같은 방향",
   "triggers": [
    {
     "ind": "inbound",
@@ -1178,10 +1178,10 @@
     "name": "인천공항 여객",
     "role": "확인",
     "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 63.5,
-    "asof": "2026-10",
+    "raw": "하락 조짐",
+    "read": "하락 조짐",
+    "cur": -37.5,
+    "asof": "2026-11",
     "basis": "전년비(%)",
     "kind": "수준 변화"
    },
@@ -1212,7 +1212,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "battery_ev",
@@ -1271,7 +1271,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "refining",
@@ -1318,7 +1318,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "ship_freight",
@@ -1351,7 +1351,7 @@
     "invert": false,
     "raw": "판단 보류",
     "read": "판단 보류",
-    "cur": 20.8,
+    "cur": 22.3,
     "asof": null,
     "basis": "전년비(%)",
     "kind": "신호"
@@ -1365,7 +1365,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  },
  {
   "id": "steel_spread",
@@ -1377,7 +1377,7 @@
   "action": "중국 감산·열연 가격 반등 보도 확인",
   "lag": "1~2분기",
   "why": "철강 이익은 제품가와 원료가의 차이다. 중국 가격이 한국 판가의 기준이다.",
-  "confirm": "확인 지표 1/2개 같은 방향",
+  "confirm": "확인 지표 1/3개 같은 방향",
   "triggers": [
    {
     "ind": "cn_hrc",
@@ -1420,12 +1420,12 @@
     "name": "세계·중국 조강생산",
     "role": "확인",
     "invert": false,
-    "raw": "판단 보류",
-    "read": "판단 보류",
+    "raw": "하락 지속",
+    "read": "하락 지속",
     "cur": -1.1,
     "asof": "2026-10",
     "basis": "전년비(%)",
-    "kind": "자료 부족"
+    "kind": "신호"
    }
   ],
   "case": null,
@@ -1436,6 +1436,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-08"
+  "asof": "2026-12-09"
  }
 ]

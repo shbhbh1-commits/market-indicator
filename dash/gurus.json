@@ -1,5 +1,31 @@
 [
  {
+  "id": "burry-iv15-1207",
+  "date": "2026-12-07",
+  "name": "마이클 버리",
+  "role": "『빅쇼트』 투자자",
+  "stance": "약세(고평가)",
+  "topic": "64종목 재계산…연 15% 수익 기대 종목은 JD닷컴 하나뿐",
+  "summary": "10월 계산의 오류를 바로잡아 64종목을 다시 평가하니, 장기 연 15% 이상 수익이 기대되는 종목은 JD닷컴(16%)뿐이라고 했습니다. 빅테크의 AI 지출은 ‘3년간의 광기’ 뒤 줄어든다고 가정했고, 엔비디아의 해당 기준가는 약 52달러로 봤습니다. 팔로알토·크라우드스트라이크 공매도와 샐리메이·인튜이트 매수도 공개한 것으로 보도됐습니다(수량·증감률은 미공개).",
+  "check": "보도",
+  "src": "Oninvest / 24/7 Wall St. / Wisevoter",
+  "url": "https://en.oninvest.com/article/burry-sees-ai-spending-easing-after-3-years-of-crazy-favors-jd-com-and-birkenstock",
+  "channel": "블로그·인터뷰"
+ },
+ {
+  "id": "zulauf-2027-1204",
+  "date": "2026-12-04",
+  "name": "펠릭스 줄라우프",
+  "role": "스위스 전략가·줄라우프 컨설팅",
+  "stance": "단기 강세·2027년 급락 경고",
+  "topic": "내년 봄 S&P 8,000 돌파 후 20~30% 급락 전망",
+  "summary": "2027년 봄까지 S&P500이 8,000을 넘는 마지막 랠리 뒤 패닉성 하락으로 5,000 부근까지 밀릴 수 있다고 봤습니다. 이후 대규모 부양책으로 다시 크게 오르고, 10년물 금리는 1년간 1.5~2%포인트 내릴 것으로 전망했습니다. 11/18 인터뷰를 CMG가 요약한 2차 자료입니다.",
+  "check": "보도",
+  "src": "CMG Private Wealth(On My Radar)",
+  "url": "https://www.cmgprivatewealth.com/omr/dec42026",
+  "channel": "인터뷰"
+ },
+ {
   "id": "slok-1207",
   "date": "2026-12-07",
   "name": "토르스텐 슬록",
