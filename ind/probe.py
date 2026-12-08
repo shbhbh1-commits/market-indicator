@@ -1,32 +1,30 @@
-# 접속 점검 4단계: 남은 KOSIS 코드 찾기 + 표본 조회 형식 확인. 키 내용은 기록하지 않는다.
-import requests, json, time, os
-out = {}
-K = os.environ.get('KOSIS_API_KEY', '').strip()
-OUT = 'ind/probe_out.json'
-def save(): json.dump(out, open(OUT, 'w'), ensure_ascii=False, indent=1)
+# 접속 점검: 폐골판지(공공데이터포털 3076421)·국제 석유제품가(오피넷). 키 내용은 기록하지 않는다.
+import requests, json, time, os, re
+out = {'run': time.strftime('%Y-%m-%d %H:%M:%S')}
+K = os.environ.get('DATA_GO_KR_KEY', '').strip()
+H = {'User-Agent': 'Mozilla/5.0'}
+def clean(s): return s.replace(K, '***').replace(requests.utils.quote(K, safe=''), '***') if K else s
 def rec(k, f):
-    for a in range(3):
+    for a in range(2):
         try: out[k] = f(); break
-        except Exception as e: out[k] = 'ERR ' + repr(e)[:200]; time.sleep(3)
-    save()
-out['run'] = time.strftime('%Y-%m-%d %H:%M:%S')
-def kget(url, **p):
-    p.update({'apiKey': K, 'format': 'json', 'jsonVD': 'Y'})
-    r = requests.get(url, params=p, timeout=(15, 90))
-    try: return r.json()
-    except Exception: return r.text[:300]
-def meta(org, tbl, kws=None):
-    j = kget('https://kosis.kr/openapi/statisticsData.do', method='getMeta', type='ITM', orgId=org, tblId=tbl)
-    if not isinstance(j, list): return j
-    by = {}
-    for x in j:
-        o = x.get('OBJ_ID'); b = by.setdefault(o, {'name': x.get('OBJ_NM'), 'n': 0, 'items': []}); b['n'] += 1
-        nm = x.get('ITM_NM') or ''
-        if (kws is None and len(b['items']) < 40) or (kws and any(k in nm for k in kws)) or o == 'ITEM':
-            b['items'].append([x.get('ITM_ID'), nm])
-    return by
-
-for t in ['DT_1F02031','DT_1F02016','DT_1F02001']:
-    rec('m:'+t, lambda t=t: meta('101', t, ['반도체','제조업','전국','출하','재고','생산','광공업']))
-rec('m:1J22001', lambda: meta('101','DT_1J22001',['총지수','전국','식료품']))
-print('done')
+        except Exception as e: out[k] = 'ERR ' + clean(repr(e))[:300]; time.sleep(3)
+    json.dump(out, open('ind/probe_out.json', 'w'), ensure_ascii=False, indent=1)
+def swagger():
+    r = requests.get('https://infuser.odcloud.kr/oas/docs', params={'namespace': '3076421/v1'}, headers=H, timeout=60)
+    j = r.json()
+    return {p: (v.get('get') or {}).get('summary') for p, v in j['paths'].items()}
+rec('swagger', swagger)
+def odc(p):
+    r = requests.get('https://api.odcloud.kr/api' + p, params={'page': 1, 'perPage': 100, 'returnType': 'JSON', 'serviceKey': requests.utils.unquote(K)}, headers=H, timeout=60)
+    return [r.status_code, clean(r.text)[:6000]]
+if isinstance(out['swagger'], dict):
+    for p in list(out['swagger'])[-2:]: rec('odc:' + p, lambda p=p: odc(p))
+def page():
+    t = requests.get('https://www.data.go.kr/data/3076421/fileData.do', headers=H, timeout=60).text
+    return [len(t), re.findall(r'.{0,120}(?:uddi|atchFileId|fileDetailSn|fn_fileDataDown|contentUrl).{0,160}', t)[:20]]
+rec('page', page)
+def op():
+    r = requests.get('https://www.opinet.co.kr/glopopdSelect.do', headers=H, timeout=60); r.encoding = r.apparent_encoding
+    t = r.text
+    return {'st': r.status_code, 'len': len(t), 'forms': re.findall(r'<form[^>]*>', t), 'inputs': re.findall(r'<(?:input|select|option)[^>]*>[^<]*', t)[:150], 'js': re.findall(r'.{0,100}(?:\.do|submit\().{0,100}', t)[-40:], 'tables': re.sub(r'\s+', ' ', ' '.join(re.findall(r'<table.*?</table>', t, re.S)))[:6000]}
+rec('opinet', op)
