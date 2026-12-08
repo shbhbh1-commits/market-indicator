@@ -704,13 +704,13 @@
 "release": "매일",
 "transform": "yoy",
 "why": "전선 원가이자 경기 선행. 전선업체는 판가 전가로 금액 성장.",
-"value": 5.587,
+"value": 5.572,
 "unit": "USD",
 "asof": "2026-12-08",
 "main": "구리 가격",
 "basis": "전년비(%)",
-"signal_value": -0.94,
-"avg3": 11.38,
+"signal_value": -1.21,
+"avg3": 11.29,
 "trend": "둔화",
 "sign_flip": true,
 "status": "정상 수집",
@@ -1153,13 +1153,13 @@
 "release": "매일",
 "transform": "level",
 "why": "실시간 유가.",
-"value": 90.77,
+"value": 90.63,
 "unit": "USD",
 "asof": "2026-12-08",
 "main": "브렌트유(일별)",
 "basis": "수준 (전년비 참고)",
 "trend": "상승",
-"signal_value": 49.42,
+"signal_value": 49.19,
 "status": "정상 수집",
 "series": [
 "브렌트유(일별)"
@@ -1177,13 +1177,13 @@
 "release": "매일",
 "transform": "level",
 "why": "미국 유가.",
-"value": 82.34,
+"value": 82.13,
 "unit": "USD",
 "asof": "2026-12-08",
 "main": "WTI(일별)",
 "basis": "수준 (전년비 참고)",
 "trend": "상승",
-"signal_value": 43.65,
+"signal_value": 43.28,
 "status": "정상 수집",
 "series": [
 "WTI(일별)"
@@ -1201,13 +1201,13 @@
 "release": "매일",
 "transform": "yoy",
 "why": "가스→석탄·LNG 연쇄. 벤처글로벌·피바디 연결.",
-"value": 3.599,
+"value": 3.597,
 "unit": "USD",
 "asof": "2026-12-08",
 "main": "미국 천연가스",
 "basis": "전년비(%)",
-"signal_value": -0.53,
-"avg3": -18.79,
+"signal_value": -0.58,
+"avg3": -18.8,
 "trend": "둔화",
 "sign_flip": false,
 "status": "정상 수집",
@@ -1219,47 +1219,16 @@
 "id": "refining_margin",
 "sector": "chem",
 "sector_name": "정유·화학",
-"name": "정제마진·에틸렌 스프레드",
-"src": "news",
-"ref": "증권사 주간(정유·화학) / 싱가포르 복합정제마진",
+"name": "정제마진(싱가포르 제품가−두바이유)",
+"src": "opinet",
+"ref": "오피넷 국제 석유제품·두바이유 일별가로 자체 계산한 주간 평균(휘발유 25·등유 15·경유 30·중유 20·나프타 10%). 증권사 복합정제마진과 수준은 다를 수 있음",
 "role": "가격",
 "freq": "W",
-"release": "매주",
+"release": "매일",
 "transform": "level",
-"why": "정유·화학 이익의 직접 변수. 에틸렌−나프타 스프레드 300달러가 손익분기 통념.",
-"status": "보도 수집",
-"value": 37.1,
-"unit": "달러/배럴",
-"asof": "2026-10-02",
-"main": "복합정제마진(달러/배럴, 하나증권 주간평균)",
-"basis": "수준",
-"series": [
-"복합정제마진(달러/배럴, 하나증권 주간평균)"
-],
-"news_updated": "2026-12-04",
-"next_release": "2026-12-11",
-"news_src": [
-{
-"title": "'빅3' 수출 빗장에 정제마진 42달러 돌파 (인더스트리뉴스)",
-"url": "https://www.industrynews.co.kr/news/articleView.html?idxno=86895",
-"date": "2026-10-02"
-},
-{
-"title": "복합 정제마진 한달 새 26.4달러→37.1달러 '40.5% 상승' (CEO스코어데일리)",
-"url": "https://ceoscoredaily.com/page/view/2026101613541580120",
-"date": "2026-10-19"
-},
-{
-"title": "정제마진 하락 전망(KB증권, 비즈워치)",
-"url": "https://news.bizwatch.co.kr/article/industry/2026/11/13/0034",
-"date": "2026-11-16"
-}
-],
-"note": "11월 주간 싱가포르 복합정제마진 및 에틸렌-나프타 스프레드 수치는 공개 기사에서 미확보. 확보 값은 하나증권 '복합 정제마진' 9월 2주(26.4)·10월 1주(37.1) 주간평균으로, 날짜키는 해당 주 금요일로 근사. 싱가포르 기준 여부 명시 없음. KB증권은 정제마진이 27달러에서 2027년 1월 20달러로 하락 전망(11/16 기사). 에틸렌 스프레드는 데이터 없음. / 12/4 회차: 10월 초 싱가포르 주간평균 37.4달러(인더스트리뉴스 10/2, 일중 최고 42.9) 확인, 11~12월 주간값은 여전히 공개 기사 미확보.",
-"signal_value": 37.1,
-"avg3": 37.1,
-"trend": null,
-"sign_flip": false
+"why": "정유사 이익의 직접 변수.",
+"status": "수집 실패",
+"error": "복합 정제마진(자체 계산): 자료 0건(제품 987일·원유 1015일, 원유 열 [])"
 },
 {
 "id": "rig",
@@ -2554,7 +2523,7 @@
 "release": "매일",
 "transform": "level",
 "why": "엔저 강도. 150엔 이상이면 방일 수요 강세 구간.",
-"value": 160.747,
+"value": 160.74,
 "unit": "JPY",
 "asof": "2026-12-08",
 "main": "엔/달러",
@@ -2939,45 +2908,25 @@
 "sector": "paper",
 "sector_name": "제지",
 "name": "폐골판지 가격",
-"src": "news",
-"ref": "자원순환정보시스템 월간",
+"src": "keco",
+"ref": "한국환경공단 재활용가능자원 가격조사(8개 권역 단순 평균)",
 "role": "가격",
 "freq": "M",
 "release": "월간",
 "transform": "yoy",
 "why": "골판지 원가.",
-"status": "보도 수집",
-"value": 81.6,
+"value": 93.66,
 "unit": "원/kg",
-"asof": "2026-01",
-"main": "폐골판지(원/kg)",
+"asof": "2026-10",
+"main": "폐골판지(8개 권역 평균)",
 "basis": "전년비(%)",
+"signal_value": 5.17,
+"avg3": 2.61,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
 "series": [
-"폐골판지(원/kg)"
-],
-"news_updated": "2026-11-28",
-"next_release": "2027-01-05",
-"news_src": [
-{
-"title": "비싸진 펄프·골판지…종이값 줄인상 우려 (한국경제)",
-"url": "https://www.hankyung.com/article/2026021199021",
-"date": "2026-02-11"
-},
-{
-"title": "폐지 값 1년 새 두 자릿수 하락…폐지 줍는 노인들 생계 직격탄 (전민일보, 자원순환정보시스템 인용)",
-"url": "https://www.jeonmin.co.kr/news/articleView.html?idxno=431568",
-"date": "2026-01-06"
-},
-{
-"title": "한국환경공단_재활용가능자원 가격조사 (공공데이터포털, 2026년 9월분까지 등록)",
-"url": "https://www.data.go.kr/data/3076421/fileData.do",
-"date": "2026-09-30"
-}
-],
-"note": "한국환경공단 재활용가능자원 가격조사(전국 평균) 기준 2026-01 폐골판지 81.6원/kg(톤당 81,600원), 전년동월 105.1원 대비 -22.3%만 확인. 원자료(공공데이터포털 월간 파일, 2026-09분까지 등록, 다음 등록 2026-11-03 예정)는 프록시 차단으로 다운로드 못해 2026-02 이후 수치 미기재. 참고: 2025-06 88.7원/kg. next_release는 추정. | 12/3 회차: 2026-02 이후 폐골판지 kg당 가격 보도 재검색 실패(1회), 공공데이터 파일은 프록시 차단.",
-"signal_value": -22.3,
-"avg3": -22.3,
-"trend": null,
-"sign_flip": false
+"폐골판지(8개 권역 평균)"
+]
 }
 ]
