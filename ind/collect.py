@@ -193,13 +193,14 @@ def oldpaper():
 # ---------------- 정제마진: 오피넷 국제 석유제품·원유 일별가로 계산(주간 평균) ----------------
 # 증권사·로이터의 복합정제마진과 산식이 달라 수준은 다를 수 있다. 방향을 보는 용도.
 YIELD = {'휘발유(92RON)': .25, '등유': .15, '경유(0.001%)': .30, '고유황중유(180cst/3.5%)': .20, '나프타': .10}
+OPC = {'glopopdSelect.do': ['B001', 'B007', 'C001', 'D009', 'D008', 'E001', 'F001'], 'glopcoilSelect.do': ['001', '002', '003']}   # 화면의 제품·유종 선택값(없으면 빈 표)
 _OPI = None; OPI_LOCK = threading.Lock()
 def opinet(page):
     out = {}
     for y in range(TODAY.year - 3, TODAY.year + 1):
         e = min(dt.date(y, 12, 31), TODAY - dt.timedelta(days=1))
         if e.year < y: continue
-        p = dict(TERM='D', HOLIDAY_YN='N', STA_Y=y, STA_M='01', STA_D='01', STA_W='1', END_Y=y, END_M=f'{e.month:02d}', END_D=f'{e.day:02d}', END_W='1')
+        p = dict(TERM='D', HOLIDAY_YN='N', STA_Y=y, STA_M='01', STA_D='01', STA_W='1', END_Y=y, END_M=f'{e.month:02d}', END_D=f'{e.day:02d}', END_W='1', OILSRTCD=OPC[page], **{f'OILSRTCD{i}': c for i, c in enumerate(OPC[page], 1)})
         for a in range(3):
             try: r = requests.post('https://www.opinet.co.kr/' + page, data=p, headers=UA, timeout=(15, 90)); r.raise_for_status(); break
             except Exception:

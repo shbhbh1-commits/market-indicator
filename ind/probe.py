@@ -1,8 +1,9 @@
-# 접속 점검 3: 오피넷 원유 표 형식
-import requests, json, re
-P = dict(TERM='D', HOLIDAY_YN='N', STA_Y='2026', STA_M='12', STA_D='01', END_Y='2026', END_M='12', END_D='08', STA_W='1', END_W='1')
+# 접속 점검 4: 오피넷 정제마진 계산 시험
+import sys, json; sys.path.insert(0, 'ind'); import collect as c
 out = {}
-for u in ('glopcoilSelect.do', 'glopopdSelect.do'):
-    t = requests.post('https://www.opinet.co.kr/' + u, data=P, headers={'User-Agent': 'Mozilla/5.0'}, timeout=60).text
-    out[u] = [re.sub(r'\s+', ' ', x)[:3500] for x in re.findall(r'<table.*?</table>', t, re.S)]
+try:
+    for k in ('복합', '경유(0.001%)', '휘발유(92RON)'):
+        m, u = c.margin(k); out[k] = [len(m), u, list(m.items())[:2], list(m.items())[-16:]]
+except Exception as e: out['err'] = repr(e)[:500]
+if c._OPI: out['raw'] = [list(x.items())[-2:] for x in c._OPI]
 json.dump(out, open('ind/probe_out.json', 'w'), ensure_ascii=False, indent=1)
