@@ -1,5 +1,57 @@
 [
  {
+  "id": "tomlee-hike-1209",
+  "date": "2026-12-09",
+  "name": "톰 리",
+  "role": "펀드스트랫 공동창업자",
+  "stance": "강세",
+  "topic": "‘연준 인상은 AI 주식에 오히려 건강하다’",
+  "summary": "이번 인상이 약한 AI 기업에서 자금을 빼내 옥석을 가리는 효과가 있고, 시장이 연준의 매파적 어조를 과하게 해석하고 있다고 말했습니다. 2027년 상반기 물가가 크게 식을 것으로 내다봤습니다.",
+  "check": "보도",
+  "src": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-calls-fed-rate-hike-really-healthy-for-ai-stocks-ed-yardeni-says-last-year-s-cuts-were-the-mistake/cN5k9fmR9DE",
+  "channel": "방송·인터뷰"
+ },
+ {
+  "id": "yardeni-hike-1209",
+  "date": "2026-12-09",
+  "name": "에드 야데니",
+  "role": "야데니 리서치 대표",
+  "stance": "중립",
+  "topic": "‘실수는 이번 인상이 아니라 작년 75bp 인하’",
+  "summary": "CNBC 인터뷰에서 실업률 4%로 노동시장은 괜찮다며, 연준이 긴축을 ‘한 번 더’ 해야 할 수 있다고 했습니다. 점도표의 2027년 2회 인상은 잠정적인 것으로 봤습니다.",
+  "check": "보도",
+  "src": "Stocktwits(CNBC 인터뷰 인용)",
+  "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-calls-fed-rate-hike-really-healthy-for-ai-stocks-ed-yardeni-says-last-year-s-cuts-were-the-mistake/cN5k9fmR9DE",
+  "channel": "방송·인터뷰"
+ },
+ {
+  "id": "elerian-hawk-1208",
+  "date": "2026-12-08",
+  "name": "모하메드 엘에리언",
+  "role": "알리안츠 수석 경제고문",
+  "stance": "신중",
+  "topic": "‘시장이 금리 인상을 너무 많이 반영했다’",
+  "summary": "11월 고용 부진과 주식 변동성을 들어, 이번 25bp가 매파적 메시지와 함께 오지 않을 수도 있다고 말했습니다. 12·1·3월 연속 인상 기대는 지나치다는 취지입니다.",
+  "check": "보도",
+  "src": "Vista Partners(CNBC 영상 인용)",
+  "url": "https://vistapglobal.com/fed-hike-meet-ai-boom-why-el-erians-too-hawkish-warning-could-be-a-tailwind-for-tech-alizy-apo-cme-db-evr-ms-msft-nvda-pltr/",
+  "channel": "방송·인터뷰"
+ },
+ {
+  "id": "muir-ai-1207",
+  "date": "2026-12-07",
+  "name": "케빈 뮤어",
+  "role": "매크로 트레이더(‘The MacroTourist’ 저자)",
+  "stance": "약세",
+  "topic": "‘AI 버블은 10월 초 정점’…연준이 침체 속으로 인상 중",
+  "summary": "계획된 데이터센터 상당수가 지어지지 않을 것이라며, AI 지출이 꺾이면 미국 경제가 버티기 어렵다고 했습니다. 본인 실질 정책금리 지표가 5월 0.5%에서 2.8%로 뛰었다고 지적했습니다.",
+  "check": "보도",
+  "src": "Reuters(Yahoo Finance)",
+  "url": "https://finance.yahoo.com/economy/policy/articles/ai-bubble-topped-toronto-trader-214000613.html",
+  "channel": "방송·인터뷰"
+ },
+ {
   "id": "burry-iv15-1207",
   "date": "2026-12-07",
   "name": "마이클 버리",

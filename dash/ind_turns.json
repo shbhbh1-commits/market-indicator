@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "kfood",
@@ -147,7 +147,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "macro_cli",
@@ -228,7 +228,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "build_start",
@@ -322,7 +322,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "refining",
@@ -343,7 +343,7 @@
     "invert": false,
     "raw": "상승 조짐",
     "read": "상승 조짐",
-    "cur": 0.59,
+    "cur": 0.1,
     "asof": "2026-12",
     "basis": "수준 (전년비 참고)",
     "kind": "수준 변화"
@@ -362,14 +362,96 @@
    }
   ],
   "case": null,
-  "news": [],
+  "news": [
+   {
+    "date": "2026-12-09",
+    "title": "Oil Steadies in Light Trading",
+    "src": "Bloomberg(Rigzone 전재)",
+    "url": "https://rigzone.com/news/wire/oil_steadies_in_light_trading-09-dec-2026-185277-article",
+    "point": "12/9 WTI 82.01달러(−0.3%)·브렌트 89.70달러(−1.2%). EIA 기준 미국 디젤 재고 590만 배럴 증가 — 제품 재고가 늘어 정제마진 상승 조짐의 지속성은 확인이 필요합니다."
+   }
+  ],
   "news_q": [
    "정제마진",
    "정유사 실적"
   ],
-  "prev_lamp": "자료 부족",
+  "prev_lamp": "상승 조짐",
+  "new": false,
+  "asof": "2026-12-10"
+ },
+ {
+  "id": "gas_coal",
+  "sector": "chem",
+  "title": "가스값 급등 → 석탄·LNG로 번짐",
+  "lamp": "상승 조짐",
+  "side": "상승",
+  "look": "석탄(발전용 대체 수요), LNG 수출·운송",
+  "action": "유럽 가스 저장률·한파 예보 확인",
+  "lag": "0~3개월",
+  "why": "가스가 비싸지면 발전소가 석탄으로 갈아타 석탄 값도 오른다.",
+  "confirm": "확인 지표 1/1개 같은 방향",
+  "triggers": [
+   {
+    "ind": "natgas",
+    "name": "미국 천연가스",
+    "role": "핵심",
+    "invert": false,
+    "raw": "상승 조짐",
+    "read": "상승 조짐",
+    "cur": 2.27,
+    "asof": "2026-12",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "coking_coal",
+    "name": "호주 석탄",
+    "role": "확인",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 42.42,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "lng_rate",
+    "name": "LNG선 스팟 운임",
+    "role": "확인",
+    "invert": false,
+    "raw": "판단 보류",
+    "read": "판단 보류",
+    "cur": 12500.0,
+    "asof": null,
+    "basis": "수준(달러/일, Spark30S 대서양)",
+    "kind": "신호"
+   }
+  ],
+  "case": null,
+  "news": [
+   {
+    "date": "2026-12-07",
+    "title": "Natural gas prices weekly update – JKM, TTF and Henry Hub (7 December 2026)",
+    "src": "Global LNG Hub",
+    "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-7-december-2026/",
+    "point": "12/4 헨리허브 1월물 3.6달러(전주 3.5달러)로 오른 반면 JKM은 26달러대 중반→24달러대 초반으로 내려, 미국 가스만 강한 흐름입니다. EU 저장률 61.9%(전주 66.0%)."
+   },
+   {
+    "date": "2026-12-04",
+    "title": "$27/MMBtu: Asia spot LNG prices slip as supply rises, EU storage at decade low",
+    "src": "Pipeline & Gas Journal (로이터 인용)",
+    "url": "https://pgjonline.com/news/2026/december/27mmbtu-asia-spot-lng-prices-slip-as-supply-rises-eu-storage-at-decade-low",
+    "point": "아시아 현물 LNG 약 27달러(전주 28.40달러)로 하락, EU 저장률 64.49%(12/1)로 10년 내 같은 시기 최저 — 겨울 재고 부담이 가격 하단을 받칩니다."
+   }
+  ],
+  "news_q": [
+   "천연가스 가격",
+   "석탄 가격 뉴캐슬"
+  ],
+  "prev_lamp": "꺼짐",
   "new": true,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "consumer",
@@ -450,7 +532,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "japan_yen",
@@ -471,7 +553,7 @@
     "invert": false,
     "raw": "상승 지속",
     "read": "상승 지속",
-    "cur": 0.03,
+    "cur": 0.32,
     "asof": "2026-12",
     "basis": "수준 (전년비 참고)",
     "kind": "수준 변화"
@@ -541,9 +623,9 @@
    "방일 외국인",
    "엔저 면세 매출"
   ],
-  "prev_lamp": "엇갈림",
-  "new": true,
-  "asof": "2026-12-09"
+  "prev_lamp": "상승 조짐",
+  "new": false,
+  "asof": "2026-12-10"
  },
  {
   "id": "build_unsold",
@@ -624,81 +706,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
- },
- {
-  "id": "gas_coal",
-  "sector": "chem",
-  "title": "가스값 급등 → 석탄·LNG로 번짐",
-  "lamp": "꺼짐",
-  "side": "하락",
-  "look": "가스·석탄 가격 하락 전환은 석탄·LNG 이익 축소",
-  "action": "에너지 원자재 포지션 점검",
-  "lag": "0~3개월",
-  "why": "가스가 비싸지면 발전소가 석탄으로 갈아타 석탄 값도 오른다.",
-  "confirm": "확인 지표 0/1개 같은 방향",
-  "triggers": [
-   {
-    "ind": "natgas",
-    "name": "미국 천연가스",
-    "role": "핵심",
-    "invert": false,
-    "raw": "하락 지속",
-    "read": "하락 지속",
-    "cur": -0.47,
-    "asof": "2026-12",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "coking_coal",
-    "name": "호주 석탄",
-    "role": "확인",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 42.42,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "lng_rate",
-    "name": "LNG선 스팟 운임",
-    "role": "확인",
-    "invert": false,
-    "raw": "판단 보류",
-    "read": "판단 보류",
-    "cur": 12500.0,
-    "asof": null,
-    "basis": "수준(달러/일, Spark30S 대서양)",
-    "kind": "신호"
-   }
-  ],
-  "case": null,
-  "news": [
-   {
-    "date": "2026-12-03",
-    "title": "European gas price falls 4.5% as LNG cargoes turn toward Europe",
-    "src": "PiQ Markets(AI 생성 기사)",
-    "url": "https://piqmarkets.com/story/european-gas-price-falls-4-5-as-lng-cargoes-turn-toward-europe",
-    "point": "TTF 근월물이 12/3 오전 4.46% 내린 83유로/MWh(1년 전 약 30유로)였고, 호르무즈에서 LNG선 피격(UKMTO) 속에도 미국산 현물 LNG가 유럽으로 몰리고 있습니다."
-   },
-   {
-    "date": "2026-12-02",
-    "title": "Energy Market Report - 02 December 2026",
-    "src": "Prestige Business Energy",
-    "url": "https://www.prestigebusiness.energy/marketreports/energy-market-update02-dec2026",
-    "point": "12/1 헨리허브 1월물 약 3% 오른 3.48달러/MMBtu, JKM 25.75달러(주간 −10%+), API2 석탄 2027년물 132.94달러 보합, EU 저장률 64.49%."
-   }
-  ],
-  "news_q": [
-   "천연가스 가격",
-   "석탄 가격 뉴캐슬"
-  ],
-  "prev_lamp": "꺼짐",
-  "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "food_cost",
@@ -769,7 +777,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "machine_capex",
@@ -840,7 +848,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "paper_board",
@@ -916,7 +924,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "power_grid",
@@ -971,9 +979,9 @@
     "name": "구리 가격",
     "role": "확인",
     "invert": false,
-    "raw": "하락 턴",
-    "read": "하락 턴",
-    "cur": -1.25,
+    "raw": "하락 조짐",
+    "read": "하락 조짐",
+    "cur": 0.78,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -988,7 +996,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "semi_cycle",
@@ -1060,7 +1068,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "semi_equip",
@@ -1119,7 +1127,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "ship_price",
@@ -1182,7 +1190,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "kculture",
@@ -1259,7 +1267,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "battery_ev",
@@ -1318,7 +1326,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "ship_freight",
@@ -1365,7 +1373,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  },
  {
   "id": "steel_spread",
@@ -1436,6 +1444,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-09"
+  "asof": "2026-12-10"
  }
 ]
