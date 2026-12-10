@@ -101,6 +101,6 @@
         const why = el('td', 'pf-why');
         if (r.why) { why.appendChild(el('div', null, r.why)); const sm = el('small', null, '근거: ' + (r.why_basis || '—') + ' · '); sm.appendChild(link(r.why_url, (r.why_src || '출처') + ' ↗')); why.appendChild(sm); }
         else { why.appendChild(el('div', null, r.reason_filed || '—')); const sm = el('small', null, '공시 사유 · '); sm.appendChild(link(r.url, 'DART ↗')); why.appendChild(sm); }
-        const corp = td(null); corp.appendChild(link(r.url, r.corp)); if (r.mkt) corp.appendChild(el('small', null, ' ' + r.mkt));
+        const corp = el('td'); corp.appendChild(link(r.url, r.corp)); if (r.mkt) corp.appendChild(el('small', null, ' ' + r.mkt));
         tr.append(td(r.date), td(r.filer), td(r.ftype), corp, td(r.sector), a, pcx, am, td(pc(r.ret_1m), 'n'), td(pc(r.off_high), 'n'), why); tb.appendChild(tr); }); });
 })();
