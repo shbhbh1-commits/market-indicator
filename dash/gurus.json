@@ -1,5 +1,44 @@
 [
  {
+  "id": "wilson-bull-1208",
+  "date": "2026-12-08",
+  "name": "마이크 윌슨",
+  "role": "모건스탠리 CIO·미국 주식 수석전략가",
+  "stance": "강세",
+  "topic": "‘새 경기순환 강세장은 11월에 시작’…S&P 8,700 전망",
+  "summary": "CNBC 인터뷰에서 11월 조정으로 기대가 재조정됐고 새 경기순환적 강세장이 시작됐다고 말했습니다. 연준이 ‘최대 매파’ 지점에 왔다며, 시장이 연준 전환을 예상하기 시작하면 이르면 2027년 6월 S&P500 8,700(12개월 목표)도 가능하다고 봤습니다. AI 설비투자는 2027년엔 무너지지 않고 2028년에 둔화할 수 있다고 했습니다.",
+  "check": "보도",
+  "src": "Benzinga · 24/7 Wall St.",
+  "url": "https://www.benzinga.com/markets/equities/26/12/63987457/morgan-stanleys-mike-wilson-says-new-cyclical-bull-began-in-november-sees-sp-500-hitting-8700-as-early-as-june-2027",
+  "channel": "방송·인터뷰"
+ },
+ {
+  "id": "kass-1209",
+  "date": "2026-12-09",
+  "name": "더그 카스",
+  "role": "시브리즈 파트너스 대표",
+  "stance": "중립",
+  "topic": "약세 때마다 순매수 노출 확대 ‘트레이드가 아니라 투자’",
+  "summary": "12/9 일지에서 시장 약세 때 순롱 노출을 늘려 왔다며 단기 매매가 아닌 투자 목적이라고 밝혔습니다. 다만 같은 날 SPY·QQQ를 사고팔며 장 마감 무렵 포지션을 다시 정리해 순노출은 유동적입니다. 연준 인상 뒤 장기 금리가 내리는 점을 주목했습니다.",
+  "check": "원문",
+  "src": "TheStreet Pro (Doug's Daily Diary)",
+  "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-09",
+  "channel": "본인 글"
+ },
+ {
+  "id": "sosnick-nscale-1210",
+  "date": "2026-12-10",
+  "name": "스티브 소스닉",
+  "role": "인터랙티브 브로커스 수석전략가",
+  "stance": "약세",
+  "topic": "Nscale 데이터센터 중단은 ‘AI 증설에 기댄 투자 논리’에 악재",
+  "summary": "Nscale이 앤트로픽용 웨스트버지니아 데이터센터 공사를 자금 조달 때문에 멈춘 소식이 AI 인프라가 계속 늘어난다는 전제에 기댄 투자자에게 나쁜 뉴스라고 말했습니다. 이 소식이 12/10 미국 증시 급락의 방아쇠로 꼽혔습니다.",
+  "check": "보도",
+  "src": "UPI(Yahoo Finance, CNBC 인용)",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html",
+  "channel": "방송·인터뷰"
+ },
+ {
   "id": "tomlee-hike-1209",
   "date": "2026-12-09",
   "name": "톰 리",
