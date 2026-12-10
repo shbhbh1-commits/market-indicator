@@ -33,6 +33,7 @@ rows.sort(key=lambda r: (r['date'], r['rcept_no']), reverse=True)
 MAIN = ('국민연금', '연기금·공제회', '국내 운용사', '외국계', '증권·보험·은행')
 def keep(r):
     if r['kind'] != '시장 매매' or r['ftype'] not in MAIN: return False
+    if r.get('sector') == '스팩': return False
     if r['action'] == '신규 5%': return True
     return r['action'] in ('증가', '감소', '5% 미만 이탈') and r.get('pct_chg') is not None and abs(r['pct_chg']) >= 1.0
 json.dump(sorted(rows, key=lambda r: r['rcept_no']), open(hist_p, 'w'), ensure_ascii=False, indent=0)
