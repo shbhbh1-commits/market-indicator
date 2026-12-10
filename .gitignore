@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 cyc/raw.json
+inst/_list_cache.json
+inst/_ms_cache.json
+inst/raw_week.json
+inst/raw.json

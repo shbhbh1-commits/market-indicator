@@ -1,0 +1,25 @@
+name: 운용사 5% 지분 변동
+on:
+  schedule:
+    - cron: '13 21 * * 5'   # 토 06:13 KST (직전 10일 대량보유 보고)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 수집
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: |
+          if [ -z "$DART_API_KEY" ]; then echo "::error::DART_API_KEY Secret 없음"; exit 1; fi
+          python inst/collect.py "$(date -u -d '10 days ago' +%F)" "$(date -u +%F)" inst/raw_week.json
+          python inst/build.py inst/raw_week.json
+      - name: 커밋
+        run: bash dash/push.sh "운용사 5% 지분 변동 $(date -u +%F)" inst/hist.json inst/corp_cache.json dash/inst_moves.json dash/inst_notes.json

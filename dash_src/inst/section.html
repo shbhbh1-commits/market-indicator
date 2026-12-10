@@ -1,0 +1,58 @@
+  <section id="inst" class="md-wrap" role="tabpanel" aria-labelledby="tab-inst" hidden>
+    <p class="md-take">급락(11/5) 이후 운용사의 5% 대량보유 보고 중 실제 장내 매매 <b data-draw="is_n">—</b>건: 신규·증가 <b data-draw="is_up">—</b>건, 감소·이탈 <b data-draw="is_dn">—</b>건. 수집 구간 <span data-draw="is_range">—</span></p>
+    <p class="note">국내·해외 운용사, 연기금, 증권·보험, 사모·VC가 낸 '주식등의 대량보유상황보고'(5% 이상 보유, 또는 1%p 이상 변동)를 매주 모읍니다. 5% 아래 매매와 대형주의 작은 비중 변화는 잡히지 않습니다. 금액은 증감 주식 수 × 최근 종가로 낸 추정치이고, 신규 5% 보고는 그 시점 보유 전체가 잡혀 '보유액'으로 따로 적습니다.</p>
+    <article class="md-card" id="is-verdict">
+      <h2>이번 주 판단</h2>
+      <ul class="ef-v" data-draw="is_verdict" data-source="inst_notes"></ul>
+    </article>
+    <div class="ef-grid">
+      <article class="md-card" id="is-type">
+        <h2>투자자 유형별 — 급락 이후</h2>
+        <p class="note">시장 매매만(CB 인수·M&amp;A·자사주 소각 등 이벤트 제외). 외국 증권사(스왑 상대방)는 따로 셉니다.</p>
+        <div class="md-scroll"><table class="md-table" data-source="inst_by_type" data-row-key="ftype">
+          <thead><tr><th data-field="ftype">유형</th><th class="n" data-field="n_new">신규</th><th class="n" data-field="n_up">증가</th><th class="n" data-field="n_dn">감소</th><th class="n" data-field="n_out">이탈</th><th class="n" data-field="flow">추정 순매매(억)</th><th class="n" data-field="hold_new">신규 보유액(억)</th></tr></thead>
+          <tbody data-draw="is_type_tb"></tbody></table></div>
+      </article>
+      <article class="md-card" id="is-sector">
+        <h2>섹터별 — 급락 이후</h2>
+        <p class="note">산 보고(신규·증가)와 판 보고(감소·이탈) 수의 차이 순. 섹터는 DART 업종코드 기준입니다.</p>
+        <div class="md-scroll"><table class="md-table" data-source="inst_by_sector" data-row-key="sector">
+          <thead><tr><th data-field="sector">섹터</th><th class="n" data-field="buy">산 보고</th><th class="n" data-field="sell">판 보고</th><th class="n" data-field="flow">추정 순매매(억)</th><th data-field="names">주요 종목</th></tr></thead>
+          <tbody data-draw="is_sec_tb"></tbody></table></div>
+      </article>
+    </div>
+    <article class="md-card" id="is-filer">
+      <h2>운용사별 — 누가 무엇을 샀고 팔았나</h2>
+      <p class="note">급락 이후 시장 매매 보고가 많은 순입니다. ▲ 신규·증가, ▼ 감소·이탈.</p>
+      <div class="md-scroll"><table class="md-table" data-source="inst_by_filer" data-row-key="filer">
+        <thead><tr><th data-field="filer">운용사</th><th data-field="ftype">유형</th><th class="n" data-field="buy">▲</th><th class="n" data-field="sell">▼</th><th data-field="buys">산 종목</th><th data-field="sells">판 종목</th></tr></thead>
+        <tbody data-draw="is_filer_tb"></tbody></table></div>
+    </article>
+    <article class="md-card" id="is-week">
+      <h2>주별 흐름</h2>
+      <p class="note">주(월요일 시작)마다 시장 매매 보고의 산 보고·판 보고 수입니다. 보고는 매매 후 최대 다음 달 10일까지 늦게 나올 수 있어 최근 주는 더 늘어날 수 있습니다.</p>
+      <div class="md-chart short dash-skeleton" data-draw="is_week_ch" data-source="inst_by_week"></div>
+    </article>
+    <article class="md-card" id="is-themes">
+      <h2>흐름별로 묶어 보면</h2>
+      <div class="hl-themes" data-draw="is_themes" data-source="inst_notes"></div>
+    </article>
+    <article class="md-card" id="is-list">
+      <div class="hl-pick"><b>보고별 상세와 이유</b>
+        <select class="dash-select" id="is-per" aria-label="기간"><option value="since">급락 이후</option><option value="2w">최근 2주</option><option value="all">최근 6개월 전체</option></select>
+        <select class="dash-select" id="is-typ" aria-label="투자자 유형"><option value="">모든 유형</option><option value="국민연금">국민연금</option><option value="연기금·공제회">연기금·공제회</option><option value="국내 운용사">국내 운용사</option><option value="외국계">외국계</option><option value="사모·VC">사모·VC</option><option value="증권·보험·은행">증권·보험·은행</option><option value="외국 증권사(스왑·헤지)">외국 증권사(스왑·헤지)</option></select>
+        <select class="dash-select" id="is-act" aria-label="동작"><option value="">모든 동작</option><option value="buy">신규·증가</option><option value="sell">감소·이탈</option></select>
+        <select class="dash-select" id="is-kind" aria-label="구분"><option value="시장 매매">시장 매매만</option><option value="">이벤트 포함</option></select>
+        <select class="dash-select" data-draw="is_sec_sel" data-source="inst_moves" aria-label="섹터"></select></div>
+      <p class="note">'왜'는 공시 사유·언론 보도로 찾은 설명이고, 근거 수준(공시·언론·추정)을 함께 적었습니다. 운용사는 매매 이유를 밝히지 않으므로 '추정'은 해석입니다.</p>
+      <div class="md-scroll"><table class="md-table" data-source="inst_moves" data-row-key="rcept_no">
+        <thead><tr><th data-field="date">보고일</th><th data-field="filer">운용사</th><th data-field="ftype">유형</th><th data-field="corp">종목</th><th data-field="sector">섹터</th><th data-field="action">동작</th><th class="n" data-field="pct_after">지분율 전→후</th><th class="n" data-field="flow_eok">추정 금액(억)</th><th data-field="why">왜</th></tr></thead>
+        <tbody data-draw="is_tb"></tbody></table></div>
+    </article>
+    <div class="ef-grid">
+      <article class="md-card"><h2>반대 논리</h2><ul class="ef-v" data-draw="is_devil" data-source="inst_notes"></ul></article>
+      <article class="md-card"><h2>다음에 확인할 것</h2>
+        <div class="md-scroll"><table class="md-table" data-source="inst_notes"><thead><tr><th>언제</th><th>무엇</th><th>왜</th></tr></thead><tbody data-draw="is_watch"></tbody></table></div></article>
+    </div>
+    <p class="note" data-draw="is_method" data-source="inst_notes">—</p>
+  </section>
