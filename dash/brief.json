@@ -1,115 +1,115 @@
 {
- "date": "2026-12-11",
- "session": "미국 12/10(목) 정규장 · 한국 12/10(목)",
- "headline": "AI 데이터센터 ‘자금줄’이 막히자 투매 — S&P −2.9%·다우 −1,587p, SOX −4.7%·엔비디아 −5.5%",
- "lead": "연준 인상 다음 날, 앤트로픽용 Nscale 데이터센터 공사가 자금 조달 문제로 멈췄다는 소식이 AI 설비투자 전제를 흔들었습니다. 11월 CPI 3.7%(예상 부합)는 ‘물가가 아직 높다’는 배경으로 작용했지만 10년물은 4.93%로 거의 움직이지 않아, 이번 하락은 금리보다 위험선호 붕괴에 가깝습니다. S&P500 종목의 약 95%가 내렸고 금·비트코인까지 팔렸으며 VIX는 26.23으로 뛰어 기간구조가 다시 역전됐습니다.",
+ "date": "2026-12-12",
+ "session": "미국 12/11(금) 정규장 · 한국 12/11(금)",
+ "headline": "AI ‘돈줄’ 쇼크 하루 뒤 칩만 되샀다 — 나스닥 +1.1%·SOX +4.2%, 그러나 주간 S&P −3.2%·코스피는 −5.4% 투매",
+ "lead": "목요일 Nscale 데이터센터 중단 충격으로 빠졌던 반도체가 금요일 브로드컴(+8.7%)·마이크론(+6.6%) 중심으로 되돌렸습니다. 하지만 빚으로 데이터센터를 짓는 네오클라우드(코어위브 −7.2%)는 계속 팔렸고, 다우·러셀은 내려 반등 폭이 좁았습니다. 유가가 −6% 급락해 항공주가 뛰고 에너지주가 빠졌으며, 월러 이사의 ‘몇 차례 더 인상 가능’ 발언이 반등 천장을 눌렀습니다. 한국은 미국 반등 전인 금요일 낮에 목요일 미국 급락을 반영해 코스피 −5.36%, 외국인 2.5조원 이상 순매도로 마감했습니다.",
  "moves": [
   {
    "name": "S&P500",
-   "chg": "−2.91%",
-   "note": "7,046.57 · 고점 대비 −9.9% · RSI 35.5"
+   "chg": "+0.28%",
+   "note": "7,066.17 · 주간 −3.16% · RSI 36.7"
   },
   {
    "name": "나스닥 종합",
-   "chg": "−3.03%",
-   "note": "23,334.34 · 나스닥100 −3.2%"
+   "chg": "+1.09%",
+   "note": "23,587.96 · 나스닥100 +1.28%(26,312.85)"
   },
   {
    "name": "다우",
-   "chg": "−3.13%",
-   "note": "49,148.59(−1,586.58p)"
+   "chg": "−0.32%",
+   "note": "48,998.91 · 주간 −3.47%"
   },
   {
    "name": "러셀2000",
-   "chg": "−3.0%",
-   "note": "2,653.03 · 주간 −4.3%"
+   "chg": "−0.26%",
+   "note": "2,646.16 · 주간 −4.57%(최악)"
   },
   {
    "name": "필라델피아 반도체(SOX)",
-   "chg": "−4.7%",
-   "note": "8,794.95 · RSI 41.0(야후 종가)"
+   "chg": "+4.2%",
+   "note": "9,167.84 · RSI 45.2(야후 종가)"
+  },
+  {
+   "name": "브로드컴 / 마이크론",
+   "chg": "+8.72% / +6.62%",
+   "note": "ASML +5.30%·코히어런트 +6.96%"
   },
   {
    "name": "엔비디아",
-   "chg": "−5.5%",
-   "note": "125.57달러 · RSI 31.0(관심종목 최저)"
+   "chg": "+1.56%",
+   "note": "127.53달러 · RSI 32.6(관심종목 중 2번째로 낮음)"
   },
   {
-   "name": "브로드컴",
-   "chg": "+2.0%",
-   "note": "322.66달러(야후 종가) · AI 매출 +245%"
+   "name": "코어위브 / 네비우스",
+   "chg": "−7.24% / −6.58%",
+   "note": "네오클라우드는 반등에서 제외"
   },
   {
-   "name": "마이크론",
-   "chg": "−4.0%",
-   "note": "709.77달러"
+   "name": "WTI",
+   "chg": "−6.04%",
+   "note": "76.96달러 · 8월 이후 최저"
   },
   {
    "name": "VIX",
-   "chg": "+26.5%",
-   "note": "26.23 · VIX/VIX3M 1.015 역전 · VIX9D/VIX 1.08"
-  },
-  {
-   "name": "미 10년물",
-   "chg": "약 −1bp",
-   "note": "4.93%(장중 4.99%)"
-  },
-  {
-   "name": "금 / 비트코인",
-   "chg": "−2.5% / 약 −5.9%",
-   "note": "3,705달러 / 4.74만 달러"
+   "chg": "약 −11%",
+   "note": "23.25 · VIX/VIX3M 0.96(정상 복귀) · VIX9D/VIX 1.00"
   },
   {
    "name": "코스피",
-   "chg": "+1.71%",
-   "note": "5,351.09(미국 급락 전 마감) · EWY −5.3%"
+   "chg": "−5.36%",
+   "note": "5,064.32 · 삼성전자 −5.89%·하이닉스 −8.12% · 매도 사이드카"
+  },
+  {
+   "name": "대만 가권",
+   "chg": "−5.3%",
+   "note": "36,814.39(야후 종가) · 아시아 반도체 동반 투매"
   }
  ],
- "movers": "오름: 매슈스 인터내셔널 +22.6%, 루시드 +15.6%, 브로드컴 +2~3%. 업종은 유틸리티가 1위. 내림: 버켄스탁 −23.1%, 시에나 −12.3%(이익 부진), 캐터필러 −7.3%, 인텔 약 −7%, GE버노바 −6.2%, AMD 약 −6%, 엔비디아 −5.5%, 빌더스퍼스트소스 −6.5%, 알파벳 −3.7%, 마이크로소프트 −3.6%. 골드만삭스 등 대형 은행은 약세장 진입 직전입니다. 업종 꼴찌는 에너지.",
+ "movers": "오름: 유나이티드항공 +10.81%, 아메리칸항공 +9.31%, 브로드컴 +8.72%, 코히어런트 +6.96%, 마이크론 +6.62%, 메타 +5.85%, 모놀리식파워 +5.75%, ASML +5.30%. 내림: 코어위브 −7.24%, 네비우스 −6.58%, 데이터독 −5.19%, 엑손·셰브런 −5% 이상, 블룸에너지 −2.42%, 알파벳 −1.15%. 업종은 에너지 −4.7%(장중)가 꼴찌, 유틸리티도 −1.7%(장중).",
  "drivers": [
   {
    "rank": 1,
    "weight": "핵심",
-   "title": "Nscale 데이터센터 공사 중단 — AI ‘자금 조달’ 리스크 부각",
-   "detail": "엔비디아가 투자한 영국 네오클라우드 Nscale이 앤트로픽용 웨스트버지니아 대형 데이터센터 공사를 추가 자금 확보 때까지 멈췄습니다. 앤트로픽은 6년간 약 450억 달러를 약정했지만 Nscale이 일정 내 용량을 못 대면 철회할 수 있습니다. 노르웨이 아케르는 −7.45%, 유럽 소프트웨어도 동반 하락했습니다.",
-   "path": "네오클라우드 자금줄 우려 → GPU·광통신·전력 장비 주문 둔화 걱정 → 엔비디아·AMD·시에나·GE버노바·캐터필러 급락 → 지수 전반 매도",
-   "src": "UPI(Yahoo Finance) · MLQ.ai",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html",
+   "title": "반도체 되사기 — ‘수요는 멀쩡, 돈줄이 문제’로 구분",
+   "detail": "전날 −4.7%였던 SOX가 +4.2% 반등했고 브로드컴·마이크론·ASML이 5~9% 올랐습니다. 반면 코어위브·네비우스 같은 부채 의존 네오클라우드는 6~7% 더 빠졌습니다. 같은 날 한국 12월 1~10일 반도체 수출은 +243.8%로 실물 수요는 여전히 강했습니다.",
+   "path": "칩 수요(수출·실적)는 확인 → 칩·장비 저가 매수 / 자금조달 의존 고객은 신용 위험 → 네오클라우드 매도 지속",
+   "src": "investingLive · 이투데이",
+   "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
    "check": "원문"
   },
   {
    "rank": 2,
    "weight": "핵심",
-   "title": "엔비디아 지연 10-Q — 재작성은 없지만 ‘통제 비효과적’·다중 조사",
-   "detail": "12/9 제출된 10-Q에서 공시통제가 효과적이지 않다며 중대한 취약점 2건(‘경영진 기조’ 등)을 밝혔고, SEC·법무부·상무부·주 당국 조사와 대만 인도 관련 수출 벌금 가능성을 적었습니다. 매출채권은 810억 달러로 1월(385억)의 두 배가 넘고 ‘자금 조달·건설 문제가 최근 두드러졌다’는 문구도 있었습니다. 같은 날 젠슨 황은 하원 정보위 비공개 면담에 출석했습니다.",
-   "path": "AI 대장주 지배구조·고객 자금 리스크 → 엔비디아 2026년 저점권(125달러) → 반도체지수 −4.7%",
-   "src": "Cestrian Capital Research · AP",
-   "url": "https://www.cestriancapitalresearch.com/nvidia-nvda-late-10-q-no-restatement-controls-not-effective/",
-   "check": "보도"
+   "title": "AI 부채 우려는 진행형 — 머스크 ‘이미 와 있다’, 오라클·코어위브 CDS 최고",
+   "detail": "머스크가 AI 부채 위기가 이미 왔다고 썼고, 오라클·코어위브 CDS가 사상 최고였습니다(로이터 인용). 엔비디아 크레스 임시 CEO는 네오클라우드 지원을 더 선별적으로 하겠다고 했습니다. 미국 HY 스프레드는 376bp(12/10, 1년 상위 1%)입니다.",
+   "path": "신용 스프레드 확대 → 데이터센터 조달비용 상승 → 설비투자 지연 우려 → AI 인프라 밸류 할인",
+   "src": "Benzinga · CBS News",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64085310/elon-musk-sounded-the-alarm-on-ai-debt-what-it-means-for-big-tech-and-junk-borrowers",
+   "check": "원문"
   },
   {
    "rank": 3,
    "weight": "배경",
-   "title": "연준 인상 + 11월 CPI 3.7% — ‘더 올린다’ 기대 유지",
-   "detail": "연준은 12/9 25bp 올려 4.00~4.25%로 만들고 2027년 2회 추가 인상을 시사했습니다. 11월 CPI는 전년비 3.7%로 예상 부합(전월비 −0.1%, UPI)이었지만 높은 수준이라는 평가였습니다. 1월 추가 인상 확률은 74.6%(로이터 인용)입니다.",
-   "path": "할인율 하락 기대 소멸 → 고PER 성장주 반등 여력 제한 → 악재에 대한 완충 약화",
-   "src": "AP(BNN Bloomberg) · UPI",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
-   "check": "보도"
+   "title": "유가 −6% — 지정학 프리미엄 축소",
+   "detail": "WTI가 76.96달러로 8월 이후 최저였습니다. 로이터는 미 하원의 대이란 군사행동 제한 표결과 네타냐후 총리 실각이 지정학 프리미엄을 낮췄다고 전했습니다. 항공주가 7~11% 뛰고 에너지주가 5% 안팎 빠졌습니다.",
+   "path": "유가 급락 → 항공·운송 비용 하락 기대 / 에너지 이익 하향 → 업종 간 극단적 차별화",
+   "src": "investingLive · Reuters(AOL)",
+   "url": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
+   "check": "원문"
   },
   {
    "rank": 4,
    "weight": "배경",
-   "title": "레버리지 축소 신호 — 금·비트코인 동반 하락, 달러 강세",
-   "detail": "금 −2.5%, 비트코인 4.8만 달러 아래(−5.9%), 달러는 2025년 3월 이후 최고였습니다. 헤지펀드가 AI 변동성으로 연속 손실 중이라는 CNBC 보도(12/10)도 있었습니다.",
-   "path": "손실 계좌의 현금 확보 → 안전자산까지 파는 ‘전부 매도’ → 종목 95% 하락",
-   "src": "AP(Yahoo Finance) · UPI",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
-   "check": "원문"
+   "title": "월러 ‘물가 안 꺾이면 더 올릴 수 있다’ — 반등 천장",
+   "detail": "연준은 12/9 25bp 올려 4.00~4.25%로 만들었고 2027년 2회 추가 인상을 전망합니다. 월러 이사는 소비자물가가 둔화하지 않으면 여러 차례 더 올릴 수 있다고 말했습니다(FXEmpire 보도). 애크먼은 시장이 이번 인상을 ‘침체 부르는 실수’로 본다고 썼습니다.",
+   "path": "추가 인상 기대 유지 → 할인율 부담 → 지수 반등이 반도체 일부로 한정",
+   "src": "FXEmpire · Fortune(inkl)",
+   "url": "https://www.fxempire.com/news/article/nasdaq-index-and-sp500-friday-rebound-faces-fed-warning-and-energy-slump-1651782",
+   "check": "보도"
   }
  ],
- "rates_note": "이번 급락은 ‘금리발 멀티플 조정’이 아니라 AI 자금조달·신용 우려가 섞인 위험선호 붕괴로 봅니다. 10년물은 장중 4.99%를 찍고도 4.93%로 거의 제자리였고, 나스닥100(−3.2%)과 다우(−3.1%)가 비슷하게 빠져 기술주만의 문제가 아니었습니다. 유틸리티가 1위로 방어 업종 피난은 있었지만 금까지 팔렸습니다. 10년 실질금리 2.81%(경보선 2.0 초과)는 높은 PER을 계속 누르고, HY 스프레드 365bp(12/9, 1년 상위 2%)·IG 95bp(상위 3%)로 신용이 서서히 벌어지는 중입니다 — 12/10 급락분은 아직 반영 전이라 오늘 수치를 봐야 합니다. 2·10년 금리차 14bp(1년 최저)는 채권시장이 경기 둔화를 반영하고 있다는 뜻입니다.",
- "dash_read": "CNN 공포탐욕 24.1(극단적 공포), 전일 28.8·1주 전 41.9·1개월 전 37.4. 마감 후(미 동부 16:59) 값입니다. 하위지표는 모멘텀 1.6·안전자산 4.6·정크본드 5.6·풋콜 18.8이 극단적 공포, 시장 폭 57.4만 탐욕, VIX 50.0 중립입니다. VIX 26.23(경계), VIX/VIX3M 1.015·VIX9D/VIX 1.08로 기간구조 역전(백워데이션) — 단기 저점 부근에서 자주 나오지만 풀릴 때까지 변동성이 큽니다. VVIX 115.5·SKEW 140.1은 보통, MOVE 86.1은 평온해 채권 쪽 발작은 없습니다. HYG/IEF 1개월 −0.4%로 아직 신용 경색 신호는 아닙니다. 과매도(RSI<30) 0개, 최저는 엔비디아 31.0. VIX는 30 미만이라 과거 구간 비교는 생략합니다(최근 30 돌파는 11/20 최대 35.9).",
+ "rates_note": "금요일 반등은 ‘금리 안도’가 아니라 반도체 개별 되사기입니다. 나스닥100(+1.28%)이 다우(−0.32%)를 앞섰지만 러셀2000·금융·에너지는 약했고, 유틸리티도 빠져 방어 업종 피난도 아니었습니다. 10년물은 12/10 4.92~4.93%에서 금요일 ‘하락’(수준 미확인)했고, 10년 실질금리 2.80%(경보선 2.0 초과)·2년물 4.78%·10년−2년 15bp(1년 최저 1%)로 채권시장은 긴축 뒤 성장 둔화를 반영합니다. 하이일드 376bp·투자등급 97bp는 각각 1년 상위 1%·2%로 넓어지는 중이어서, 이번 조정의 성격은 금리발보다 ‘신용발(AI 부채)’에 가깝다고 판단합니다.",
+ "dash_read": "CNN 공포탐욕은 이번 회차 갱신 실패(CNN 데이터 서버 접근 차단)로 전일 값 24.1(극단적 공포, 12/10 마감 기준)을 유지했습니다. VIX 23.25(경계)로 전일 26.23에서 내렸고 VIX/VIX3M 0.96으로 기간구조가 정상(콘탱고)으로 돌아왔습니다. 다만 VIX9D/VIX 1.00으로 단기 불안은 남아 있습니다. VVIX 106.2·SKEW 140.9는 보통, MOVE 87.6은 평온합니다. HYG/IEF 1개월 −0.4%로 ETF 기준 신용경색 신호는 아직 없지만 FRED HY 스프레드는 1년 상위 1%입니다. 과매도(RSI<30) 0개, 최저는 벤처글로벌 32.4·엔비디아 32.6. VIX 30 미만이라 과거 구간 비교는 생략합니다.",
  "lessons": [
   {
    "name": "스탠리 드러켄밀러",
@@ -153,11 +153,11 @@
   }
  ],
  "habits": [
-  "‘수요’와 ‘돈줄’을 따로 본다 — TSMC 11월 매출 +63.5%인데 주가는 자금조달 뉴스에 빠졌다",
-  "지수 하락폭보다 ‘몇 %가 내렸나’를 본다 — 95% 하락은 종목 문제가 아니라 포지션 정리다",
-  "금·비트코인까지 같이 빠지면 레버리지 축소를 의심한다 — 바닥 신호가 아니라 진행 신호일 수 있다",
-  "공포탐욕 극단적 공포는 ‘사라’가 아니라 ‘준비하라’ — 나눠 살 가격과 비중을 미리 적어 둔다",
-  "한국장은 미국 급락 전에 끝났다 — 오늘 아침 EWY −5.3%가 코스피 출발점을 먼저 알려 준다"
+  "반등 날엔 ‘무엇이 안 올랐나’를 본다 — 칩은 오르고 네오클라우드는 빠졌다면 시장은 아직 돈줄을 의심 중이다",
+  "한국장은 하루 늦게 미국을 반영한다 — 금요일 코스피 −5.4%는 목요일 미국 급락의 몫이고, 금요일 미국 반등은 월요일 몫이다",
+  "신용 스프레드를 주가보다 먼저 본다 — HY 376bp(1년 상위 1%)가 줄기 전엔 반등을 추세로 보지 않는다",
+  "유가 급락은 업종을 갈라 놓는다 — 지수 숫자만 보지 말고 항공(+10%)과 에너지(−5%)를 같이 본다",
+  "공포탐욕이 비어도 VIX 기간구조·HY 스프레드로 심리를 대신 읽는다"
  ],
  "f13": [
   {
@@ -193,76 +193,81 @@
  ],
  "watch": [
   {
-   "when": "12/11(금) 09:00 한국",
-   "what": "12월 1~10일 수출 속보",
-   "why": "반도체 수출 속도와 외국인 매도의 근거를 확인합니다."
+   "when": "12/14(월) 미국 · 한국 12/15(화) 아침",
+   "what": "오라클 FQ2 실적",
+   "why": "데이터센터 부채·CDS 최고 기록 속에 설비투자·자금조달 계획을 확인합니다."
   },
   {
-   "when": "12/11(금) 한국 장중",
-   "what": "코스피·반도체 되돌림 폭과 외국인 수급",
-   "why": "EWY −5.3%가 얼마나 반영되는지, 증안펀드 첫 매수 발표 여부를 봅니다."
+   "when": "12/14~15 미국 플로리다",
+   "what": "G20 계기 미·중 정상회담",
+   "why": "1/10 종료되는 미·중 무역휴전 연장 여부와 반도체 수출통제를 봅니다."
   },
   {
-   "when": "12월 중순(날짜 미확인) 미국",
-   "what": "미국 11월 PPI",
-   "why": "PPI 전년비 6.5%(3년 최고권)가 꺾이는지가 1월 인상 확률을 바꿉니다."
+   "when": "다음 주 유럽",
+   "what": "ECB 통화정책회의(25bp 인상 예상)",
+   "why": "연준에 이어 ECB까지 올리면 글로벌 긴축이 동시 진행됩니다."
   },
   {
-   "when": "12/11(금) 미국",
-   "what": "HY 스프레드·네오클라우드 회사채 가격",
-   "why": "12/10 급락이 신용으로 번지는지 확인합니다(현재 365bp)."
-  },
-  {
-   "when": "12/16(수) 유럽 · 한국 12/16 밤",
-   "what": "ECB 통화정책회의",
-   "why": "연준 인상 뒤 유로·달러와 유럽 금리 방향을 봅니다."
+   "when": "12/17(목) 미국 · 한국 12/18(금) 아침",
+   "what": "마이크론 FQ1 실적",
+   "why": "메모리 가격·HBM 수요가 하이닉스·삼성 반등의 근거가 되는지 확인합니다."
   },
   {
    "when": "12/17~18 일본",
-   "what": "일본은행 회의",
+   "what": "일본은행 회의(골드만 25bp 인상 예상, 1.50%)",
    "why": "인상 시 엔캐리 청산 위험을 점검합니다."
   },
   {
    "when": "12/18(금) 미국",
    "what": "분기 옵션 만기(쿼드러플 위칭)",
-   "why": "변동성 역전 국면의 만기라 수급 변동이 커질 수 있습니다(추정)."
+   "why": "변동성 높은 국면의 만기라 수급 변동이 커질 수 있습니다(추정)."
+  },
+  {
+   "when": "12/14(월) 한국",
+   "what": "코스피 5,000선·증안펀드 첫 매수 여부",
+   "why": "금요일 미국 반도체 반등이 얼마나 반영되는지, 정책 매수 발표가 나오는지 봅니다."
   }
  ],
  "sources": [
   {
-   "title": "How major US stock indexes fared 12/10/2026",
-   "src": "AP(Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+   "title": "Nasdaq rebounds, but U.S. stocks fall for the week",
+   "src": "investingLive",
+   "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
   },
   {
-   "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500",
-   "src": "AP(BNN Bloomberg)",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+   "title": "Nasdaq Index and S&P500: Friday Rebound Faces Fed Warning and Energy Slump",
+   "src": "FXEmpire",
+   "url": "https://www.fxempire.com/news/article/nasdaq-index-and-sp500-friday-rebound-faces-fed-warning-and-energy-slump-1651782"
   },
   {
-   "title": "Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+   "title": "Europe’s STOXX 600 ends at two-week low",
+   "src": "Reuters(AOL)",
+   "url": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html"
   },
   {
-   "title": "Dow plunges as AI sell-off intensifies",
-   "src": "UPI(Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html"
+   "title": "Elon Musk Sounded the Alarm on AI Debt",
+   "src": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64085310/elon-musk-sounded-the-alarm-on-ai-debt-what-it-means-for-big-tech-and-junk-borrowers"
   },
   {
-   "title": "Nvidia late 10-Q: no restatement, controls not effective",
-   "src": "Cestrian",
-   "url": "https://www.cestriancapitalresearch.com/nvidia-nvda-late-10-q-no-restatement-controls-not-effective/"
+   "title": "5 reasons investors are freaking out about AI",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/"
   },
   {
-   "title": "European stocks fall 1.2% at the close",
-   "src": "MLQ.ai",
-   "url": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/"
+   "title": "KOSPI plunges 5% as year-end outlook darkens",
+   "src": "MoneyToday",
+   "url": "https://www.mt.co.kr/en/stock/2026/12/11/2026121116074878068"
   },
   {
-   "title": "KOSPI tops 5,400 before closing at 5,351",
-   "src": "서울경제",
-   "url": "https://en.sedaily.com/market/2026/12/10/kospi-tops-5400-on-samsung-sk-hynix-gains-before-closing-at"
+   "title": "12월 초순 수출 377억달러 역대 최대",
+   "src": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2659758"
+  },
+  {
+   "title": "The S&P 500 sinks 2.9% as inflation stays high",
+   "src": "AP(Spectrum News)",
+   "url": "https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
   }
  ]
 }

@@ -1,5 +1,70 @@
 [
  {
+  "id": "ackman-recession-1211",
+  "date": "2026-12-10",
+  "name": "빌 애크먼",
+  "role": "퍼싱스퀘어 CEO",
+  "stance": "경계",
+  "topic": "‘시장은 연준 인상을 침체 부르는 정책 실수로 본다’",
+  "summary": "X에 시장이 연준의 12/9 인상을 경기침체로 이어질 정책 실수로 판단하고 있다고 썼습니다. 금융여건이 크게 조였고 주식의 자본비용이 올랐다며, 2% 물가 목표 대신 3%가 더 현실적이라고 주장했습니다. 11/30에는 ‘연말 강세장’을 예상했지만 인상 뒤 S&P500은 5거래일간 4% 넘게 빠졌습니다.",
+  "check": "보도",
+  "src": "Fortune(inkl 게재)",
+  "url": "https://inkl.com/news/bill-ackman-is-worried-the-market-just-branded-the-feds-rate-hike-a-recession-sized-mistake-and-a-few-on-wall-street-are-inclined-to-agree",
+  "channel": "X(SNS)"
+ },
+ {
+  "id": "grantham-doac-1207",
+  "date": "2026-12-07",
+  "name": "제러미 그랜섬",
+  "role": "GMO 공동창업자",
+  "stance": "약세",
+  "topic": "AI 주식 70% 하락 ‘충분히 가능’…미국 밖 주식이 훨씬 싸다",
+  "summary": "팟캐스트 ‘Diary of a CEO’에서 AI 관련주가 70% 떨어지는 것도 충분히 가능하다고 말했습니다. 개인에게는 분산을 유지하고 채권·현금을 일부 들고, 훨씬 싼 미국 밖 주식을 고르라고 조언했습니다. 1989년 일본 버블 붕괴 뒤 20년 하락을 사례로 들었습니다.",
+  "check": "보도",
+  "src": "UNILAD Tech",
+  "url": "https://www.uniladtech.com/news/ai/jeremy-grantham-money-advice-ai-bubble-burst-660411-20261207",
+  "channel": "팟캐스트"
+ },
+ {
+  "id": "amato-nb-1211",
+  "date": "2026-12-11",
+  "name": "조 아마토",
+  "role": "뉴버거버먼 사장·주식 CIO",
+  "stance": "중립",
+  "topic": "‘AI 인프라 기업 이익은 2027년 둔화 가능’…활용 기업·에너지·소비재로 재조정",
+  "summary": "연간 전망 ‘Solving for 2027’에서 높은 기저 탓에 AI 인프라(enabler) 기업의 이익 증가가 2027년 둔화할 수 있다고 봤습니다. 다음 이익 물결은 AI를 활용하는 기업이라며 에너지·소비재·헬스케어 일부로 재조정을 제안했습니다. 구체 종목·목표치는 없습니다.",
+  "check": "보도",
+  "src": "Chip Dispatch(Seeking Alpha 인용, AI 작성 기사)",
+  "url": "https://chipdispatch.com/articles/neuberger-warns-ai-enabler-earnings-may-cool",
+  "channel": "전망 보고서"
+ },
+ {
+  "id": "ives-storm-1211",
+  "date": "2026-12-11",
+  "name": "댄 아이브스",
+  "role": "테크 애널리스트(Yorkville Ives)",
+  "stance": "경계",
+  "topic": "AI주 급락은 ‘퍼펙트 스톰, 5등급 허리케인’",
+  "summary": "CBS 인터뷰에서 연준 인상과 Nscale 공사 중단이 겹친 이번 주를 ‘퍼펙트 스톰’에 비유했습니다. 기사에 따르면 AI 설비 관련 부채는 8월까지 약 5,000억 달러(골드만삭스 추정) 발행됐습니다.",
+  "check": "보도",
+  "src": "CBS News",
+  "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+  "channel": "방송·인터뷰"
+ },
+ {
+  "id": "hambro-coc-1211",
+  "date": "2026-12-11",
+  "name": "에비 햄브로",
+  "role": "블랙록 테마·섹터 투자 총괄",
+  "stance": "경계",
+  "topic": "‘자본비용은 오를 것’…AI 부채 조달 부담",
+  "summary": "머스크가 ‘AI 부채 위기는 이미 왔다’고 쓴 뒤 나온 기사에서, 자본비용이 올라갈 것이라고 말했습니다. 같은 기사에서 모닝스타의 마이크 쿱은 신용 위험에 대한 보상이 아직 부족하다고 했습니다.",
+  "check": "보도",
+  "src": "Benzinga",
+  "url": "https://www.benzinga.com/markets/tech/26/12/64085310/elon-musk-sounded-the-alarm-on-ai-debt-what-it-means-for-big-tech-and-junk-borrowers",
+  "channel": "언론 인용"
+ },
+ {
   "id": "wilson-bull-1208",
   "date": "2026-12-08",
   "name": "마이크 윌슨",
@@ -999,19 +1064,6 @@
   "src": "Business Insider(AOL 전재)·Stocktwits",
   "url": "https://aol.com/articles/behold-bull-trap-michael-burry-173942000.html",
   "channel": "서브스택·X(보도)"
- },
- {
-  "id": "marks-1111",
-  "date": "2026-11-11",
-  "name": "하워드 막스",
-  "role": "오크트리 캐피털 공동창업자",
-  "stance": "신중",
-  "topic": "새 메모 'A Layman Thinks About AI'",
-  "summary": "막스는 11월 11일 고객 메모에서 AI를 비전문가의 겸손한 시각으로 다루며, 1조 달러대 AI 투자가 수익을 낼지는 사실상 알 수 없다고 봤습니다. 보도에 따르면 그는 승자를 가리기 가장 어려운 AI 종목에 시장이 프리미엄을 지불하고 있다고 지적하면서도, 버핏의 1979년 교훈처럼 불확실성이 장기 투자자에게는 기회가 될 수 있다고 덧붙였습니다.",
-  "check": "보도",
-  "src": "오크트리 메모(Benzinga 등 보도)",
-  "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
-  "channel": "고객 메모"
  },
  {
   "id": "gundlach-1113",

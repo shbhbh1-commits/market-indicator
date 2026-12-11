@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "kfood",
@@ -147,7 +147,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "macro_cli",
@@ -228,7 +228,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "build_start",
@@ -322,7 +322,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "refining",
@@ -377,7 +377,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "gas_coal",
@@ -398,7 +398,7 @@
     "invert": false,
     "raw": "상승 조짐",
     "read": "상승 조짐",
-    "cur": 2.27,
+    "cur": 11.47,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -449,9 +449,9 @@
    "천연가스 가격",
    "석탄 가격 뉴캐슬"
   ],
-  "prev_lamp": "꺼짐",
-  "new": true,
-  "asof": "2026-12-10"
+  "prev_lamp": "상승 조짐",
+  "new": false,
+  "asof": "2026-12-11"
  },
  {
   "id": "consumer",
@@ -532,7 +532,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "japan_yen",
@@ -553,7 +553,7 @@
     "invert": false,
     "raw": "상승 지속",
     "read": "상승 지속",
-    "cur": 0.32,
+    "cur": 0.91,
     "asof": "2026-12",
     "basis": "수준 (전년비 참고)",
     "kind": "수준 변화"
@@ -625,7 +625,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "build_unsold",
@@ -658,10 +658,10 @@
     "invert": false,
     "raw": "판단 보류",
     "read": "판단 보류",
-    "cur": null,
+    "cur": -0.05,
     "asof": null,
     "basis": "전월비(%)",
-    "kind": "수준 변화"
+    "kind": "신호"
    },
    {
     "ind": "mortgage",
@@ -706,7 +706,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "food_cost",
@@ -777,7 +777,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "machine_capex",
@@ -848,7 +848,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "paper_board",
@@ -924,7 +924,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "power_grid",
@@ -979,9 +979,9 @@
     "name": "구리 가격",
     "role": "확인",
     "invert": false,
-    "raw": "하락 조짐",
-    "read": "하락 조짐",
-    "cur": 0.78,
+    "raw": "하락 턴",
+    "read": "하락 턴",
+    "cur": -2.31,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -996,7 +996,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "semi_cycle",
@@ -1068,7 +1068,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "semi_equip",
@@ -1113,8 +1113,8 @@
     "invert": false,
     "raw": "상승 지속",
     "read": "상승 지속",
-    "cur": 59.7,
-    "asof": "2026-10",
+    "cur": 63.5,
+    "asof": "2026-11",
     "basis": "전년비(%)",
     "kind": "신호"
    }
@@ -1127,7 +1127,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "ship_price",
@@ -1190,7 +1190,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "kculture",
@@ -1267,7 +1267,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "battery_ev",
@@ -1326,7 +1326,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "ship_freight",
@@ -1359,7 +1359,7 @@
     "invert": false,
     "raw": "판단 보류",
     "read": "판단 보류",
-    "cur": 22.3,
+    "cur": 20.0,
     "asof": null,
     "basis": "전년비(%)",
     "kind": "신호"
@@ -1373,7 +1373,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  },
  {
   "id": "steel_spread",
@@ -1444,6 +1444,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-10"
+  "asof": "2026-12-11"
  }
 ]
