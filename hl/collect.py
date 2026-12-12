@@ -42,7 +42,7 @@ US_RULES = [
     ('기계·설비', ['machinery', 'industrial conglomerates', 'trading companies', 'electrical', 'diversified support']), ('건설·건자재', ['building', 'construction', 'homebuilding']), ('정유·에너지', ['oil', 'gas refining', 'coal']),
     ('철강·비철·소재', ['steel', 'copper', 'gold', 'aluminum', 'metals', 'mining', 'paper', 'packaging', 'containers']),
     ('제약·바이오·헬스', ['pharma', 'biotech', 'health', 'life sciences', 'managed']),
-    ('금융', ['bank', 'insurance', 'capital markets', 'asset management', 'exchanges', 'consumer finance', 'investment banking', 'transaction', 'financial', 'reinsurance', 'insurance brokers']),
+    ('금융', ['bank', 'insurance', 'capital markets', 'asset management', 'exchanges', 'consumer finance', 'investment banking', 'transaction', 'financial', 'reinsurance', 'insurance brokers', 'mortgage', 'multi-sector holdings']),
     ('화장품·음식료', ['personal care', 'food', 'soft drinks', 'brewers', 'distillers', 'tobacco', 'agricultural products']),
     ('운송·물류', ['air freight', 'airlines', 'rail', 'trucking', 'marine', 'cargo', 'logistics', 'passenger']),
     ('유틸리티', ['utilities', 'power producers', 'water']), ('부동산', ['reit', 'real estate']),
