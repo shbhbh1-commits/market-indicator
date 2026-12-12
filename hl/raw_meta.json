@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:54:48Z",
+ "generated": "2026-12-12T00:38:54Z",
  "universe": {
   "US": 500,
   "JP": 225,
@@ -21,10 +21,7 @@
  },
  "kr_min_mcap_eok": 3000,
  "unmapped": {
-  "US": [
-   "Commercial & Residential Mortgage Finance",
-   "Multi-Sector Holdings"
-  ],
+  "US": [],
   "JP": [
    "Trading Companies"
   ],
