@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "auto_export",
@@ -159,7 +159,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": true,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "build_start",
@@ -253,7 +253,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "refining",
@@ -315,7 +315,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "gas_coal",
@@ -389,7 +389,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "consumer",
@@ -470,7 +470,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "kfood",
@@ -539,7 +539,7 @@
   ],
   "prev_lamp": "상승 점등",
   "new": true,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "japan_yen",
@@ -632,7 +632,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "build_unsold",
@@ -713,7 +713,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "food_cost",
@@ -784,7 +784,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "machine_capex",
@@ -855,7 +855,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "paper_board",
@@ -931,7 +931,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "power_grid",
@@ -1003,7 +1003,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "semi_cycle",
@@ -1075,7 +1075,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "semi_equip",
@@ -1134,7 +1134,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "ship_price",
@@ -1197,7 +1197,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "kculture",
@@ -1274,7 +1274,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "battery_ev",
@@ -1333,7 +1333,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "ship_freight",
@@ -1380,7 +1380,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  },
  {
   "id": "steel_spread",
@@ -1451,6 +1451,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-13"
+  "asof": "2026-12-14"
  }
 ]
