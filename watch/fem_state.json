@@ -133,6 +133,103 @@
           }
         }
       ]
+    },
+    "2026-12-14": {
+      "note": "검색 3회(동일 쿼리). DART 7일(12/07~12/14) 신규 공시 0건(11/01~ 범위 조회로 쿼리 정상 확인). 인크루트 공고 3건이 이번에 처음 검색에 잡힘(게시 2026-10-26, 이전 실행에선 미검출 → 실제 신규 게시 아님, 기록상 신규). 모두 인천 남동구 생산·출하 직무, 고졸 신입/경력. 링커리어 6754927은 공고 아닌 뉴스(2026-11-18 '국내 기판 1·2위 기업에 AI 반도체용 FC-BGA 기판 검사장비 공급', 공시 아님)로 제외.",
+      "postings": [
+        {
+          "title": "[일자리매칭플랫폼] 생산 장비 출하 지원 업무 담당자",
+          "role": "물류관리/지게차(장비 포장·출하·반출입)",
+          "location": "인천 남동구",
+          "posted": "2026-10-26",
+          "status": "정규직, 마감 2026-12-25(조기마감 가능)",
+          "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2610260000294",
+          "source": "원문 확인(2026-12-14)",
+          "keywords": {
+            "HBM": false,
+            "FC-BGA": false,
+            "플럭스": false,
+            "반도체": false,
+            "웨이퍼": false,
+            "중국/해외출장": false,
+            "하이닉스": false,
+            "마이크론": false,
+            "Amkor": false,
+            "OSAT": false,
+            "SOCAMM": false,
+            "셋업/CS엔지니어": false
+          }
+        },
+        {
+          "title": "[일자리매칭플랫폼] 생산팀 전장파트 (배선 작업 및 디버깅)",
+          "role": "제품조립(반도체/SMT장비 전장 조립·배선, 셋업·디버깅)",
+          "location": "인천 남동구",
+          "posted": "2026-10-26",
+          "status": "계약직, 마감 2026-12-25(조기마감 가능)",
+          "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2610260000295",
+          "source": "원문 확인(2026-12-14)",
+          "keywords": {
+            "HBM": false,
+            "FC-BGA": false,
+            "플럭스": false,
+            "반도체": true,
+            "웨이퍼": false,
+            "중국/해외출장": false,
+            "하이닉스": false,
+            "마이크론": false,
+            "Amkor": false,
+            "OSAT": false,
+            "SOCAMM": false,
+            "셋업/CS엔지니어": true
+          }
+        },
+        {
+          "title": "[일자리매칭플랫폼] (주)펨트론 생산팀 기구파트 (기구조립 및 장비셋팅)",
+          "role": "제품조립(반도체 검사장비 프레임·커버 조립, 장비 셋팅)",
+          "location": "인천 남동구",
+          "posted": "2026-10-26",
+          "status": "정규직, 마감 2026-12-25(조기마감 가능)",
+          "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2610260000296",
+          "source": "원문 확인(2026-12-14)",
+          "keywords": {
+            "HBM": false,
+            "FC-BGA": false,
+            "플럭스": false,
+            "반도체": true,
+            "웨이퍼": false,
+            "중국/해외출장": false,
+            "하이닉스": false,
+            "마이크론": false,
+            "Amkor": false,
+            "OSAT": false,
+            "SOCAMM": false,
+            "셋업/CS엔지니어": "부분('장비 셋팅')"
+          }
+        },
+        {
+          "title": "[펨트론] 해외영업팀 채용",
+          "role": "영업/CS (장비 설치·시운전·트러블슈팅 지원 포함)",
+          "location": "서울 금천구 가산디지털1로 219",
+          "posted": null,
+          "status": "게시일·마감 미표기, 2026-12-14 확인 시 동일 내용",
+          "url": "https://kowork.kr/post/7372",
+          "source": "원문 확인(2026-12-14)",
+          "keywords": {
+            "HBM": false,
+            "FC-BGA": false,
+            "플럭스": false,
+            "반도체": true,
+            "웨이퍼": false,
+            "중국/해외출장": true,
+            "하이닉스": false,
+            "마이크론": false,
+            "Amkor": false,
+            "OSAT": false,
+            "SOCAMM": false,
+            "셋업/CS엔지니어": "부분(직종 영업/CS)"
+          }
+        }
+      ]
     }
   }
 }
