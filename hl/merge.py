@@ -1,5 +1,13 @@
 # raw_*.json + hl/reasons.json(Claude가 쓰는 사유·해설) → dash/hl_*.json
-import json, os
+import json, os, math
+def clean(o):
+    if isinstance(o, float) and not math.isfinite(o): return None
+    if isinstance(o, dict): return {k: clean(v) for k, v in o.items()}
+    if isinstance(o, list): return [clean(v) for v in o]
+    return o
+_dump = json.dump
+def _safe(o, f, **kw): _dump(clean(o), f, allow_nan=False, **kw)
+json.dump = _safe
 R = json.load(open('hl/reasons.json')) if os.path.exists('hl/reasons.json') else {}
 ev = R.get('events', {}); mv = R.get('movers', {}); sec = R.get('sectors', {})
 def load(n): return json.load(open(f'hl/raw_{n}.json'))

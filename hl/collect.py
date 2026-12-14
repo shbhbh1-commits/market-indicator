@@ -148,6 +148,8 @@ def naver(code):
     try:
         rows = json.loads(r.text.strip().replace("'", '"'))[1:]
         d = pd.DataFrame([{'d': pd.Timestamp(x[0]), 'h': x[2], 'l': x[3], 'c': x[4]} for x in rows if x[4]]).set_index('d')
+        # 거래정지일은 네이버가 고가·저가를 0으로 준다 → 종가로 채움(0 저가가 가짜 신저가·off_lo=Infinity를 만듦)
+        d.loc[d['h'] <= 0, 'h'] = d['c']; d.loc[d['l'] <= 0, 'l'] = d['c']
         return d
     except Exception: return None
 def fetch(uni, fn, sfx=''):
@@ -243,6 +245,7 @@ def main():
     meta = {'generated': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'universe': {m: len(P[m]) for m in P},
             'week': {m: [sorted(set().union(*[d.index for d in P[m].values()]))[-5].strftime('%Y-%m-%d'), sorted(set().union(*[d.index for d in P[m].values()]))[-1].strftime('%Y-%m-%d')] for m in P if P[m]},
             'kr_min_mcap_eok': KR_MIN, 'unmapped': {m: sorted({U[m][k]['sector'] for k in U[m] if U[m][k]['bucket'] == '상사·지주·기타'}) for m in U}, 'log': LOG[-40:]}
+    ev_rows = [r for r in ev_rows if all(isinstance(r[k], (int, float)) and math.isfinite(r[k]) for k in ('close', 'chg_w', 'off_hi', 'off_lo'))]
     for name, obj in (('hl_events', ev_rows), ('hl_sectors', sect), ('hl_weekly', weekly), ('hl_couple', cp), ('hl_lead', lead), ('hl_movers', mv_rows)):
         json.dump(obj, open(f'hl/raw_{name}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     json.dump(meta, open('hl/raw_meta.json', 'w'), ensure_ascii=False, indent=1)
