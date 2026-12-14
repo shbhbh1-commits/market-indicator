@@ -1,16 +1,11 @@
 {
- "checked_at": "2026-12-15 08:05 KST",
+ "checked_at": "2026-12-15 08:10 KST",
  "n_issues": 1,
  "issues": [
   {
    "level": "경고",
    "where": "소부장 수출",
    "what": "28/848640/202512-202611: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=60)\")"
-  },
-  {
-   "level": "정보",
-   "where": "GitHub Actions 조회",
-   "what": "'workflow_runs'"
   },
   {
    "level": "정보",
