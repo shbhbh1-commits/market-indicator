@@ -15,9 +15,9 @@ def months_back(n):
         out.append(f'{y}{m:02d}')
     return out[::-1]
 def fetch(sido,hs,a,b):
-    for t in range(3):
+    for t in range(5):
         try:
-            r=requests.get(API,params={'serviceKey':KEY,'strtYymm':a,'endYymm':b,'HsSgn':hs,'sidoCd':sido},timeout=60)
+            r=requests.get(API,params={'serviceKey':KEY,'strtYymm':a,'endYymm':b,'HsSgn':hs,'sidoCd':sido},timeout=(15,90))
             DEBUG.setdefault(f'{sido}_{hs}',r.text[:1500])
             x=ET.fromstring(r.content)
             code=(x.findtext('.//resultCode') or x.findtext('.//returnReasonCode') or '')
@@ -26,7 +26,7 @@ def fetch(sido,hs,a,b):
             rows=[{k:(it.findtext(k) or '').strip() for k in ('priodTitle','sggNm','hsSgn','expUsdAmt','expCnt','impUsdAmt')} for it in x.iter('item')]
             return rows,None
         except Exception as e:
-            err=repr(e)[:120]; time.sleep(3)
+            err=repr(e)[:120]; time.sleep(5+10*t)
     return None,err
 status={'key':bool(KEY),'errors':[],'calls':0}
 DEBUG={}
