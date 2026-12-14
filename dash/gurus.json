@@ -1,5 +1,31 @@
 [
  {
+  "id": "chanos-ai-returns-1211",
+  "date": "2026-12-11",
+  "name": "짐 채노스",
+  "role": "채노스앤컴퍼니 설립자(공매도 투자자)",
+  "stance": "경계",
+  "topic": "‘AI 투자가 충분한 수익을 낼지 의문’…우려는 2027년 엔비디아 등 공급사로 번질 수 있다",
+  "summary": "블룸버그 인터뷰에서 올해 약 1조 달러, 내년 약 1.5조 달러로 예상되는 AI 설비투자가 그만한 이익을 낼지 의문을 제기했습니다. 한 대형은행의 AI 이익 효과가 약 1%라는 점을 들어 S&P500 전체로는 300억~600억 달러 추가 이익에 그칠 수 있다고 계산했고, 엔비디아와 고객사 간 수익 공유 계약도 지적했습니다. 본인 회사는 일부 종목을 공매도하면서 지수를 사서 헤지하고 있다고 밝혔습니다.",
+  "check": "보도",
+  "src": "Wisevoter(TokenPost 인용, 블룸버그 인터뷰)",
+  "url": "https://wisevoter.com/world/us/2026/12/11/chanos-questions-ai-investment-returns",
+  "channel": "인터뷰(블룸버그)"
+ },
+ {
+  "id": "muhlenkamp-ai-exit-1202",
+  "date": "2026-12-02",
+  "name": "제프 뮬렌캠프",
+  "role": "뮬렌캠프 펀드(MUHLX) 운용역",
+  "stance": "경계",
+  "topic": "‘AI 정점은 아마 지났다’…AI 인프라 거래에서 빠졌고 청산은 1~2년 갈 것",
+  "summary": "비즈니스인사이더 인터뷰에서 AI 인프라 매매에서 이미 빠져나왔고 그 되돌림이 1~2년 이어질 수 있다고 봤습니다. 브로드컴은 지난해 가을, 마스텍은 2026년 1분기 말쯤 팔아 각각 400% 넘는 수익을 냈다고 했으며, 주문잔고 숫자를 믿지 않고 오라클 CDS 상승을 조기 경고로 꼽았습니다. 9월 말 기준으로는 뉴몬트(6.5%)·애그니코이글·로열골드 등 금 관련주를 화폐가치 하락 헤지로 들고 있습니다.",
+  "check": "보도",
+  "src": "Business Insider(야후 게재)",
+  "url": "https://sg.finance.yahoo.com/news/market-beating-fund-manager-warns-101001995.html",
+  "channel": "인터뷰(비즈니스인사이더)"
+ },
+ {
   "id": "ackman-recession-1211",
   "date": "2026-12-10",
   "name": "빌 애크먼",
@@ -949,19 +975,6 @@
   "channel": "13F 공시(보도)"
  },
  {
-  "id": "burry-1112n",
-  "date": "2026-11-12",
-  "name": "마이클 버리",
-  "role": "전 사이언 에셋",
-  "stance": "신중",
-  "topic": "엔비디아: '스캔들이 사업 경제성 크게 훼손', 단기 반등은 예상",
-  "summary": "서브스택에서 시장이 엔비디아에 등을 돌린 속도에 놀랐다면서도, 경영진 스캔들이 사업에 큰 타격을 줄 것이라고 했고 AI 기업 상호 투자를 비판했습니다. 11/10 글에선 장기 보유는 원치 않지만 곧 반등 트레이드가 나올 수 있다고 봤고, 나스닥100·반도체 ETF·오라클·팔란티어 풋을 보유 중이라고 전해졌습니다.",
-  "check": "보도",
-  "src": "24/7 Wall St.·TheStreet(Yahoo 게재)",
-  "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-says-nvidia-biggest-173049740.html",
-  "channel": "본인 서브스택(보도)"
- },
- {
   "id": "druck-1117",
   "date": "2026-11-17",
   "name": "스탠리 드러켄밀러",
@@ -1038,45 +1051,6 @@
   "src": "CNBC",
   "url": "https://www.cnbc.com/2026/11/16/treasury-yields-bonds-inflation.html",
   "channel": "공개 발언(보도)"
- },
- {
-  "id": "ackman-1114",
-  "date": "2026-11-14",
-  "name": "빌 애크먼",
-  "role": "퍼싱스퀘어 캐피털 CEO",
-  "stance": "신중",
-  "topic": "하이퍼스케일러 컨센서스의 '괴리'",
-  "summary": "애크먼은 3분기 주주서한에서 아마존·MS·메타·알파벳에 대한 컨센서스가 높은 설비투자 강도는 유지된다고 보면서 매출 성장 가속은 거의 반영하지 않는다고 지적했습니다. 그는 AI 데이터센터 1GW에 400억~500억 달러가 들고 연 150억~200억 달러 매출이 나와 투하자본수익률이 15~25% 수준이라고 추산했습니다.",
-  "check": "보도",
-  "src": "The Motley Fool",
-  "url": "https://www.fool.com/investing/2026/11/14/bill-ackman-huge-disconnect-wall-street-expectations-for-hyperscalers/",
-  "channel": "주주서한(보도)"
- },
- {
-  "id": "burry-1112",
-  "date": "2026-11-12",
-  "name": "마이클 버리",
-  "role": "사이언 자산운용 창업자",
-  "stance": "약세",
-  "topic": "'Behold the bull-trap' — 나스닥100 풋 2배",
-  "summary": "버리는 11월 12일 서브스택 글에서 나스닥100이 27,000선에서 반등하자 2027년 초 만기·약 20% 외가격 풋 포지션을 두 배로 늘렸고, 10월 6일 고점을 2000년 3월식 꼭지로 봤습니다. 반도체 ETF(SMH) 풋도 다시 늘렸으며 2027년 칩주 하락을 예상했고, 같은 날 엔비디아에는 기계적 매수세가 받치고 있다며 승계 계획을 문제 삼았습니다.",
-  "check": "보도",
-  "src": "Business Insider(AOL 전재)·Stocktwits",
-  "url": "https://aol.com/articles/behold-bull-trap-michael-burry-173942000.html",
-  "channel": "서브스택·X(보도)"
- },
- {
-  "id": "gundlach-1113",
-  "date": "2026-11-13",
-  "name": "제프리 건들락",
-  "role": "더블라인 캐피털 CEO",
-  "stance": "약세",
-  "topic": "미국 증시는 '속이 빈 나무'",
-  "summary": "건들락은 미국 증시가 겉으로는 평온하지만 속은 썩어가는 '속 빈 나무' 같다며, 약세가 빅테크를 넘어 시장 전반으로 번지고 있다고 경고했습니다. 지수 표면 아래 종목들의 체력 약화를 위험 신호로 봤습니다.",
-  "check": "보도",
-  "src": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/11/13/billionaire-jeffrey-gundlach-calls-the-stock-market-a-hollow-tree-as-weakness-spreads-beyond-big-tech/",
-  "channel": "언론 보도"
  },
  {
   "id": "qs-2026-11-09-0",
