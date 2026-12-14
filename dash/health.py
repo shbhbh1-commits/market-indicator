@@ -8,9 +8,15 @@ def bdays(d):
         x += dt.timedelta(days=1)
         if x.weekday() < 5: n += 1
     return n
+def _bad_const(c): raise ValueError(f'JSON 규격 밖 값 {c} (대시보드가 이 파일을 못 읽음)')
 def load(p):
-    try: return json.load(open(p))
+    try: return json.load(open(p), parse_constant=_bad_const)
     except Exception as e: issues.append({'level': '심각', 'where': p, 'what': f'파일 읽기 실패: {e}'}); return None
+# 대시보드에 올라가는 dash/*.json 전부: 브라우저는 Infinity·NaN 이 든 JSON 을 못 읽는다(2026-12-15 hl_events 사고)
+import glob as _g
+for _p in sorted(_g.glob('dash/*.json')):
+    try: json.load(open(_p), parse_constant=_bad_const)
+    except Exception as _e: issues.append({'level': '심각', 'where': _p, 'what': f'대시보드 로드 불가: {_e}'[:160]})
 def maxdate(obj):
     ds = re.findall(r'20\d\d-\d\d-\d\d', json.dumps(obj, ensure_ascii=False)); return dt.date.fromisoformat(max(ds)) if ds else None
 # 1) 유동성·거시
