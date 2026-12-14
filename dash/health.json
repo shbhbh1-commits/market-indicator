@@ -1,12 +1,7 @@
 {
- "checked_at": "2026-12-15 08:10 KST",
- "n_issues": 1,
+ "checked_at": "2026-12-15 08:17 KST",
+ "n_issues": 0,
  "issues": [
-  {
-   "level": "경고",
-   "where": "소부장 수출",
-   "what": "28/848640/202512-202611: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=60)\")"
-  },
   {
    "level": "정보",
    "where": "산업 지표 · 담배 판매량(일반·궐련형 전자)",
