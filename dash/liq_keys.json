@@ -11,10 +11,10 @@
  {
   "source": "한국은행 ECOS",
   "key": "ECOS_API_KEY",
-  "registered": "미등록",
-  "state": "미등록 · 공개 경로로 우회 수집 중(느림)",
+  "registered": "등록",
+  "state": "등록됨 · 정상 수집",
   "affect": "한국 국고채 금리·장단기 금리차(키 없으면 공개 sample 키로 느리게 수집)",
   "issue_at": "https://ecos.bok.or.kr/api/#/AuthKeyApply",
-  "ok": false
+  "ok": true
  }
 ]
