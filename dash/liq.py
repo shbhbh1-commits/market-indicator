@@ -415,7 +415,7 @@ def main():
         return '', ''
     ser = {}
     for r0 in rows: ser.setdefault(r0['id'], {})[r0['date']] = r0['value']
-    S = {k: pd.Series(v).sort_index() for k, v in ser.items()}
+    S = {k: pd.Series(list(v.values()), index=pd.to_datetime(list(v.keys()))).sort_index() for k, v in ser.items()}
     for x in summ:
         if x['id'] in ('us_curve', 'us_curve3m', 'kr_curve', 'kr_curve3') and x['id'] in S:
             s = S[x['id']]; short = S.get('us_2y' if x['id'].startswith('us') else 'kr_2y')
