@@ -256,6 +256,34 @@ def kr_credit_ratio():
 # ---------------- 지표 정의 ----------------
 # group, id, 제목, 부제, 단위, 위험방향(+1=오를수록 위험, -1=내릴수록 위험), 절대 경보선, 출처, 주기(D/W/M/Q), 수집 함수
 L = lambda f: f
+ECOS_ITEMS = {'2Y': '010195000', '3Y': '010200000', '10Y': '010210000'}  # 한국은행 817Y002 시장금리(일별) = 금투협 최종호가수익률
+_ECOS = {}
+def ecos(item, old_ids=()):
+    """한국은행 ECOS 국고채 금리. ECOS_API_KEY 가 없으면 공개 sample 키(1회 10행)로 14일씩 나눠 받는다.
+    이미 쌓인 이력이 있으면 최근 30일만 다시 받는다(ACCUM)."""
+    if item in _ECOS: return _ECOS[item]
+    key = os.environ.get('ECOS_API_KEY', '').strip() or 'sample'
+    start = START_D
+    if old_ids: start = max(START_D, dt.date.fromisoformat(max(old_ids)) - dt.timedelta(days=30))
+    out, a = {}, start
+    step = 300 if key != 'sample' else 13
+    while a <= TODAY:
+        b = min(TODAY, a + dt.timedelta(days=step))
+        n = 1000 if key != 'sample' else 10
+        u = f'https://ecos.bok.or.kr/api/StatisticSearch/{key}/json/kr/1/{n}/817Y002/D/{a:%Y%m%d}/{b:%Y%m%d}/{ECOS_ITEMS[item]}'
+        j = requests.get(u, headers=UA, timeout=40).json()
+        for r in (j.get('StatisticSearch') or {}).get('row', []):
+            try: out[pd.Timestamp(r['TIME'])] = float(r['DATA_VALUE'])
+            except Exception: pass
+        if 'RESULT' in j and 'INFO-200' not in json.dumps(j['RESULT']): raise RuntimeError(f"ECOS {j['RESULT']}")
+        a = b + dt.timedelta(days=1)
+    if not out: raise RuntimeError('ECOS 자료 없음')
+    s = pd.Series(out).sort_index(); _ECOS[item] = s
+    note(f'ECOS 국고채 {item}: {len(s)}일, 최근 {s.index[-1].date()} {s.iloc[-1]} (키: {"등록" if key != "sample" else "sample"})')
+    return s
+def kr_spread(long, short, o, k):
+    return (ecos(long, o.get(k, {}).keys()) - ecos(short, o.get(k, {}).keys())).dropna() * 100
+
 SERIES = [
     ('us_credit', 'us_hy', '미국 하이일드 스프레드', 'ICE BofA HY OAS', 'bp', 1, 500, 'FRED', 'D', lambda o: fred('BAMLH0A0HYM2', START_D) * 100),
     ('us_credit', 'us_ig', '미국 투자등급 스프레드', 'ICE BofA IG OAS', 'bp', 1, None, 'FRED', 'D', lambda o: fred('BAMLC0A0CM', START_D) * 100),
@@ -278,17 +306,22 @@ SERIES = [
     ('us_labor', 'us_m2', 'M2 통화량 (전년비)', '시중 유동성', '%', -1, None, 'FRED', 'M', lambda o: yoy(fred('M2SL', START_L))),
     ('jp', 'jp_2y', '일본 2년 국채금리', '일본은행 정책금리 기대', '%', 1, None, '일본 재무성', 'D', lambda o: jgb()['2Y']),
     ('jp', 'jp_10y', '일본 10년 국채금리', '엔 캐리·해외자금 환류 변수', '%', 1, None, '일본 재무성', 'D', lambda o: jgb()['10Y']),
+    ('kr_rates', 'kr_curve', '한국 10년 − 2년', '국고채 장단기 금리차 · 2024-09 이후 첫 역전(2026-12-11)', 'bp', -1, 0, '한국은행 ECOS', 'D', lambda o: kr_spread('10Y', '2Y', o, 'kr_curve')),
+    ('kr_rates', 'kr_curve3', '한국 10년 − 3년', '국내에서 흔히 쓰는 장단기 금리차', 'bp', -1, 0, '한국은행 ECOS', 'D', lambda o: kr_spread('10Y', '3Y', o, 'kr_curve3')),
+    ('kr_rates', 'kr_2y', '한국 국고채 2년', '한은 기준금리 경로 기대', '%', 1, None, '한국은행 ECOS', 'D', lambda o: ecos('2Y', o.get('kr_2y', {}).keys())),
+    ('kr_rates', 'kr_10y', '한국 국고채 10년', '성장·물가 기대', '%', 1, None, '한국은행 ECOS', 'D', lambda o: ecos('10Y', o.get('kr_10y', {}).keys())),
     ('kr', 'kr_deposit', '투자자예탁금', '증시 대기자금 · 조원', '조원', -1, None, '금융투자협회', 'D', lambda o: kr_dep() / 1e6),
     ('kr', 'kr_credit', '신용거래융자 잔고', '빚투 규모 · 조원', '조원', 1, None, '금융투자협회', 'D', lambda o: kr_cr() / 1e6),
     ('kr', 'kr_margin', '미수금 반대매매 금액', '하루 강제청산 규모 · 억원', '억원', 1, None, '금융투자협회', 'D', lambda o: kofia()['TMPV6'] / 100),
     ('kr', 'kr_cratio', '신용잔고 ÷ 예탁금', '레버리지 과열도 · %', '%', 1, None, '금융투자협회', 'D', lambda o: kr_credit_ratio()),
 ]
-ACCUM = {'vkospi'}   # 매일 받은 값을 이력에 쌓는 지표(나머지는 매번 전체를 다시 받음)
+ACCUM = {'vkospi', 'kr_curve', 'kr_curve3', 'kr_2y', 'kr_10y'}   # 매일 받은 값을 이력에 쌓는 지표(나머지는 매번 전체를 다시 받음)
 # 주기별: (짧은 변화 일수, 라벨, 긴 변화 일수, 라벨, 백분위 기간(일), 보관 기간(일))
 FREQ = {'D': (7, '1주', 30, '1개월', 365, 400), 'W': (7, '1주', 91, '3개월', 365 * 3, 365 * 5),
         'M': (35, '전월', 365, '1년', 365 * 3, 365 * 5), 'Q': (95, '전분기', 365, '1년', 365 * 5, 365 * 6)}
 
-KEYS = [('FRED', 'FRED_API_KEY', '미국 신용·금리·물가·고용 전부', 'https://fredaccount.stlouisfed.org/apikeys')]
+KEYS = [('FRED', 'FRED_API_KEY', '미국 신용·금리·물가·고용 전부', 'https://fredaccount.stlouisfed.org/apikeys'),
+        ('한국은행 ECOS', 'ECOS_API_KEY', '한국 국고채 금리·장단기 금리차(키 없으면 공개 sample 키로 느리게 수집)', 'https://ecos.bok.or.kr/api/#/AuthKeyApply')]
 SRCKEY = {'FRED': 'FRED_API_KEY'}
 
 USED_ALT = set()
@@ -360,6 +393,35 @@ def main():
             if line is not None and sign * (Lv - line) > 0: why.append(f'경보선 {line} {"초과" if sign > 0 else "하회"}')
             r['alert'] = bool(why); r['why'] = ' · '.join(why)
         summ.append(r)
+
+    # 장단기 금리차 신호(병훈님 지시 2026-12-15): ① 역전 진입 ② 역전 후 재확대(불 스티프닝 = 역사적으로 침체 직전 구간)
+    def curve_state(s, short):
+        if len(s) < 15: return '', ''
+        last, prev = float(s.iloc[-1]), float(s.iloc[-2])
+        win = s[s.index > s.index[-1] - pd.Timedelta(days=180)]
+        mn = float(win.min()); rise10 = float(s.iloc[-1] - s.iloc[-11])
+        if mn < 0 and last - mn >= 30 and rise10 >= 20:
+            kind = ''
+            if short is not None and len(short) > 11:
+                ds = float(short.iloc[-1] - short.iloc[-11]); kind = ' · 단기금리 하락 주도(불 스티프닝)' if ds < 0 else ' · 장기금리 상승 주도(베어 스티프닝)'
+            return '재확대', f'역전 후 재확대 {mn:+.0f}→{last:+.0f}bp(10거래일 +{rise10:.0f}bp){kind}'
+        if last < 0:
+            neg = 0
+            for v in s.iloc[::-1]:
+                if v < 0: neg += 1
+                else: break
+            return '역전', ('역전 진입' if prev >= 0 else f'역전 {neg}거래일째') + f' {last:+.0f}bp'
+        if last <= 15: return '근접', f'역전까지 {last:.0f}bp'
+        return '', ''
+    ser = {}
+    for r0 in rows: ser.setdefault(r0['id'], {})[r0['date']] = r0['value']
+    S = {k: pd.Series(v).sort_index() for k, v in ser.items()}
+    for x in summ:
+        if x['id'] in ('us_curve', 'us_curve3m', 'kr_curve', 'kr_curve3') and x['id'] in S:
+            s = S[x['id']]; short = S.get('us_2y' if x['id'].startswith('us') else 'kr_2y')
+            st, txt = curve_state(s, short); st0, _ = curve_state(s.iloc[:-1], None if short is None else short.iloc[:-1])
+            x['signal'] = txt; x['signal_state'] = st; x['signal_new'] = bool(st in ('역전', '재확대') and st != st0)
+            if txt: x['why'] = ' · '.join([t for t in (txt, x['why']) if t]); x['alert'] = x['alert'] or st in ('역전', '재확대')
     json.dump(rows, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
     json.dump(summ, open(os.path.join(HERE, 'liq_summary.json'), 'w'), ensure_ascii=False, indent=0)
     json.dump({'run': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'log': log}, open(os.path.join(HERE, 'liq_log.json'), 'w'), ensure_ascii=False, indent=1)
