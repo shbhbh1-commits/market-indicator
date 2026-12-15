@@ -1,100 +1,110 @@
 {
- "date": "2026-12-15",
- "session": "미국 12/14(월) 정규장 · 한국 12/14(월)",
- "headline": "아침 반등이 오후 투매로 — 엔비디아 수출통제 의혹·은행주 약세장·연준 추가 인상 부담에 S&P −1.15%, SOX −3.1%",
- "lead": "월요일 미국장은 나스닥이 장중 +1.4%까지 올랐다가 −1.18%로 마감한 ‘실패한 반등’이었습니다. 젠슨 황 CEO 관련 보도로 엔비디아 수출통제 준수 의구심이 커지며 엔비디아가 −3.1%, 필라델피아반도체지수가 −3.1% 빠졌고, 금요일 약세장에 들어선 은행주가 더 밀렸습니다. 10년물은 4.86%로 오히려 내렸는데도 주식이 빠져, 이번 하락은 금리보다 AI 자금조달·신용 불안 쪽 성격이 강합니다. 장 마감 뒤 오라클이 예상을 웃돈 실적으로 시간외 약 4% 올랐고, 오늘(12/15)은 앤트로픽 보호예수 해제와 미국 PPI가 대기합니다.",
+ "date": "2026-12-16",
+ "session": "미국 12/15(화) 정규장 · 한국 12/15(화)",
+ "headline": "근원 PPI +0.4%·윌리엄스 ‘내년 추가 긴축’에 S&P −1.30%·다우 −1.62% — 엔비디아 중국 출하 중단(−3.6%)까지 겹쳐 다우·나스닥 연간 마이너스",
+ "lead": "화요일 미국장은 물가와 연준이 주도한 하락이었습니다. 11월 PPI 헤드라인은 −0.1%였지만 AI 하드웨어 가격 급등으로 근원이 +0.4%(예상 +0.2%) 올랐고, 뉴욕 연준 윌리엄스 총재가 ‘내년 추가 긴축이 적절할 것’이라고 말하면서 1월 인상 확률이 80~85%로 굳어졌습니다. 여기에 로이터가 엔비디아의 중국용 규정 준수 칩 출하 중단을 보도해 엔비디아가 −3.6%(119.22달러, RSI 29.4로 과매도 진입)였습니다. 특이한 점은 테크(−0.8%)보다 에너지·소재·산업재·금융이 더 빠져 다우(−1.62%)가 나스닥(−0.87%)의 약 2배 하락했다는 것으로, 우려가 ‘AI’에서 ‘긴축발 경기 둔화’로 넓어졌습니다. 오라클은 실적 호조로 +9.9% 역행했습니다.",
  "moves": [
   {
    "name": "S&P500",
-   "chg": "−1.15%",
-   "note": "6,984.58 · RSI 34.0 · 7,000선 하회"
+   "chg": "−1.30%",
+   "note": "6,893.46 · RSI 31.1 · 2025년 종가(6,845.50)까지 약 48p"
   },
   {
    "name": "나스닥 종합",
-   "chg": "−1.18%",
-   "note": "23,308.75 · 나스닥100 −1.37%(25,951.63, 야후 종가)"
+   "chg": "−0.87%",
+   "note": "23,106.43 · 연초 대비 −0.6% · 나스닥100 −0.9%(25,728.48, 야후 종가)"
   },
   {
    "name": "다우",
-   "chg": "−1.01%",
-   "note": "48,499.55"
+   "chg": "−1.62%",
+   "note": "47,713.51 · 5거래일 연속 하락·연초 대비 −0.7%"
   },
   {
    "name": "러셀2000",
-   "chg": "−0.82%",
-   "note": "2,624.57"
+   "chg": "−1.34%",
+   "note": "2,585.55 · RSI 32.8"
   },
   {
    "name": "필라델피아반도체(SOX)",
-   "chg": "−3.1%",
-   "note": "8,886.08 · RSI 42.7(야후 종가 계산)"
+   "chg": "−0.5%",
+   "note": "RSI 42.3(야후 종가 계산)"
   },
   {
    "name": "VIX",
-   "chg": "+5.4%",
-   "note": "24.50(마감 기준 보도) · VIX/VIX3M 0.98"
+   "chg": "+2.9~3.2%",
+   "note": "25.32~25.40(보도 간 차이) · VIX/VIX3M 0.98"
   },
   {
    "name": "미 10년물",
-   "chg": "−2~5bp",
-   "note": "4.86~4.88%"
+   "chg": "−2bp",
+   "note": "4.84% · 2년물 −5bp 4.67%"
   },
   {
    "name": "WTI(1월물)",
-   "chg": "+0.27%",
-   "note": "77.41달러"
+   "chg": "−1.9%",
+   "note": "76.08달러 · 4개월 최저"
   },
   {
-   "name": "코스피(12/14)",
-   "chg": "+1.3%",
-   "note": "5,131.24 · 금요일 −5.36% 뒤 반등"
+   "name": "코스피(12/15)",
+   "chg": "−2.36%",
+   "note": "5,010.04 · 장중 4,899.99 · 외국인 2.8조 순매도"
   }
  ],
- "movers": "오름: 데이터독 +6.44%, 테슬라 +3.84%(스페이스X 합병 무산 뒤 반등·중국 FSD 확대 보도), 오라클 장중 +1~4%·시간외 약 +4%, 앤트로픽 소폭 상승(주관사 5곳 ‘매수’ 개시). 내림: RH 약 −9%(구겐하임 하향), 루시드 −7.38%(리콜), 스텔란티스 −7%(북미 9개 공장 가동 중단), 보잉 −5.44%(777X 엔진 수정안 검증 실패), 메타 −4.0%, 엔비디아 −3.1%, JP모건 약 −3%, 마이크로소프트 −2.7%, 마이크론 −2.26%. 업종은 유틸리티가 가장 강했고 금융이 가장 약했습니다.",
+ "movers": "오름: 오라클 +9.9%(108.32달러, FQ2 예상 상회), 데이터독 장중 약 +7%. 내림: 화이자 −4.9%(2027년 매출 가이던스 580억~610억 달러로 하향), 코인베이스 장중 −5.1%(S&P 최약), 익스피디아 장중 −4.5%(제프리스 ‘보유’ 하향), 엔비디아 −3.6%(중국 출하 중단 보도), 로빈후드 장중 −3.8%. 다우에선 암젠·IBM·비자·아멕스가 장중 1.6~2.8% 빠져 지수를 끌어내렸습니다. 업종은 11개 모두 하락, 에너지 −2.3%·소재 −2.2%가 가장 약했고 기술 −0.8%가 가장 덜 빠졌습니다.",
  "drivers": [
   {
    "rank": 1,
    "weight": "핵심",
-   "title": "엔비디아 ‘정책 리스크’ — 수출통제 준수 의구심과 17일 러트닉 증언",
-   "detail": "로이터는 젠슨 황 CEO와 중국 정보기관 연계 의혹 기술 임원의 관계가 알려지며 엔비디아 수출통제에 대한 의문이 커졌다고 전했습니다. 엔비디아는 지연 제출한 분기 보고서에서 AI 자금조달 위험을 처음 명시했고, 러트닉 상무장관은 17일 상원에서 중국의 엔비디아 칩 입수 경위를 증언합니다.",
-   "path": "규제·평판 불확실성 → AI 대장주 할인 → SOX·메타·MS 등 AI 대형주 동반 매도",
-   "src": "Reuters(Virginia Business 게재)",
-   "url": "https://virginiabusiness.com/wall-street-falls-nvidia-export-concerns-chip-stocks/",
-   "check": "원문"
+   "title": "근원 PPI +0.4%(예상 +0.2%) — AI 하드웨어 가격이 물가를 밀어올림",
+   "detail": "헤드라인은 에너지(−6.8%) 덕에 −0.1%였지만 식품·에너지·유통 제외 근원은 전월비 +0.4%, 전년비 +4.9%였고 최종수요 전년비는 5.7%였습니다. 기사들은 AI 하드웨어 가격의 기록적 상승을 근원 상승 원인으로 꼽았습니다.",
+   "path": "근원 물가↑ → 1월 인상 확률 80~85% → 할인율·경기 둔화 우려 → 경기민감주·가치주 동반 하락",
+   "src": "STL.News(BLS 인용)·TheStreet Pro",
+   "url": "https://stl.news/stock-market-today-update-december-15-2026-830-am-et",
+   "check": "보도"
   },
   {
    "rank": 2,
    "weight": "핵심",
-   "title": "은행주 약세장 — AI 부채 불안이 금융으로 번짐",
-   "detail": "S&P500 은행지수가 금요일 약세장 진입을 확인했고 월요일 JP모건 약 −3%, BofA·웰스파고 각 약 −2%로 더 빠졌습니다. 지역은행 ETF는 10일 연속 하락 뒤 장 초반 반등했지만 지키지 못했습니다. FRED 하이일드 스프레드는 380bp(12/11)로 1년 최고권입니다.",
-   "path": "AI 데이터센터 대출·신용 우려 + 평탄한 수익률곡선(10년−2년 14bp) → 은행 이익 압박 → 금융주 매도",
-   "src": "Reuters · Vista Partners · FRED",
-   "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/",
-   "check": "원문"
+   "title": "윌리엄스 뉴욕 연준 총재 ‘내년 추가 긴축 적절’ + JP모건·제프리스 목표가 하향",
+   "detail": "윌리엄스는 물가가 너무 높고 AI 가격 압력이 지속적 요인이 됐다며 2% 복귀를 2029년으로 봤습니다. 같은 날 JP모건은 2027년 S&P 목표를 8,200→7,700, 제프리스는 9,000→8,200으로 낮췄습니다.",
+   "path": "연준 2인자 매파 발언 → 12/9 인상 후 ‘한 번으로 끝’ 기대 소멸 → 연말 랠리 기대 후퇴 → 지수 전반 매도",
+   "src": "The Company Chronicle·TheStreet Pro",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
+   "check": "보도"
   },
   {
    "rank": 3,
-   "weight": "배경",
-   "title": "연준 ‘더 올린다’ — 1월 추가 인상 확률 약 85%",
-   "detail": "연준은 지난주 기준금리를 4.00~4.25%로 0.25%p 올렸고 2027년 최소 두 차례 추가 인상을 시사했습니다. 무살렘 세인트루이스 연은 총재는 정책이 더 긴축적이어야 한다고 말했고, CME 페드워치는 1월 인상 확률을 약 85%로 반영합니다.",
-   "path": "추가 인상 예고 → 성장 둔화 우려(장기금리는 오히려 하락) → 경기민감·금융주 약세, 유틸리티로 피난",
-   "src": "Vista Partners · Yahoo Finance",
-   "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/",
+   "weight": "핵심",
+   "title": "엔비디아, 규정 준수 중국용 칩(L20·RTX Pro 5000·6000D) 출하 중단",
+   "detail": "로이터 단독: 사유·기간은 미공개. 12월 RTX Pro 5500 소량 출하 계획도 취소했습니다. 10월 분기 중국·홍콩 매출은 110.5억 달러였고, 칩 우회 반입 의혹으로 미 의회 압박이 커진 상황입니다. 트럼프–시진핑 만찬(12/15 밤)과 1/10 무역휴전 만료가 걸려 있습니다.",
+   "path": "중국 매출 공백 우려 → 엔비디아 −3.6%(과매도) → AI 대장주 실적 추정 하향 압력 → 코스피 반도체 외국인 매도로 전이",
+   "src": "Reuters(야후 게재)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
    "check": "원문"
   },
   {
    "rank": 4,
    "weight": "배경",
-   "title": "수급 — 앤트로픽 3억 주 보호예수 해제·금요일 트리플위칭",
-   "detail": "화요일 앤트로픽 주식 3억 주 이상이 매도 가능해지고, 금요일은 분기 옵션 동시만기입니다. 장 초반 반등을 오후에 판 흐름은 이벤트를 앞둔 포지션 축소와 맞습니다.",
-   "path": "대형 AI 주식 공급 증가 예상 + 만기 전 헤지 조정 → AI 관련주 반등 시 차익 매도",
-   "src": "Vista Partners · Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "title": "유가 4개월 최저(WTI 76.08달러) — 에너지 −2.3%로 업종 최약",
+   "detail": "호르무즈 공격 경보에도 원유 흐름이 유지되고 2027년 공급과잉 우려가 커지며 WTI·브렌트가 1.9%씩 내렸습니다.",
+   "path": "유가↓ → 에너지·소재 이익 추정↓ → 다우·가치주 낙폭 확대(다우가 나스닥의 약 2배 하락)",
+   "src": "Rigzone(블룸버그)",
+   "url": "https://www.rigzone.com/news/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article",
    "check": "원문"
+  },
+  {
+   "rank": 5,
+   "weight": "배경",
+   "title": "자금 흐름: 투자등급 채권형 4주 190억 달러 유출, BofA ‘인하 전환 때까지 위험회피’",
+   "detail": "BofA 하트넷은 주식형 약 1,000억 달러 유출이 바닥 조건이라고 봤고, 장중 S&P500 종목 중 22%만 올랐습니다(12:15 ET). 이번 주 금요일은 트리플위칭입니다.",
+   "path": "채권형 자금 이탈·회사채 스프레드 확대 → AI 기업 조달비용↑ → 연말 수급 공백 속 반등 매수 약화",
+   "src": "Stocktwits·TheStreet Pro",
+   "url": "https://stocktwits.com/news-articles/markets/equity/bofa-s-hartnett-says-wait-for-fed-rate-cuts-before-buying-risk-assets-flags-ai-debt-crisis-risk/cN58QkAR9yn",
+   "check": "보도"
   }
  ],
- "rates_note": "10년물은 4.86%(−2~5bp)로 내렸고 10년 실질금리 2.79%(12/11, 경보선 2.0 초과)는 높은 수준에서 횡보했습니다. 나스닥100(−1.37%)이 다우(−1.01%)보다 더 빠졌지만 유틸리티가 강하고 금융이 가장 약했습니다. 금리가 내리는데 주식이 빠진 만큼 ‘금리발 멀티플 조정’보다는 AI 자금조달·은행 신용 불안이 섞인 ‘신용발 + 정책발(엔비디아 수출통제)’ 하락으로 판단합니다. 10년−2년 14bp로 곡선이 평탄해 연준 추가 인상이 경기 둔화로 이어질 수 있다는 우려가 깔려 있습니다.",
- "dash_read": "CNN 공포탐욕 23.9(극단적 공포, 12/14 마감)로 전일 24.5에서 소폭 내렸고 1주 전 31.3, 1개월 전 37.4보다 낮습니다. 하위지표 중 시장 모멘텀 1.4·정크본드 수요 5.4·안전자산 수요 8.4·풋/콜 19.2가 모두 극단적 공포이고, 시장 폭 49.4·VIX 50은 중립입니다. VIX 24.61(경계), VIX/VIX3M 0.98로 콘탱고는 유지했지만 VIX9D/VIX 1.03으로 단기 불안이 커졌습니다. HYG/IEF 1개월 −0.9%로 ETF 기준 신용경색 신호는 아직 없지만, FRED HY 스프레드 380bp·IG 99bp는 1년 백분위 100%로 경보가 켜져 있습니다.",
+ "rates_note": "10년물은 4.84%(−2bp), 2년물 4.67%(−5bp)로 오히려 내렸고 10년 실질금리 2.78%(12/14, 경보선 2.0 초과)도 1주 −11bp였습니다. 나스닥100(−0.9%)이 다우(−1.62%)보다 덜 빠졌고 방어 업종 강세도 없이 11개 업종이 모두 내렸습니다. 금리가 내리는데 경기민감주가 더 빠졌으니 ‘금리발 멀티플 조정’이 아니라 ‘물가→추가 인상→경기 둔화’를 걱정하는 정책·성장발 하락으로 판단합니다. 장단기 금리차: 미국 10−2년 14bp(역전까지 14bp, 근접)·10−3개월 47bp, 한국 10−2년 −6.3bp(역전 3거래일째)·10−3년 5.7bp(역전까지 6bp, 근접) — 새로 켜진 신호는 없습니다.",
+ "dash_read": "CNN 공포탐욕 22.1(극단적 공포, 12/15 마감)로 전일 23.9에서 더 내렸고 1주 전 29.3, 1개월 전 37.4보다 낮습니다. 하위지표는 시장 모멘텀 1.2·정크본드 수요 4.6·안전자산 수요 8.0·풋/콜 12.6이 극단적 공포, 주가 강도 34.4·시장 폭 43.8이 공포, VIX 50이 중립입니다. VIX 25.4(경계)·VIX/VIX3M 0.98(콘탱고 유지)이지만 VIX9D/VIX 1.03으로 단기 불안이 이어집니다. HYG/IEF 1개월 −0.7%로 ETF 기준 신용경색 신호는 없지만 FRED HY 스프레드 385bp(1개월 +62bp)·IG 101bp는 1년 백분위 100%로 경보가 켜져 있습니다.",
  "lessons": [
   {
    "name": "워런 버핏",
@@ -146,13 +156,23 @@
   }
  ],
  "habits": [
-  "장중 고점이 아니라 종가를 본다 — 나스닥 +1.4%에서 −1.2%로 뒤집힌 날은 ‘반등 실패’로 기록한다",
-  "금리가 내리는데 주식이 빠지면 원인은 할인율이 아니라 신용·성장이다 — HY 스프레드와 은행주를 같이 본다",
-  "개별 악재(엔비디아 수출통제)가 지수 대장주에 붙으면 업종 전체로 번지는지 SOX로 확인한다",
-  "보호예수 해제·옵션 만기 같은 수급 일정을 달력에 미리 적어 두고 그 주의 반등을 할인해서 본다",
-  "한국장은 미국을 하루 늦게 반영한다 — 월요일 SOX −3.1%는 화요일 코스피의 몫이다"
+  "헤드라인 물가보다 근원을 본다 — PPI −0.1%에 안도했다가 근원 +0.4%에 시장이 무너진 날이다",
+  "다우가 나스닥보다 더 빠지면 ‘AI 거품’이 아니라 ‘경기’가 걱정거리로 바뀐 것이다 — 업종 폭을 같이 본다",
+  "연준 인사의 ‘내년’ 언급은 금리선물(1월 인상 확률)로 바로 숫자화해 기록한다",
+  "자사주 매입·보호예수·옵션 만기처럼 끝나는 날이 정해진 수급은 끝나는 날 전후를 따로 표시한다",
+  "과매도(RSI<30) 진입은 매수 신호가 아니라 ‘관찰 시작’ 신호다 — 엔비디아처럼 뉴스가 계속 나오는 종목은 더 그렇다"
  ],
  "f13": [
+  {
+   "name": "캐시 우드 (ARK 인베스트)",
+   "period": "2026년 12월 일일 매매 공시(13F 아님)",
+   "facts": "ARK 이노베이션 ETF가 엔비디아(AI GPU 1위 기업) 4만2,518주(약 526만 달러)를 12/14 매도했고, 12/2·12/8·12/9에 이어 12월 누적 10만5,670주를 줄였습니다. 11월에는 앤트로픽(AI 모델 개발사)을 대량 매수했습니다.",
+   "why_official": "없음(엔비디아 매도 이유에 대한 직접 발언은 확인 안 됨, AI 혁명론 자체는 유지)",
+   "my_read": "AI 하드웨어(엔비디아)에서 AI 모델·응용 쪽으로 비중을 옮기는 흐름으로 보입니다(추정). 엔비디아가 52주 저점 부근에서도 매도가 이어져 단기 반등보다 비중 조절을 우선한 것으로 읽힙니다(추정).",
+   "check": "보도",
+   "src": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9256935/cathie-wood-keeps-selling-nvidia-stock-the-ai-chip-giant-is-near-52week-low"
+  },
   {
    "name": "짐 채노스 (채노스앤컴퍼니)",
    "period": "2026년 12월 인터뷰(13F 아님)",
@@ -186,76 +206,81 @@
  ],
  "watch": [
   {
-   "when": "12/15(화) 미국 · 한국 12/15 밤~16일 새벽",
-   "what": "미국 11월 PPI · 앤트로픽 보호예수 해제(3억 주+)",
-   "why": "PPI 최종수요가 3년 백분위 100%라 물가가 연준 1월 인상 확률을 좌우하고, 대형 AI 주식 공급이 늘어납니다."
+   "when": "12/16(수) 8:30 ET · 한국 12/16 밤 10시 30분",
+   "what": "미국 11월 소매판매(예상 0%)·S&P 글로벌 PMI 속보치",
+   "why": "물가는 뜨거운데 소비가 꺾이면 ‘인상 속 둔화’ 우려가 커집니다."
   },
   {
-   "when": "12/15(화) 미국 · 한국 12/16 오전",
-   "what": "트럼프–시진핑 마러라고 만찬(G20 계기)",
-   "why": "미·중 무역휴전 연장과 반도체 수출통제 방향을 봅니다."
-  },
-  {
-   "when": "12/16(수) 미국 장 마감 후 · 한국 12/17 오전",
+   "when": "12/16(수) 장 마감 후 · 한국 12/17 오전",
    "what": "레나 실적",
-   "why": "금리 인상 속 미국 주택 수요와 건설 경기를 확인합니다."
+   "why": "금리 인상 속 미국 주택 수요를 확인합니다."
   },
   {
    "when": "12/17(목) 9시 ET · 한국 12/17 밤 11시",
    "what": "러트닉 상무장관 상원 은행위 증언",
-   "why": "중국의 엔비디아 칩 입수 경위와 추가 수출통제 가능성을 봅니다."
+   "why": "엔비디아 칩 중국 유입 경위와 추가 수출통제 가능성을 봅니다."
   },
   {
    "when": "12/17(목) 유럽 · 한국 12/17 밤",
-   "what": "ECB·BoE 금리 결정(인상 예상)",
+   "what": "ECB·BoE 금리 결정",
    "why": "유럽까지 인상하면 글로벌 동시 긴축이 확인됩니다."
   },
   {
-   "when": "12/17(목) 미국 장 마감 후 · 한국 12/18 오전",
-   "what": "마이크론 실적(예상 EPS 약 38달러·매출 약 620억 달러) · 나이키 실적",
-   "why": "메모리 수요가 SK하이닉스·삼성전자의 방향을 정합니다."
+   "when": "12/17(목) 장 마감 후 · 한국 12/18 오전",
+   "what": "마이크론 실적·나이키 실적",
+   "why": "메모리 수요가 SK하이닉스·삼성전자 방향을 정합니다."
   },
   {
    "when": "12/18(금) · 한국 12/18 낮 / 12/19 새벽",
-   "what": "BoJ 금리 결정(인상 예상) · 미국 트리플위칭",
+   "what": "BoJ 금리 결정 · 미국 트리플위칭",
    "why": "엔캐리 청산 위험과 만기 수급 변동을 봅니다."
+  },
+  {
+   "when": "12/21(월) 개장 전 · 한국 12/21 밤",
+   "what": "앤트로픽 나스닥100 편입",
+   "why": "지수 추종 자금의 매수·타 종목 매도 수급이 생깁니다."
   }
  ],
  "sources": [
   {
-   "title": "Daily Market Summary for Monday, December 14, 2026",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+   "title": "How major US stock indexes fared Tuesday 12/15/2026",
+   "src": "AP(야후)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
   },
   {
-   "title": "Wall Street falls with chip stocks; AI concerns linger",
-   "src": "Reuters(Virginia Business)",
-   "url": "https://virginiabusiness.com/wall-street-falls-nvidia-export-concerns-chip-stocks/"
+   "title": "Stocks close lower: Dow drops 786 points",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
   },
   {
-   "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1%",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"
+   "title": "Stock Market Today: December 15, 2026",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
   },
   {
-   "title": "Wall Street up as Megacaps, Chip Stocks Recoup Losses (장 초반)",
-   "src": "Reuters(GV Wire)",
-   "url": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/"
+   "title": "Exclusive-Nvidia halts China shipments of AI chips",
+   "src": "Reuters(야후)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
   },
   {
-   "title": "Stock market today live, Dec 14",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   "title": "Stock Market Today: PPI Falls",
+   "src": "STL.News",
+   "url": "https://stl.news/stock-market-today-update-december-15-2026-830-am-et"
   },
   {
-   "title": "European stocks close weak after cautious session",
-   "src": "DPA(Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-weak-cautious-183329867.html"
+   "title": "Oil Slides as Glut Fears Eclipse Tanker Attacks",
+   "src": "Rigzone",
+   "url": "https://www.rigzone.com/news/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article"
   },
   {
-   "title": "Jim Chanos Questions Whether AI Investment Will Produce Sufficient Returns",
-   "src": "Wisevoter",
-   "url": "https://wisevoter.com/world/us/2026/12/11/chanos-questions-ai-investment-returns"
+   "title": "European Stocks Close Down 1.16%",
+   "src": "Longbridge",
+   "url": "https://longbridge.com/en/news/308834948"
+  },
+  {
+   "title": "[마감시황]코스피 2.36% 급락해 5010.04 마감",
+   "src": "서울신문",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167"
   }
  ]
 }

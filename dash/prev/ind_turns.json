@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "auto_export",
@@ -157,9 +157,9 @@
    "자동차 수출",
    "현대차 기아 판매"
   ],
-  "prev_lamp": "상승 점등",
-  "new": true,
-  "asof": "2026-12-14"
+  "prev_lamp": "하락 조짐",
+  "new": false,
+  "asof": "2026-12-15"
  },
  {
   "id": "build_start",
@@ -225,6 +225,13 @@
   "case": null,
   "news": [
    {
+    "date": "2026-12-10",
+    "title": "10월 건설수주 75% 늘었지만…체감 경기는 '냉랭'",
+    "src": "더팩트(건설산업연구원 자료)",
+    "url": "https://news.tf.co.kr/read/ogmeta/2399695.htm",
+    "point": "10월 건설수주는 18.9조원(+75.1%), 민간 수주는 16.1조원(+117.2%)으로 급증했지만, 시멘트 생산자물가는 +0.4%에 그쳤고 주거용 건축 기성도 +5.8%에 머물렀다."
+   },
+   {
     "date": "2026-11-30",
     "title": "10월 수도권 주택 착공 50% 뛰었다…서울 아파트 매매는 '꽁꽁'",
     "src": "데일리안",
@@ -237,13 +244,6 @@
     "src": "뉴스1",
     "url": "https://www.news1.kr/realestate/general/6368661",
     "point": "10월 수도권 착공은 전년 동월 대비 37.8% 늘었지만, 1~10월 전국 준공은 184,187호로 26.9% 급감했다."
-   },
-   {
-    "date": "2026-11-15",
-    "title": "시멘트 수요 내년 2.4% 반등에도...업계 불황 탈출 '요원'",
-    "src": "파이낸셜뉴스(한국시멘트협회 전망)",
-    "url": "https://www.fnnews.com/news/202611121524559175",
-    "point": "2027년 시멘트 수요는 3,965만t으로 2.4% 반등이 전망되지만, 4,000만t 회복은 2029년에야 가능할 것으로 예상됐다."
    }
   ],
   "news_q": [
@@ -253,7 +253,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "refining",
@@ -296,6 +296,13 @@
   "news": [
    {
     "date": "2026-12-11",
+    "title": "K-정유, 내년엔 몸값 더 치솟는다…“경유·항공유 공급난 심화, 장기계약에 웃돈까지”",
+    "src": "CEO스코어데일리",
+    "url": "https://www.ceoscoredaily.com/page/view/2026121116522493111",
+    "point": "SK이노베이션·GS칼텍스의 내년 경유 장기계약 프리미엄이 올해의 최대 3배로 올랐고, 골드만삭스는 내년 경유·항공유 크랙을 배럴당 30~50달러(평년 15~17달러)로 전망했다."
+   },
+   {
+    "date": "2026-12-11",
     "title": "12월 초순 수출 377억달러 역대 최대⋯반도체 243% 급증",
     "src": "이투데이(관세청 잠정치)",
     "url": "https://www.etoday.co.kr/news/view/2659758",
@@ -315,7 +322,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "gas_coal",
@@ -336,7 +343,7 @@
     "invert": false,
     "raw": "상승 조짐",
     "read": "상승 조짐",
-    "cur": 9.76,
+    "cur": 7.77,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -369,18 +376,25 @@
   "case": null,
   "news": [
    {
+    "date": "2026-12-10",
+    "title": "US natgas prices hit 10-month high as LNG flows, demand rise",
+    "src": "Reuters(BOE Report 전재)",
+    "url": "https://boereport.com/2026/12/10/us-natgas-prices-hit-10-month-high-as-lng-flows-demand-rise/",
+    "point": "NYMEX 천연가스 1월물이 6% 오른 3.872달러/MMBtu로 10개월 최고를 기록했고, 12월 미국 LNG 피드가스는 일평균 200억 입방피트로 11월 기록(196억)을 웃돌고 있다."
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Aust. coal exports via Newcastle to key Asian markets drop in Nov",
+    "src": "Mysteel",
+    "url": "https://www.mysteel.net/news/5152525-aust-coal-exports-via-newcastle-to-key-asian-markets-drop-in-nov",
+    "point": "11월 뉴캐슬항 석탄 선적은 1,327만t으로 전월 대비 7% 줄었으나 전년 대비로는 5.1% 늘었다."
+   },
+   {
     "date": "2026-12-07",
     "title": "Natural gas prices weekly update – JKM, TTF and Henry Hub (7 December 2026)",
     "src": "Global LNG Hub",
     "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-7-december-2026/",
     "point": "12/4 헨리허브 1월물 3.6달러(전주 3.5달러)로 오른 반면 JKM은 26달러대 중반→24달러대 초반으로 내려, 미국 가스만 강한 흐름입니다. EU 저장률 61.9%(전주 66.0%)."
-   },
-   {
-    "date": "2026-12-04",
-    "title": "$27/MMBtu: Asia spot LNG prices slip as supply rises, EU storage at decade low",
-    "src": "Pipeline & Gas Journal (로이터 인용)",
-    "url": "https://pgjonline.com/news/2026/december/27mmbtu-asia-spot-lng-prices-slip-as-supply-rises-eu-storage-at-decade-low",
-    "point": "아시아 현물 LNG 약 27달러(전주 28.40달러)로 하락, EU 저장률 64.49%(12/1)로 10년 내 같은 시기 최저 — 겨울 재고 부담이 가격 하단을 받칩니다."
    }
   ],
   "news_q": [
@@ -389,7 +403,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "consumer",
@@ -443,6 +457,13 @@
   "case": null,
   "news": [
    {
+    "date": "2026-12-08",
+    "title": "KDI 경제동향 2026.12",
+    "src": "KDI 한국개발연구원",
+    "url": "https://www.kdi.re.kr/research/monTrends?pub_no=19348",
+    "point": "KDI는 실질임금 개선이 더디고 금융 여건이 부담으로 작용하면서 소비 개선세가 약화됐고, 이것이 관련 업종의 생산과 고용으로 번지고 있다고 진단했다."
+   },
+   {
     "date": "2026-11-30",
     "title": "10월 생산 2.1%↓·투자 0.9%↓…소비 4.2%↓, 6년 3개월 만 최대 폭 감소",
     "src": "머니투데이방송(국가데이터처 발표)",
@@ -455,13 +476,6 @@
     "src": "중기이코노미(한국은행 발표)",
     "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38617",
     "point": "11월 소비자심리지수(CCSI)는 103.1로 전월보다 2.3p 내려 두 달 연속 하락했고, 현재경기판단 CSI는 78로 4p 떨어졌다."
-   },
-   {
-    "date": "2026-11-24",
-    "title": "소비심리 7개월 만에 최저…저축·고용심리도 악화",
-    "src": "시대일보",
-    "url": "https://www.sidae.com/article/2026112410243671234",
-    "point": "11월 CCSI 103.1은 7개월 만에 최저로, 주택가격전망 CSI도 118로 6p 하락했다."
    }
   ],
   "news_q": [
@@ -470,7 +484,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "kfood",
@@ -512,6 +526,13 @@
   "case": null,
   "news": [
    {
+    "date": "2026-12-05",
+    "title": "‘불닭’ 든 탑이 무너지랴…세계인의 입맛 사로잡은 매운맛",
+    "src": "세계일보",
+    "url": "https://www.segye.com/newsView/20261204512369",
+    "point": "삼양식품이 무역의 날에 식품업계 최초로 '10억불 수출탑'을 받았으며, 직전 1년(2025년 7월~2026년 6월) 수출액은 12억3,300만 달러로 26.6% 늘었다."
+   },
+   {
     "date": "2026-12-01",
     "title": "11월 수출 1216억달러 '사상 최대'…반도체 630억달러로 절반 넘어",
     "src": "파이낸셜뉴스(산업통상부 발표)",
@@ -519,27 +540,20 @@
     "point": "11월 농수산식품 수출 11.9억달러(+15.2%)로 증가세가 이어졌습니다."
    },
    {
-    "date": "2026-11-19",
-    "title": "K-푸드 수출 120억달러 돌파...미국서 'K-푸드 대도약' 선언",
-    "src": "머니투데이방송(MTN)",
-    "url": "https://news.mtn.co.kr/article/2026111916002590274",
-    "point": "K-푸드(+) 수출이 11월 중순 연간 120억 달러를 넘어 역대 최고치를 경신(농식품부 발표 인용)."
-   },
-   {
-    "date": "2026-11-22",
-    "title": "중·미 넘어 유럽·중남미까지…K-라면 연간 수출 20억달러 육박",
-    "src": "연합뉴스(한민족센터 게재)",
-    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1443146",
-    "point": "1~10월 라면 수출 15억8,510만 달러(+26.3%)로 이미 2025년 연간(15.2억 달러)을 넘었고, 멕시코 +190.4%·네덜란드 +41.3% 등 신흥 시장이 빠르게 늘었습니다."
+    "date": "2026-11-25",
+    "title": "화장품·라면도 날았다…K-소비재 수출 역대 최대",
+    "src": "한국무역협회(KITA, 관세청 자료)",
+    "url": "https://www.kita.net/board/totalTradeNews/totalTradeNewsDetail.do?no=106447&siteId=1",
+    "point": "1월 1일~11월 19일 K-푸드 수출은 약 109.4억 달러(+9.3%)로 동기간 최대였고, 라면(약 3.6억 달러)과 수산물(약 3.5억 달러)이 증가분의 75.8%를 차지했다."
    }
   ],
   "news_q": [
    "라면 수출",
    "K-푸드 수출"
   ],
-  "prev_lamp": "상승 점등",
-  "new": true,
-  "asof": "2026-12-14"
+  "prev_lamp": "하락 조짐",
+  "new": false,
+  "asof": "2026-12-15"
  },
  {
   "id": "japan_yen",
@@ -560,7 +574,7 @@
     "invert": false,
     "raw": "상승 지속",
     "read": "상승 지속",
-    "cur": 0.65,
+    "cur": 1.0,
     "asof": "2026-12",
     "basis": "수준 (전년비 참고)",
     "kind": "수준 변화"
@@ -605,18 +619,18 @@
   "case": null,
   "news": [
    {
-    "date": "2026-12-08",
-    "title": "USD/JPY Rises to 160.53 as Dollar Rebounds Ahead of Fed",
-    "src": "FinScans",
-    "url": "https://finscans.com/news/2026/12/08/usdjpy-rises-to-16053-as-dollar-rebounds-ahead-of-fed",
-    "point": "엔/달러가 160.53엔으로 올라 엔저가 이어졌습니다."
+    "date": "2026-12-09",
+    "title": "Yen's quiet unraveling set to test Tokyo's nerve",
+    "src": "Reuters(코리아타임스 전재)",
+    "url": "https://www.koreatimes.co.kr/world/20261209/yens-quiet-unraveling-set-to-test-tokyos-nerve",
+    "point": "엔/달러가 이달 161.47엔으로 4개월 최고까지 올라 7월 개입 직전 수준(163엔)에 근접했고, 다수 애널리스트는 일본은행이 12월 1.5%로 인상할 것으로 본다."
    },
    {
-    "date": "2026-12-07",
-    "title": "BOJ set to raise rates in December, cautious of back-to-back hike",
-    "src": "Reuters(GBAF)",
-    "url": "https://www.globalbankingandfinance.com/boj-set-raise-rates-december-cautious-back-to-back-hike/",
-    "point": "일본은행이 12/17~18 회의에서 1.50%로 인상할 전망이라 엔저 흐름의 변수입니다."
+    "date": "2026-12-02",
+    "title": "엔화값 4개월 만에 161엔대 추락..日 '석달마다 금리 인상' 관측",
+    "src": "파이낸셜뉴스",
+    "url": "https://www.fnnews.com/news/202612021546420217",
+    "point": "엔/달러 환율이 12월 2일 161엔대로 4개월 만에 최고로 올랐고, 시장은 이달 일본은행의 0.25%p 인상(1.50%)을 예상한다."
    },
    {
     "date": "2026-11-18",
@@ -632,7 +646,66 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
+ },
+ {
+  "id": "battery_ev",
+  "sector": "auto",
+  "title": "미국 전기차 판매 → 배터리·소재",
+  "lamp": "꺼짐",
+  "side": "상승",
+  "look": "배터리 셀·양극재·음극재",
+  "action": "미국 보조금 정책 변화와 함께 확인",
+  "lag": "1~3분기",
+  "why": "전기차 판매가 배터리 주문으로, 다시 소재 주문으로 내려간다.",
+  "confirm": "확인 지표 1/2개 같은 방향",
+  "triggers": [
+   {
+    "ind": "us_ev",
+    "name": "미국 전기차 판매",
+    "role": "핵심",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": -3370.0,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "수준 변화"
+   },
+   {
+    "ind": "battery_exp",
+    "name": "이차전지 수출(HS 850760)",
+    "role": "확인",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 6.58,
+    "asof": "2026-11",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "nickel",
+    "name": "니켈",
+    "role": "확인",
+    "invert": false,
+    "raw": "하락 조짐",
+    "read": "하락 조짐",
+    "cur": 2.28,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   }
+  ],
+  "case": null,
+  "news": [],
+  "news_q": [
+   "미국 전기차 판매",
+   "배터리 수요"
+  ],
+  "prev_lamp": "자료 부족",
+  "new": false,
+  "asof": "2026-12-15"
  },
  {
   "id": "build_unsold",
@@ -713,7 +786,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "food_cost",
@@ -784,7 +857,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "machine_capex",
@@ -855,7 +928,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "paper_board",
@@ -931,7 +1004,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "power_grid",
@@ -988,7 +1061,7 @@
     "invert": false,
     "raw": "하락 턴",
     "read": "하락 턴",
-    "cur": -3.12,
+    "cur": -5.99,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -1003,7 +1076,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "semi_cycle",
@@ -1075,7 +1148,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "semi_equip",
@@ -1134,7 +1207,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "ship_price",
@@ -1197,7 +1270,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "kculture",
@@ -1274,66 +1347,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-14"
- },
- {
-  "id": "battery_ev",
-  "sector": "auto",
-  "title": "미국 전기차 판매 → 배터리·소재",
-  "lamp": "자료 부족",
-  "side": "상승",
-  "look": "배터리 셀·양극재·음극재",
-  "action": "미국 보조금 정책 변화와 함께 확인",
-  "lag": "1~3분기",
-  "why": "전기차 판매가 배터리 주문으로, 다시 소재 주문으로 내려간다.",
-  "confirm": "확인 지표 1/2개 같은 방향",
-  "triggers": [
-   {
-    "ind": "us_ev",
-    "name": "미국 전기차 판매",
-    "role": "핵심",
-    "invert": false,
-    "raw": "판단 보류",
-    "read": "판단 보류",
-    "cur": 3.0,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "자료 부족"
-   },
-   {
-    "ind": "battery_exp",
-    "name": "이차전지 수출(HS 850760)",
-    "role": "확인",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 6.58,
-    "asof": "2026-11",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "nickel",
-    "name": "니켈",
-    "role": "확인",
-    "invert": false,
-    "raw": "하락 조짐",
-    "read": "하락 조짐",
-    "cur": 2.28,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   }
-  ],
-  "case": null,
-  "news": [],
-  "news_q": [
-   "미국 전기차 판매",
-   "배터리 수요"
-  ],
-  "prev_lamp": "자료 부족",
-  "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "ship_freight",
@@ -1366,7 +1380,7 @@
     "invert": false,
     "raw": "판단 보류",
     "read": "판단 보류",
-    "cur": 20.0,
+    "cur": 46.9,
     "asof": null,
     "basis": "전년비(%)",
     "kind": "신호"
@@ -1380,7 +1394,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  },
  {
   "id": "steel_spread",
@@ -1451,6 +1465,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-14"
+  "asof": "2026-12-15"
  }
 ]

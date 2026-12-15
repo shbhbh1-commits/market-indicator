@@ -162,6 +162,13 @@
  ],
  "gas_coal": [
   {
+   "date": "2026-12-14",
+   "title": "Natural gas slips to $3.881 after a $4.03 10-month high; record LNG pull keeps $4.10 in play",
+   "src": "TradingNEWS",
+   "url": "https://www.tradingnews.com/news/natural-gas-slips-to-3881-after-a-403-10-month-high-record-lng-pull-keeps-410-usd-in-play",
+   "point": "헨리허브 1월물이 12/11 장중 4.03달러(10개월 최고) 뒤 12/14 3.881달러로 밀렸지만, 12월 LNG 수출용 공급(feedgas)은 하루 평균 20.0Bcf로 사상 최대입니다."
+  },
+  {
    "date": "2026-12-10",
    "title": "US natgas prices hit 10-month high as LNG flows, demand rise",
    "src": "Reuters(BOE Report 전재)",
@@ -174,16 +181,16 @@
    "src": "Mysteel",
    "url": "https://www.mysteel.net/news/5152525-aust-coal-exports-via-newcastle-to-key-asian-markets-drop-in-nov",
    "point": "11월 뉴캐슬항 석탄 선적은 1,327만t으로 전월 대비 7% 줄었으나 전년 대비로는 5.1% 늘었다."
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Natural gas prices weekly update – JKM, TTF and Henry Hub (7 December 2026)",
-   "src": "Global LNG Hub",
-   "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-7-december-2026/",
-   "point": "12/4 헨리허브 1월물 3.6달러(전주 3.5달러)로 오른 반면 JKM은 26달러대 중반→24달러대 초반으로 내려, 미국 가스만 강한 흐름입니다. EU 저장률 61.9%(전주 66.0%)."
   }
  ],
  "refining": [
+  {
+   "date": "2026-12-15",
+   "title": "Oil Slides as Glut Fears Eclipse Tanker Attacks",
+   "src": "Rigzone(Bloomberg)",
+   "url": "https://www.rigzone.com/news/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article",
+   "point": "12/15 WTI 76.08달러·브렌트 83.17달러(각 −1.9%)로 4개월 최저 — 호르무즈 공격에도 원유 흐름이 유지되고 2027년 공급 과잉 우려가 앞섰습니다."
+  },
   {
    "date": "2026-12-11",
    "title": "K-정유, 내년엔 몸값 더 치솟는다…“경유·항공유 공급난 심화, 장기계약에 웃돈까지”",
@@ -197,13 +204,6 @@
    "src": "이투데이(관세청 잠정치)",
    "url": "https://www.etoday.co.kr/news/view/2659758",
    "point": "12월 1~10일 석유제품 수출 +30.4% — 다만 12/11 WTI가 76.96달러(−6.04%)로 8월 이후 최저라 단가 효과는 줄어들 수 있습니다."
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Oil Steadies in Light Trading",
-   "src": "Bloomberg(Rigzone 전재)",
-   "url": "https://rigzone.com/news/wire/oil_steadies_in_light_trading-09-dec-2026-185277-article",
-   "point": "12/9 WTI 82.01달러(−0.3%)·브렌트 89.70달러(−1.2%). EIA 기준 미국 디젤 재고 590만 배럴 증가 — 제품 재고가 늘어 정제마진 상승 조짐의 지속성은 확인이 필요합니다."
   }
  ]
 }
