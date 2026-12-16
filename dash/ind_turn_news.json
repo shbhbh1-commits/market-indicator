@@ -162,6 +162,13 @@
  ],
  "gas_coal": [
   {
+   "date": "2026-12-16",
+   "title": "Natural gas prices weekly update: JKM, TTF and Henry Hub (14 December 2026)",
+   "src": "Global LNG Hub",
+   "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-14-december-2026/",
+   "point": "12/11 헨리허브 1월물 4.0달러로 전주(3.6달러)보다 올랐지만 TTF는 25.4→23.7달러, JKM은 23달러대로 내려 미국 가스만 강세(한파 예보)."
+  },
+  {
    "date": "2026-12-14",
    "title": "Natural gas slips to $3.881 after a $4.03 10-month high; record LNG pull keeps $4.10 in play",
    "src": "TradingNEWS",
@@ -174,13 +181,6 @@
    "src": "Reuters(BOE Report 전재)",
    "url": "https://boereport.com/2026/12/10/us-natgas-prices-hit-10-month-high-as-lng-flows-demand-rise/",
    "point": "NYMEX 천연가스 1월물이 6% 오른 3.872달러/MMBtu로 10개월 최고를 기록했고, 12월 미국 LNG 피드가스는 일평균 200억 입방피트로 11월 기록(196억)을 웃돌고 있다."
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Aust. coal exports via Newcastle to key Asian markets drop in Nov",
-   "src": "Mysteel",
-   "url": "https://www.mysteel.net/news/5152525-aust-coal-exports-via-newcastle-to-key-asian-markets-drop-in-nov",
-   "point": "11월 뉴캐슬항 석탄 선적은 1,327만t으로 전월 대비 7% 줄었으나 전년 대비로는 5.1% 늘었다."
   }
  ],
  "refining": [
