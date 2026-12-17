@@ -1,120 +1,110 @@
 {
- "date": "2026-12-17",
- "session": "2026-12-16(수) 미국 정규장",
- "headline": "중국 측 ‘트럼프, 칩 수출 확대 의향’ 발표 + 애플·마이크론 85억 달러 계약에 SOX +5.99% — S&P +1.17%로 5일 만의 반등, 다만 10년물 4.90%로 상승은 반도체에 쏠림",
- "lead": "수요일 미국장은 반도체가 혼자 끌어올린 반등이었습니다. 트럼프·시진핑 만찬 뒤 중국 측 발표에서 ‘미국이 더 많은 칩을 수출할 의향이 있다’는 말이 나오자, 하루 전 엔비디아 중국 출하 중단 보도로 커졌던 수출통제 우려가 뒤집혔습니다. 여기에 애플·마이크론의 약 85억 달러 미국산 메모리 계약이 더해져 AMD +9.3%·Arm +9%·마이크론 +7.9%·엔비디아 +3.4%가 올랐고 SOX는 +5.99%로 3주여 만에 가장 크게 올랐습니다. 하지만 10년물이 4.90%(+6bp)로 오르고 1% 넘게 오른 업종이 기술 하나뿐이어서, 다우는 +0.43%에 그쳤습니다. 중국 측 설명일 뿐 어떤 칩·허가인지는 아직 확인되지 않았습니다.",
+ "date": "2026-12-18",
+ "session": "2026-12-17(목) 미국 정규장",
+ "headline": "러트닉 상원 증언에 수출통제 압박 완화 해석 + 앤트로픽의 엔비디아 칩 약 170억 달러 구매 협의 보도 → 엔비디아 +11.75%·SOX +8.65%, S&P +3.19%로 올해 두 번째 큰 상승. 다만 마이크론은 사상 최대 실적에도 시간외 약 −6%",
+ "lead": "목요일 미국장은 11월 AI 반도체 투매의 두 축이 같은 날 풀린 반등이었습니다. 러트닉 상무장관이 상원 은행위에서 엔비디아 칩 밀수는 ‘확실하다’면서도 책임을 베센트·그리어에게 돌리자 시장은 엔비디아에 대한 규제 압박이 누그러진 것으로 받아들였고, 앤트로픽이 엔비디아 칩 약 170억 달러어치 구매를 협의 중이라는 보도가 AI 수요 의구심을 덜었습니다. 엔비디아 +11.75%·AMD +11.6%·브로드컴 +7.87%로 SOX가 +8.65% 뛰었고 11개 업종이 모두 올랐습니다. 하지만 10년물도 약 4.97%(+8bp)로 올라 ‘금리 덕’이 아닌 ‘뉴스 덕’ 반등이었고, 동일가중 S&P는 +1.73%에 그쳤습니다. 장 마감 뒤 마이크론은 매출 636억 달러·2분기 가이던스 680억 달러로 기대를 넘었지만 시간외 약 6% 밀려 기대가 이미 가격에 들어 있음을 보여 줬습니다.",
  "moves": [
   {
    "name": "S&P500",
-   "chg": "+1.17%",
-   "note": "6,974.08(+80.62p) · RSI 36.2 · 10월 6일 고점(7,818.93) 대비 −10.8%"
+   "chg": "+3.19%",
+   "note": "7,196.60 · 올해 두 번째 큰 상승 · 10월 6일 고점(7,818.93) 대비 −8.0% · RSI 47.6"
   },
   {
    "name": "나스닥 종합",
-   "chg": "+1.48%",
-   "note": "23,448.50 · 나스닥100 +2.0%(26,252.68, 야후 종가)"
+   "chg": "+4.14%",
+   "note": "24,420.18(+971p) · 나스닥100 +4.4%(27,406.29, 야후 종가)"
   },
   {
    "name": "다우",
-   "chg": "+0.43%",
-   "note": "47,916.42 · 5거래일 연속 하락 끝, 연초 대비 −0.3%"
+   "chg": "+2.21%",
+   "note": "48,973.79(+1,057p)"
   },
   {
    "name": "러셀2000",
-   "chg": "+0.82%",
-   "note": "2,606.77 · RSI 36.3"
+   "chg": "+2.34%",
+   "note": "2,667.86"
   },
   {
-   "name": "필라델피아반도체(SOX)",
-   "chg": "+5.99%",
-   "note": "9,369.93 · RSI 48.3 · 6월 22일 고점 대비 약 −36%"
+   "name": "필라델피아 반도체(SOX)",
+   "chg": "+8.65%",
+   "note": "SMH +8.33% · RSI 55.9"
+  },
+  {
+   "name": "동일가중 S&P(RSP)",
+   "chg": "+1.73%",
+   "note": "SPY +3.30%의 절반 — 대형 기술주 쏠림"
   },
   {
    "name": "VIX",
-   "chg": "−6.4%",
-   "note": "25.40 → 23.77 · VIX/VIX3M 0.97(콘탱고)"
+   "chg": "−14.26%",
+   "note": "20.38 · VIX/VIX3M 0.926(콘탱고)"
   },
   {
    "name": "미 10년물",
-   "chg": "+6bp",
-   "note": "4.90% · 2년물 4.71%(+4bp)·30년물 5.30%(+6bp)"
+   "chg": "+8bp",
+   "note": "약 4.97%(전일 4.89%, 확정치 아님)"
   },
   {
-   "name": "WTI(1월물)",
-   "chg": "+3.6%",
-   "note": "약 78.80달러(장 마감 뒤) · 브렌트 86.65달러(+4.2%, 15:10 ET)"
-  },
-  {
-   "name": "금(2월물)",
-   "chg": "약 −1.6%",
-   "note": "약 3,678달러 · 달러인덱스 약 +0.8%(106.6)"
+   "name": "WTI",
+   "chg": "+2.94%",
+   "note": "약 80.64달러(마감 직후 호가) · 브렌트 87.51달러(+1.54%)"
   }
  ],
- "movers": "오름: AMD +9.3%(454.45달러), Arm +9%, 샌디스크 약 +12%, 마이크론 +7.9%(801.79달러), 램리서치 +7.9%(184.87달러, 야후 종가), 엔비디아 +3.4%(123.28달러, 10월 고점 대비 약 −50%), 브로드컴 +3.1%(야후 종가). 은행주는 12거래일 연속 하락을 끝냈습니다. 내림: 비트코인 약 4만3,700달러로 하락하며 스트래티지 −5.5%·코인베이스 −4%. 업종: 기술 ETF +3.0%가 유일하게 1% 넘게 올랐고 소재·필수소비재·경기소비재는 하락했습니다.",
+ "movers": "오름: 엔비디아 +11.75%(137.77달러), AMD +11.6%(507.18달러), 브로드컴 +7.87%(389.05달러), 마이크론 +7.24%(859.81달러, 실적 전), 마이크로소프트·알파벳·메타 각 약 +4%, 앤트로픽 +4%(5일 연속 상승). 울프스피드는 장중 약 30%↑(마이크론 계약), 로빈후드 장중 10%↑. 상대 약세: 컴캐스트·쇼피파이·FICO·코카콜라·홈디포. 시간외: 마이크론 약 810달러(약 −6%).",
  "drivers": [
   {
    "rank": 1,
    "weight": "핵심",
-   "title": "중국 측 발표 ‘트럼프, 칩 수출 확대 의향’ — 하루 만에 뒤집힌 수출통제 우려",
-   "detail": "트럼프·시진핑 만찬 뒤 신화통신이 미·중이 반도체에서 협력하기로 했고 트럼프가 더 많은 칩을 수출할 의향을 밝혔다고 전했습니다. 전날 엔비디아가 규정 준수 중국용 칩까지 출하를 멈췄다는 보도가 있었던 만큼 반전 폭이 컸습니다. 다만 미국 측 확인이나 구체적 칩·기업·허가는 나오지 않았습니다.",
-   "path": "중국 매출 회복 기대 → 공매도·저가 매수 유입 → AMD·Arm·엔비디아·장비주 급등 → SOX +6%",
-   "src": "TLDR Daily News·The Company Chronicle",
-   "url": "https://tldrdailynews.com/news/business/markets/us-stocks-rebound-as-chip-sector-soars-on-trump-xi-export-signals-nwcghqzfsz",
+   "title": "수출통제 압박 완화 해석 — 러트닉 상원 증언",
+   "detail": "러트닉 상무장관은 상원 은행위에서 엔비디아 칩의 중국 밀수는 ‘확실하다’고 하면서 책임을 베센트 재무장관·그리어 USTR에게 돌렸습니다. 시장은 엔비디아를 직접 겨냥한 추가 규제 압박이 약해진 것으로 해석했고, 랠리는 증언 동안 커졌습니다. 전날 중국 측의 ‘칩 수출 확대 의향’ 발표에 이은 두 번째 완화 신호지만, 어떤 허가·칩인지는 여전히 확인되지 않았습니다.",
+   "path": "중국 매출·규제 리스크 할인 축소 → 엔비디아·AMD 재평가 → 지수 내 비중 큰 반도체가 S&P·나스닥 견인",
+   "src": "Yahoo Finance·TipRanks",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "check": "보도"
   },
   {
    "rank": 2,
    "weight": "핵심",
-   "title": "애플·마이크론 약 85억 달러 미국산 메모리 계약",
-   "detail": "애플과 마이크론이 버지니아 매너서스 공장 메모리 약 85억 달러 계약을 맺었다는 보도로 메모리 장기 수요 가시성이 커졌습니다. 생산은 2028년 예정이라 단기 실적보다는 심리 요인입니다.",
-   "path": "장기 수요 확인 → 마이크론 +7.9%·샌디스크 +12% → 메모리·장비주 동반 상승 → 코스피 반도체(17일 장)로 전이 가능",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
-   "check": "보도"
+   "title": "AI 수요 확인 — 앤트로픽의 엔비디아 칩 약 170억 달러 구매 협의 보도",
+   "detail": "12/21 나스닥100 편입을 앞둔 앤트로픽이 엔비디아 칩 약 170억 달러어치를 사기 위해 협의 중이라는 보도가 나왔습니다. ‘AI 설비투자가 꺾인다’는 11월 투매 논리와 반대 방향의 재료입니다.",
+   "path": "AI 칩 수요 의구심 완화 → 엔비디아·브로드컴·메모리 동반 상승 → SOX +8.65%",
+   "src": "Yahoo Finance·Quartz",
+   "url": "https://qz.com/the-5-market-moves-driving-the-mid-december-rally-in-ai-chip-stocks",
+   "check": "보도(협의 단계, 확정 계약 아님)"
   },
   {
    "rank": 3,
    "weight": "배경",
-   "title": "극단적 공포 속 쏠린 포지션의 되감기",
-   "detail": "CNN 공포탐욕이 22대(극단적 공포)이고 풋/콜 하위지표가 9.0까지 내려가 하락 베팅이 몰려 있었습니다. SOX가 고점 대비 약 36% 빠져 있던 상태라 작은 호재에도 반등 폭이 커지기 쉬웠습니다(해석).",
-   "path": "풋옵션·숏 쏠림 → 호재 헤드라인 → 숏커버·딜러 헤지 해소 → 하루 6% 급등",
-   "src": "CNN Fear & Greed",
-   "url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata/2026-12-11",
-   "check": "해석"
+   "title": "헤지 청산·옵션 만기 앞 포지션 되돌림",
+   "detail": "파이퍼샌들러는 연휴를 앞두고 투자자들이 헤지(풋)를 팔고 있다고 진단했습니다. 공포탐욕 풋/콜 지표가 16.8(극단적 공포)일 만큼 풋이 쌓인 상태에서 금요일(12/18) 분기 옵션 만기를 앞두고 헤지가 풀리면 딜러의 선물·주식 매수로 상승이 커질 수 있습니다(추정).",
+   "path": "풋 매도·헤지 해소 → 딜러 헤지 매수 → 지수 상승 증폭, VIX −14%",
+   "src": "Quartz",
+   "url": "https://qz.com/the-5-market-moves-driving-the-mid-december-rally-in-ai-chip-stocks",
+   "check": "보도+추정"
   },
   {
    "rank": 4,
    "weight": "배경",
-   "title": "금리는 오히려 올라 — 반등을 반도체로 묶어 둔 요인",
-   "detail": "10년물 4.90%(+6bp), 2년물 4.71%(+4bp)로 올랐고 월가 대부분은 2027년 최소 2번 추가 인상을 예상합니다(1월 인상 확률 약 80%). 그래서 기술 외 업종은 거의 오르지 못했습니다.",
-   "path": "금리 상승 → 할인율 부담 → 반도체 외 업종 상승 제한 → 다우 +0.43%에 그침",
-   "src": "Reuters(Investing.com 게재)",
-   "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590",
+   "title": "고용 안정 — 신규 실업수당 18.1만 건",
+   "detail": "청구 건수가 18.1만 건으로 낮아 ‘적게 뽑고 적게 자르는’ 노동시장이 유지됐습니다. 경기 급랭 우려를 덜었지만, 연준의 2027년 추가 인상 경로를 바꿀 재료는 아니었습니다.",
+   "path": "경기 침체 우려 완화 → 경기민감주·소형주 동반 상승(러셀 +2.34%)",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "check": "보도"
   },
   {
    "rank": 5,
    "weight": "배경",
-   "title": "바스라항 유조선 드론 피격 — 유가 4개월 최저에서 급반등",
-   "detail": "이라크 바스라항 인근 유조선이 드론에 맞으면서 WTI가 약 +3.6%, 브렌트가 약 +4.2% 올랐습니다. 하루 전 PPI·윌리엄스 발언으로 커진 물가 걱정을 다시 건드리는 재료입니다.",
-   "path": "유가 반등 → 기대인플레·금리 상승 압력 → 연준 인상 경로 부담",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
-   "check": "보도"
-  },
-  {
-   "rank": 6,
-   "weight": "배경",
-   "title": "소매판매 보합·PMI 9개월 최저 — 성장은 식는데 금리는 오르는 조합",
-   "detail": "11월 소매판매는 보합(주유소 제외 +0.5%), S&P 글로벌 민간 PMI 속보는 51.3으로 9개월 최저였습니다. 보우먼 부의장은 AI 투자 수익 미달 시 주식 밸류에이션 큰 조정 가능성을 경고했습니다.",
-   "path": "성장 둔화 + 긴축 지속 → 경기민감 업종 약세 지속 → 반등 폭이 업종 전반으로 번지지 못함",
-   "src": "The Company Chronicle·Stocktwits",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/feds-bowman-warns-ai-investment-154923005.html",
-   "check": "보도"
+   "title": "마이크론 실적 기대 선반영",
+   "detail": "마이크론은 장중 +7.24% 오른 뒤 실적(매출 636.1억 달러·조정 EPS 39.93달러·2분기 가이던스 680억 달러·조정 이익률 87.0%)을 냈지만 시간외 약 6% 내렸습니다. HBM 2027년 물량 대부분이 계약으로 묶였다는 점은 긍정적이지만, 가이던스 상회 폭이 기대만큼 크지 않았다는 반응입니다.",
+   "path": "메모리 기대 선반영 → 실적 후 차익 실현 → 18일 하이닉스·삼성 시초가 변수",
+   "src": "StockTitan(보도자료)·Quartz",
+   "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+   "check": "원문"
   }
  ],
- "rates_note": "10년물 4.90%(+6bp)·2년물 4.71%(+4bp)로 금리가 오른 날 나스닥100(+2.0%)이 다우(+0.43%)를 크게 이겼고 필수소비재 같은 방어 업종은 오히려 내렸습니다. 금리가 내려서 오른 ‘금리발 멀티플 회복’이 아니라 수출통제 완화 신호와 메모리 계약이라는 ‘정책·실적발’ 반등으로 판정합니다. 10년 실질금리는 2.77%(12/15, 경보선 2.0 초과)로 여전히 높고 HY 스프레드 391bp(1개월 +68bp)도 경보 상태라 신용 쪽 부담은 남아 있습니다. 장단기 금리차: 미국 10−2년 17bp·10−3개월 45bp(12/15, 새 신호 없음), 한국 10−2년 −2.3bp(역전 4거래일째)·10−3년 9.8bp(역전까지 10bp, 근접) — 새로 켜진 신호는 없습니다.",
- "dash_read": "CNN 공포탐욕 22.6(극단적 공포, 12/16 마감)으로 전일 22.1에서 소폭 올랐지만 1주 전 27.9, 1개월 전 31.1보다 낮습니다. 하위지표는 시장 모멘텀 2.6·풋/콜 9.0·정크본드 수요 10.6·안전자산 수요 13.4가 극단적 공포, 주가 강도 33.4·시장 폭 38.8이 공포, VIX 50이 중립입니다. VIX 23.77(경계)로 내려왔고 VIX9D/VIX 0.98·VIX/VIX3M 0.97로 단기 불안이 진정됐습니다. HYG/IEF 1개월 −0.3%로 ETF 기준 신용경색 신호는 없지만 FRED HY 스프레드 391bp·IG 103bp는 경보가 켜져 있습니다. 관심 34종목 중 과매도(RSI<30)는 0개로 전일 2개에서 줄었습니다.",
+ "rates_note": "금리발 반등이 아닙니다. 10년물이 약 4.97%(+8bp)로 올랐고 10년 실질금리도 2.81%(12/16, liq_summary)로 높은데 나스닥(+4.14%)이 다우(+2.21%)를 크게 앞섰고 방어 업종(코카콜라·홈디포)은 상대 약세였습니다. 즉 정책(수출통제)·수요(앤트로픽) 뉴스발 위험 선호이며, 주식 매수와 채권 매도가 동시에 나온 날입니다. 금리가 5%를 넘으면 멀티플 부담이 다시 부각될 수 있습니다. 장단기 금리차: 미국 10−2년 19bp·10년−3개월 51bp(새 신호 없음), 한국 10−2년 3bp(역전까지 3bp 근접)·10−3년 13.5bp(근접).",
+ "dash_read": "CNN 공포탐욕 32.0(공포)으로 전일 22.6(극단적 공포)에서 한 단계 올라섰습니다. 하위지표는 시장 모멘텀 10·풋/콜 16.8·정크본드 수요 15.8이 여전히 극단적 공포이고, 안전자산 수요만 56.4(탐욕)입니다. VIX 20.38(−14%), VIX/VIX3M 0.926·VIX9D/VIX 0.956으로 기간구조는 정상(콘탱고)입니다. 하이일드 스프레드 389bp·투자등급 103bp는 경보 상태지만 HYG/IEF 1개월 +0.1%로 신용 경색 신호는 없습니다. 하루 급등에도 모멘텀(125일선 대비)이 바닥이라 추세 전환으로 보기엔 이릅니다.",
  "lessons": [
   {
    "name": "데이비드 테퍼",
@@ -166,11 +156,11 @@
   }
  ],
  "habits": [
-  "하루 6% 급등은 ‘무엇이 바뀌었나’부터 묻는다 — 이번엔 중국 측 발표 한 줄이고, 미국 측 확인은 아직 없다",
-  "반등의 폭(몇 개 업종이 올랐나)을 같이 본다 — 기술 하나만 1% 넘게 오른 날은 바닥 확인이 아니다",
-  "주가와 금리가 같이 오른 날은 금리 덕이 아니라 뉴스 덕이다 — 뉴스가 뒤집히면 금리 부담만 남는다",
-  "메가 계약은 ‘언제 매출이 되나’를 확인한다 — 애플·마이크론 계약은 생산이 2028년부터다",
-  "실적 전날 급등한 종목(마이크론 +7.9%)은 기대가 미리 반영됐다는 점을 기록해 두고 실적 뒤 반응과 비교한다"
+  "‘두 악재가 동시에 풀린 날’은 그 둘이 공식 확인됐는지부터 본다 — 러트닉 증언도, 앤트로픽 170억 달러도 아직 확정된 정책·계약이 아니다",
+  "동일가중 지수를 같이 본다 — S&P +3.3% 대 RSP +1.7%는 바닥 확인보다 대형주 쏠림이다",
+  "주가와 금리가 같이 오른 날은 금리 덕이 아니라 뉴스 덕이다 — 10년물 5% 돌파 여부를 다음 체크포인트로 적어 둔다",
+  "좋은 실적에 주가가 빠지면(마이크론 시간외 −6%) ‘기대가 얼마나 들어 있었나’를 기록한다 — 실적 전날 +7%면 이미 많이 반영된 것",
+  "옵션 만기 주간의 급등락은 한 박자 늦춰 해석한다 — 헤지 해소로 커진 움직임은 만기 뒤 되돌려지기도 한다"
  ],
  "f13": [
   {
@@ -206,71 +196,76 @@
  ],
  "watch": [
   {
-   "when": "12/17(목) 9시 ET · 한국 12/17 밤 11시",
-   "what": "러트닉 상무장관 상원 은행위 증언",
-   "why": "‘칩 수출 확대’가 미국 측에서 확인되는지, 엔비디아 중국 출하 중단과 어떻게 맞물리는지 첫 공식 언급이 나올 수 있습니다."
-  },
-  {
-   "when": "12/17(목) · 한국 12/17 밤",
-   "what": "ECB·BoE 금리 결정(ECB 25bp 인상 예상)",
-   "why": "유럽도 인상 사이클이라 결과와 내년 경로 발언이 글로벌 금리에 영향을 줍니다."
-  },
-  {
-   "when": "12/17(목) 장 마감 후 · 한국 12/18 오전",
-   "what": "마이크론 FQ1 실적(조정 이익률 가이던스 86.25%)·나이키 실적",
-   "why": "전날 +7.9% 급등 뒤라 기대치가 높습니다. NAND 가격 하락 전환 여부가 하이닉스·삼성에 바로 이어집니다."
-  },
-  {
    "when": "12/18(금) · 한국 12/18 낮",
    "what": "일본은행(BoJ) 금리 결정",
-   "why": "일본 10년물 2.6%대에서 추가 인상 여부가 엔·글로벌 채권 금리에 영향을 줍니다."
+   "why": "일본 10년물 2.6%대에서 추가 인상 여부가 엔화·글로벌 장기금리에 영향을 줍니다."
+  },
+  {
+   "when": "12/18(금) 오전 · 한국 시간",
+   "what": "한국 증시 — 마이크론 시간외 −6% 반영",
+   "why": "미국 반도체 급등과 마이크론 실적 후 하락이 하이닉스·삼성 시초가에 엇갈려 반영됩니다."
   },
   {
    "when": "12/18(금) · 한국 12/19 새벽 마감",
-   "what": "미국 트리플위칭(지수·종목 옵션·선물 동시 만기)",
-   "why": "풋 쏠림이 컸던 만큼 만기 전후 변동성이 커질 수 있습니다."
+   "what": "미국 분기 옵션 만기(트리플위칭)",
+   "why": "풋이 많이 쌓였던 만큼 만기 전후 변동성과 되돌림 가능성에 주의합니다."
+  },
+  {
+   "when": "12/18(금) 오후 · 한국 시간",
+   "what": "SCFI 컨테이너 운임 발표",
+   "why": "유럽·지중해 운임 급등이 이어지는지가 해운 턴 지시등 판단 자료입니다."
   },
   {
    "when": "12/21(월) 개장 전 · 한국 12/21 밤",
    "what": "앤트로픽 나스닥100 편입",
-   "why": "지수 추종 자금의 편입 매수와 기존 구성종목 비중 축소가 함께 일어납니다."
+   "why": "지수 추종 자금의 편입 매수와 기존 종목 비중 축소가 함께 일어납니다."
+  },
+  {
+   "when": "12/21(월) · 한국 시간",
+   "what": "한국 12월 1~20일 수출",
+   "why": "12월 초순 반도체 수출 급증이 이어지는지 — 경기선행지수 하락 점등과 엇갈리는지 확인합니다."
   }
  ],
  "sources": [
   {
-   "title": "Stocks close higher: chip stocks jump 6% (12/16)",
+   "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
    "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
   },
   {
-   "title": "US Stocks Rebound as Chip Sector Soars on Trump-Xi Export Signals",
-   "src": "TLDR Daily News",
-   "url": "https://tldrdailynews.com/news/business/markets/us-stocks-rebound-as-chip-sector-soars-on-trump-xi-export-signals-nwcghqzfsz"
+   "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
   },
   {
-   "title": "Factbox: Wall St brokerages expect Fed to raise rates in 2027",
-   "src": "Reuters(Investing.com)",
-   "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590"
+   "title": "U.S. Stocks Surge Into the Close as Nasdaq Rises Nearly 1,000 Points",
+   "src": "TipRanks",
+   "url": "https://www.tipranks.com/news/u-s-stocks-surge-into-the-close-as-nasdaq-rises-nearly-1000-points"
   },
   {
-   "title": "Fed's Bowman warns AI investment risks",
-   "src": "Stocktwits(Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/feds-bowman-warns-ai-investment-154923005.html"
+   "title": "The AI chip rally lifted Nvidia, Asian stocks, and Anthropic shares",
+   "src": "Quartz",
+   "url": "https://qz.com/the-5-market-moves-driving-the-mid-december-rally-in-ai-chip-stocks"
   },
   {
-   "title": "Kospi closes slightly higher to retain 5,000-point level",
-   "src": "Korea JoongAng Daily",
-   "url": "https://www.koreajoongangdaily.com/business/kospi-closes-slightly-higher-to-retain-5000point-level/13026704"
+   "title": "Micron Technology Reports Record Results for the First Quarter of Fiscal 2027",
+   "src": "StockTitan(보도자료)",
+   "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
   },
   {
-   "title": "Micron earnings preview: weakening NAND prices",
-   "src": "TrendForce",
-   "url": "https://www.trendforce.com/news/2026/12/11/news-micron-earnings-preview-weakening-nand-prices-challenge-managements-tight-supply-outlook-for-2027-28/"
+   "title": "Micron fiscal Q1 2027 earnings: record revenue tops guidance",
+   "src": "Quartz",
+   "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
   },
   {
-   "title": "David Tepper buys Lam Research as Druckenmiller exits",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/15/david-tepper-buys-lam-research-as-druckenmiller-exits-one-billionaire-sees-a-chip-trap"
+   "title": "Bank of England holds rates at 4% as ECB raises rates 25 basis points",
+   "src": "Quartz",
+   "url": "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
+  },
+  {
+   "title": "Wall Street gives back all of 2026 return",
+   "src": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/wall-street-gives-back-all-of-2026-return-dow-and-nasdaq-turn-negative-as-the-fed-and-the-ai-trade-collide-202612161515"
   }
  ]
 }

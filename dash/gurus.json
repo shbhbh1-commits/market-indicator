@@ -1,5 +1,31 @@
 [
  {
+  "id": "g20261216-burry",
+  "date": "2026-12-16",
+  "name": "마이클 버리",
+  "role": "전 사이언 애셋 대표·『빅쇼트』 주인공",
+  "stance": "신중",
+  "topic": "‘부진주는 또 한 단계 하락’…숏은 잘 됐고 롱은 대부분 부진, 절세 매도 후 재매수 저울질",
+  "summary": "버리는 유료 뉴스레터 「The Trading Post」(12/16)에서 지난 한 주 부진했던 종목들이 또 한 단계 떨어졌다며, 자신의 공매도는 성과가 좋았지만 매수 포지션은 대부분 그렇지 못했다고 적었습니다. 손실 종목을 연말 절세 목적으로 팔았다가 30일 뒤 다시 살지, 아니면 더 살지 고민 중이라고 밝혔습니다. 트럼프가 빌 펄트 FHFA 국장을 유엔 대사로 검토한다는 소식이 패니메이·프레디맥 불확실성을 키운다고도 언급했습니다.",
+  "check": "원문(무료 공개분만, 나머지 유료)",
+  "src": "Cassandra Unchained(Substack)",
+  "url": "https://michaeljburry.substack.com/p/the-trading-post-december-16-2026",
+  "channel": "본인 뉴스레터"
+ },
+ {
+  "id": "g20261211-dimon",
+  "date": "2026-12-11",
+  "name": "제이미 다이먼",
+  "role": "JP모건 CEO",
+  "stance": "경고",
+  "topic": "‘데이터센터 거래 상당수에서 발 뺐다’…‘누군가 다치겠지만 시스템 위기는 아닐 것’",
+  "summary": "다이먼은 CNBC ‘패스트 머니’ 인터뷰에서 JP모건이 데이터센터 금융 거래 다수를 거절했다고 밝히며 AI 인프라 부채에서 손실을 보는 곳이 나올 것이라고 경고했습니다. 다만 시스템 전체로 번지진 않을 것으로 봤습니다. 기사에 인용된 연준 11월 금융안정보고서에 따르면 첨단 컴퓨팅 관련 부채 발행은 10월까지 6,800억 달러를 넘어 2023년 연간(1,300억 달러)의 5배를 웃돌았습니다.",
+  "check": "보도",
+  "src": "24/7 Wall St.(Yahoo Finance 게재)",
+  "url": "https://finance.yahoo.com/technology/ai/articles/someone-gonna-hurt-jamie-dimon-031300668.html",
+  "channel": "CNBC 인터뷰"
+ },
+ {
   "id": "tepper-druck-lrcx-1215",
   "date": "2026-12-15",
   "name": "데이비드 테퍼 · 스탠리 드러켄밀러",
@@ -973,32 +999,6 @@
   "src": "Fortune",
   "url": "https://fortune.com/2026/11/18/ai-bubble-owen-lamont-70-percent-four-horsemen-stock-issuance-anthropic-ipo/",
   "channel": "언론 인터뷰(이메일)"
- },
- {
-  "id": "aschen-1117",
-  "date": "2026-11-17",
-  "name": "레오폴드 아셴브레너",
-  "role": "시추에이셔널 어웨어니스(AI 헤지펀드)",
-  "stance": "낙관",
-  "topic": "3분기 13F: 9종목 15.8억 달러, AI 전력·채굴 인프라 집중",
-  "summary": "11/16 제출한 13F에서 9개 종목 약 15.8억 달러를 보유했고 최대 보유는 샤론AI(약 4.4억 달러)였습니다. 클린스파크·IREN·비트디어 같은 채굴→AI 데이터센터 전환주와 네비우스·샌디스크·블룸에너지 콜옵션도 담았습니다. 펀드 규모가 고점 450억 달러에서 약 100억 달러로 줄었다는 보도도 있습니다.",
-  "check": "보도",
-  "src": "Business Standard",
-  "url": "https://www.business-standard.com/technology/artificial-intelligence/ai-hedge-fund-back-in-market-after-near-collapse-bets-on-tech-stocks-126111700598_1.html",
-  "channel": "13F 공시(보도)"
- },
- {
-  "id": "druck-1117",
-  "date": "2026-11-17",
-  "name": "스탠리 드러켄밀러",
-  "role": "듀케인 패밀리오피스",
-  "stance": "신중",
-  "topic": "구리 공매도·주식 순노출 최소화, 'AI는 인프라보다 활용처'",
-  "summary": "TomorrowX 콘퍼런스에서 구리를 공매도하고 있고 주식은 롱·숏을 모두 줄여 순노출이 거의 없다고 밝혔습니다. 연준이 더는 금리를 내리지 않고 원자재 약세·신용 스프레드 확대가 보인다며 2027년 하반기 경기가 실망스러울 수 있다고 경고했고, 주식에선 AI 인프라보다 'AI 활용 사례'를 찾는다고 했습니다. 지금은 자본 보전이 우선이며 이 휴식은 이틀일 수도 6개월일 수도 있다고 했습니다.",
-  "check": "보도",
-  "src": "CoinDesk (Bloomberg 동일 보도)",
-  "url": "https://www.coindesk.com/business/2026/11/17/druckenmiller-says-he-is-short-copper-warns-of-economic-weakness-in-2027",
-  "channel": "콘퍼런스 발언(보도)"
  },
  {
   "id": "qs-2026-11-09-0",

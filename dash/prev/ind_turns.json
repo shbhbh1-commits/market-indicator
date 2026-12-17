@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "auto_export",
@@ -159,7 +159,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "build_start",
@@ -253,7 +253,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "gas_coal",
@@ -274,7 +274,7 @@
     "invert": false,
     "raw": "상승 조짐",
     "read": "상승 조짐",
-    "cur": 6.96,
+    "cur": 8.57,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -307,6 +307,13 @@
   "case": null,
   "news": [
    {
+    "date": "2026-12-16",
+    "title": "Natural gas prices weekly update: JKM, TTF and Henry Hub (14 December 2026)",
+    "src": "Global LNG Hub",
+    "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-14-december-2026/",
+    "point": "12/11 헨리허브 1월물 4.0달러로 전주(3.6달러)보다 올랐지만 TTF는 25.4→23.7달러, JKM은 23달러대로 내려 미국 가스만 강세(한파 예보)."
+   },
+   {
     "date": "2026-12-14",
     "title": "Natural gas slips to $3.881 after a $4.03 10-month high; record LNG pull keeps $4.10 in play",
     "src": "TradingNEWS",
@@ -319,13 +326,6 @@
     "src": "Reuters(BOE Report 전재)",
     "url": "https://boereport.com/2026/12/10/us-natgas-prices-hit-10-month-high-as-lng-flows-demand-rise/",
     "point": "NYMEX 천연가스 1월물이 6% 오른 3.872달러/MMBtu로 10개월 최고를 기록했고, 12월 미국 LNG 피드가스는 일평균 200억 입방피트로 11월 기록(196억)을 웃돌고 있다."
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Aust. coal exports via Newcastle to key Asian markets drop in Nov",
-    "src": "Mysteel",
-    "url": "https://www.mysteel.net/news/5152525-aust-coal-exports-via-newcastle-to-key-asian-markets-drop-in-nov",
-    "point": "11월 뉴캐슬항 석탄 선적은 1,327만t으로 전월 대비 7% 줄었으나 전년 대비로는 5.1% 늘었다."
    }
   ],
   "news_q": [
@@ -334,7 +334,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "consumer",
@@ -415,7 +415,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "kfood",
@@ -484,100 +484,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-16"
- },
- {
-  "id": "japan_yen",
-  "sector": "japan",
-  "title": "엔저 지속 → 방일 관광·일본 인바운드 소비",
-  "lamp": "상승 조짐",
-  "side": "상승",
-  "look": "일본 백화점 면세·돈키호테, 일본 여행 LCC·여행사",
-  "action": "엔/달러 150엔 이상 유지와 방일객 증가가 함께 가는지 확인",
-  "lag": "0~3개월",
-  "why": "엔이 약하면 외국인에게 일본 물건이 싸진다. 방일객 → 면세·백화점 매출로 이어진다.",
-  "confirm": "확인 지표 1/2개 같은 방향",
-  "triggers": [
-   {
-    "ind": "usdjpy",
-    "name": "엔/달러",
-    "role": "핵심",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 1.04,
-    "asof": "2026-12",
-    "basis": "수준 (전년비 참고)",
-    "kind": "수준 변화"
-   },
-   {
-    "ind": "jp_inbound",
-    "name": "방일 외래객(국적별)",
-    "role": "핵심",
-    "invert": false,
-    "raw": "상승 조짐",
-    "read": "상승 조짐",
-    "cur": 0.41,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "jp_dept",
-    "name": "일본 백화점 매출·면세 매출",
-    "role": "확인",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 6.0,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "ppih",
-    "name": "돈키호테(PPIH) 월차 매출",
-    "role": "확인",
-    "invert": false,
-    "raw": "하락 조짐",
-    "read": "하락 조짐",
-    "cur": 3.0,
-    "asof": "2026-10",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   }
-  ],
-  "case": null,
-  "news": [
-   {
-    "date": "2026-12-09",
-    "title": "Yen's quiet unraveling set to test Tokyo's nerve",
-    "src": "Reuters(코리아타임스 전재)",
-    "url": "https://www.koreatimes.co.kr/world/20261209/yens-quiet-unraveling-set-to-test-tokyos-nerve",
-    "point": "엔/달러가 이달 161.47엔으로 4개월 최고까지 올라 7월 개입 직전 수준(163엔)에 근접했고, 다수 애널리스트는 일본은행이 12월 1.5%로 인상할 것으로 본다."
-   },
-   {
-    "date": "2026-12-02",
-    "title": "엔화값 4개월 만에 161엔대 추락..日 '석달마다 금리 인상' 관측",
-    "src": "파이낸셜뉴스",
-    "url": "https://www.fnnews.com/news/202612021546420217",
-    "point": "엔/달러 환율이 12월 2일 161엔대로 4개월 만에 최고로 올랐고, 시장은 이달 일본은행의 0.25%p 인상(1.50%)을 예상한다."
-   },
-   {
-    "date": "2026-11-18",
-    "title": "방일 외국인 10월 391만명, 단월 사상 최대…3개월 만에 전년 상회 (JNTO 속보)",
-    "src": "트래블보이스(Travel Voice)",
-    "url": "https://www.travelvoice.jp/20261118-160889",
-    "point": "10월 방일 외국인은 391만2,500명(+0.4%)으로 단월 최대였고, 한국인은 103만5,800명(+19.4%)으로 1위를 차지했다."
-   }
-  ],
-  "news_q": [
-   "방일 외국인",
-   "엔저 면세 매출"
-  ],
-  "prev_lamp": "상승 조짐",
-  "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "battery_ev",
@@ -636,7 +543,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "build_unsold",
@@ -717,7 +624,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "refining",
@@ -738,7 +645,7 @@
     "invert": false,
     "raw": "하락 지속",
     "read": "하락 지속",
-    "cur": -0.48,
+    "cur": -1.33,
     "asof": "2026-12",
     "basis": "수준 (전년비 참고)",
     "kind": "수준 변화"
@@ -784,9 +691,9 @@
    "정제마진",
    "정유사 실적"
   ],
-  "prev_lamp": "상승 조짐",
+  "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "food_cost",
@@ -857,7 +764,100 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
+ },
+ {
+  "id": "japan_yen",
+  "sector": "japan",
+  "title": "엔저 지속 → 방일 관광·일본 인바운드 소비",
+  "lamp": "꺼짐",
+  "side": "상승",
+  "look": "일본 백화점 면세·돈키호테, 일본 여행 LCC·여행사",
+  "action": "엔/달러 150엔 이상 유지와 방일객 증가가 함께 가는지 확인",
+  "lag": "0~3개월",
+  "why": "엔이 약하면 외국인에게 일본 물건이 싸진다. 방일객 → 면세·백화점 매출로 이어진다.",
+  "confirm": "확인 지표 1/2개 같은 방향",
+  "triggers": [
+   {
+    "ind": "usdjpy",
+    "name": "엔/달러",
+    "role": "핵심",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 1.44,
+    "asof": "2026-12",
+    "basis": "수준 (전년비 참고)",
+    "kind": "수준 변화"
+   },
+   {
+    "ind": "jp_inbound",
+    "name": "방일 외래객(국적별)",
+    "role": "핵심",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 3.0,
+    "asof": "2026-11",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "jp_dept",
+    "name": "일본 백화점 매출·면세 매출",
+    "role": "확인",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 6.0,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "ppih",
+    "name": "돈키호테(PPIH) 월차 매출",
+    "role": "확인",
+    "invert": false,
+    "raw": "하락 조짐",
+    "read": "하락 조짐",
+    "cur": 3.0,
+    "asof": "2026-10",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   }
+  ],
+  "case": null,
+  "news": [
+   {
+    "date": "2026-12-09",
+    "title": "Yen's quiet unraveling set to test Tokyo's nerve",
+    "src": "Reuters(코리아타임스 전재)",
+    "url": "https://www.koreatimes.co.kr/world/20261209/yens-quiet-unraveling-set-to-test-tokyos-nerve",
+    "point": "엔/달러가 이달 161.47엔으로 4개월 최고까지 올라 7월 개입 직전 수준(163엔)에 근접했고, 다수 애널리스트는 일본은행이 12월 1.5%로 인상할 것으로 본다."
+   },
+   {
+    "date": "2026-12-02",
+    "title": "엔화값 4개월 만에 161엔대 추락..日 '석달마다 금리 인상' 관측",
+    "src": "파이낸셜뉴스",
+    "url": "https://www.fnnews.com/news/202612021546420217",
+    "point": "엔/달러 환율이 12월 2일 161엔대로 4개월 만에 최고로 올랐고, 시장은 이달 일본은행의 0.25%p 인상(1.50%)을 예상한다."
+   },
+   {
+    "date": "2026-11-18",
+    "title": "방일 외국인 10월 391만명, 단월 사상 최대…3개월 만에 전년 상회 (JNTO 속보)",
+    "src": "트래블보이스(Travel Voice)",
+    "url": "https://www.travelvoice.jp/20261118-160889",
+    "point": "10월 방일 외국인은 391만2,500명(+0.4%)으로 단월 최대였고, 한국인은 103만5,800명(+19.4%)으로 1위를 차지했다."
+   }
+  ],
+  "news_q": [
+   "방일 외국인",
+   "엔저 면세 매출"
+  ],
+  "prev_lamp": "상승 조짐",
+  "new": false,
+  "asof": "2026-12-17"
  },
  {
   "id": "machine_capex",
@@ -928,7 +928,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "paper_board",
@@ -1004,7 +1004,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "power_grid",
@@ -1061,7 +1061,7 @@
     "invert": false,
     "raw": "하락 턴",
     "read": "하락 턴",
-    "cur": -5.78,
+    "cur": -5.37,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -1076,7 +1076,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "semi_cycle",
@@ -1148,7 +1148,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "semi_equip",
@@ -1207,7 +1207,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "ship_price",
@@ -1270,7 +1270,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "kculture",
@@ -1347,7 +1347,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "ship_freight",
@@ -1394,7 +1394,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  },
  {
   "id": "steel_spread",
@@ -1465,6 +1465,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-16"
+  "asof": "2026-12-17"
  }
 ]
