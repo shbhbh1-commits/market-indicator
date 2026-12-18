@@ -18,7 +18,9 @@ for t in ('DT_1M25001', 'DT_1M25009'):
     else: out['meta:' + t] = j
     save()
 import sys; sys.path.insert(0, 'ind'); import collect as c
-for nm, a in (('총지수', ('DT_1M25001', '소비자물가지수', ['전국', '0 총지수'])), ('근원', ('DT_1M25009', '소비자물가지수', ['식료품 및 에너지제외 지수'])), ('식료품', ('DT_1M25001', '소비자물가지수', ['전국', '01.1 식료품']))):
-    try: s, u = c.kosis('101', *a); out['run:' + nm] = [u, list(s.items())[-3:]]
+for nm, f in c.SRC['cpi'] if hasattr(c, 'SRC') and 'cpi' in getattr(c, 'SRC', {}) else []:
+    pass
+for nm, a in (('총지수', ('DT_1M25001', '소비자물가지수', ['전국', '총지수'])), ('근원', ('DT_1M25009', '소비자물가지수', ['식료품및에너지제외지수'])), ('식료품', ('DT_1M25001', '소비자물가지수', ['전국', '식료품']))):
+    try: s, u = c.kosis('101', *a); out['run:' + nm] = [u, len(s), list(s.items())[-3:]]
     except Exception as e: out['run:' + nm] = repr(e)[:300]
     save()
