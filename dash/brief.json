@@ -1,110 +1,130 @@
 {
- "date": "2026-12-18",
- "session": "2026-12-17(목) 미국 정규장",
- "headline": "러트닉 상원 증언에 수출통제 압박 완화 해석 + 앤트로픽의 엔비디아 칩 약 170억 달러 구매 협의 보도 → 엔비디아 +11.75%·SOX +8.65%, S&P +3.19%로 올해 두 번째 큰 상승. 다만 마이크론은 사상 최대 실적에도 시간외 약 −6%",
- "lead": "목요일 미국장은 11월 AI 반도체 투매의 두 축이 같은 날 풀린 반등이었습니다. 러트닉 상무장관이 상원 은행위에서 엔비디아 칩 밀수는 ‘확실하다’면서도 책임을 베센트·그리어에게 돌리자 시장은 엔비디아에 대한 규제 압박이 누그러진 것으로 받아들였고, 앤트로픽이 엔비디아 칩 약 170억 달러어치 구매를 협의 중이라는 보도가 AI 수요 의구심을 덜었습니다. 엔비디아 +11.75%·AMD +11.6%·브로드컴 +7.87%로 SOX가 +8.65% 뛰었고 11개 업종이 모두 올랐습니다. 하지만 10년물도 약 4.97%(+8bp)로 올라 ‘금리 덕’이 아닌 ‘뉴스 덕’ 반등이었고, 동일가중 S&P는 +1.73%에 그쳤습니다. 장 마감 뒤 마이크론은 매출 636억 달러·2분기 가이던스 680억 달러로 기대를 넘었지만 시간외 약 6% 밀려 기대가 이미 가격에 들어 있음을 보여 줬습니다.",
+ "date": "2026-12-19",
+ "session": "2026-12-18(금) 미국 정규장",
+ "headline": "과매도 반발 3일째 + 사상 최대 옵션 만기 → S&P +1.46%(7,301)·나스닥 +1.92%, 소비재·대형 기술주가 견인. 반도체는 마이크론 −6.2%(역풍 경고)에 SOX +0.1%로 제자리",
+ "lead": "금요일 미국장은 ‘뉴스’보다 ‘포지션’이 움직인 날이었습니다. 웨드부시의 마소카가 ‘모든 게 과매도’라고 표현했듯 11~12월 급락으로 쌓인 헤지와 숏이 연말 절세 매도 둔화, 그리고 연계 주식 약 8.3조 달러로 역대 최대인 분기 옵션 만기와 맞물려 풀렸습니다. VIX가 17.39(−14.7%)로 떨어졌고 S&P는 3거래일 연속 1% 넘게 올라 주간 약 +3.3%, 나스닥은 약 +5.5%를 기록했습니다. 다만 상승을 이끈 것은 테슬라·아마존 같은 소비재와 마이크로소프트·애플이었고, 직전 이틀 15.2% 뛴 반도체는 마이크론이 사상 최대 실적에도 수출통제·중국·데이터센터 규제 역풍을 언급하며 6.2% 빠지자 쉬어 갔습니다. 10년물이 4.98%로 5% 문턱에 머물고 윌리엄스 뉴욕 연은 총재가 ‘금리를 조금 더 올려야 한다’고 해, 금리 하락이 아닌 수급발 반등이라는 점을 기억해야 합니다.",
  "moves": [
   {
    "name": "S&P500",
-   "chg": "+3.19%",
-   "note": "7,196.60 · 올해 두 번째 큰 상승 · 10월 6일 고점(7,818.93) 대비 −8.0% · RSI 47.6"
+   "chg": "+1.46%",
+   "note": "7,301.33 · 주간 약 +3.3%"
   },
   {
    "name": "나스닥 종합",
-   "chg": "+4.14%",
-   "note": "24,420.18(+971p) · 나스닥100 +4.4%(27,406.29, 야후 종가)"
+   "chg": "+1.92%",
+   "note": "24,888.18 · 주간 약 +5.5%"
   },
   {
    "name": "다우",
-   "chg": "+2.21%",
-   "note": "48,973.79(+1,057p)"
+   "chg": "+1.23%",
+   "note": "49,574.63 · 주간 약 +1.2%"
   },
   {
    "name": "러셀2000",
-   "chg": "+2.34%",
-   "note": "2,667.86"
+   "chg": "+0.72%",
+   "note": "2,687.17"
   },
   {
    "name": "필라델피아 반도체(SOX)",
-   "chg": "+8.65%",
-   "note": "SMH +8.33% · RSI 55.9"
+   "chg": "+0.1%",
+   "note": "10,194.41 · 대시보드 야후 종가 계산(직전 2거래일 +15.2%)"
   },
   {
-   "name": "동일가중 S&P(RSP)",
-   "chg": "+1.73%",
-   "note": "SPY +3.30%의 절반 — 대형 기술주 쏠림"
+   "name": "마이크론",
+   "chg": "−6.22%",
+   "note": "806.37달러"
+  },
+  {
+   "name": "앤트로픽",
+   "chg": "+12.8%",
+   "note": "155.07달러 · 시총 2조 달러 돌파"
   },
   {
    "name": "VIX",
-   "chg": "−14.26%",
-   "note": "20.38 · VIX/VIX3M 0.926(콘탱고)"
+   "chg": "−14.67%",
+   "note": "17.39"
   },
   {
    "name": "미 10년물",
-   "chg": "+8bp",
-   "note": "약 4.97%(전일 4.89%, 확정치 아님)"
+   "chg": "+0.8bp",
+   "note": "4.979%"
   },
   {
-   "name": "WTI",
-   "chg": "+2.94%",
-   "note": "약 80.64달러(마감 직후 호가) · 브렌트 87.51달러(+1.54%)"
+   "name": "브렌트",
+   "chg": "+0.39%",
+   "note": "90.02달러 · 주간 +6.2%"
+  },
+  {
+   "name": "금",
+   "chg": "−1.78%",
+   "note": "약 3,668달러"
   }
  ],
- "movers": "오름: 엔비디아 +11.75%(137.77달러), AMD +11.6%(507.18달러), 브로드컴 +7.87%(389.05달러), 마이크론 +7.24%(859.81달러, 실적 전), 마이크로소프트·알파벳·메타 각 약 +4%, 앤트로픽 +4%(5일 연속 상승). 울프스피드는 장중 약 30%↑(마이크론 계약), 로빈후드 장중 10%↑. 상대 약세: 컴캐스트·쇼피파이·FICO·코카콜라·홈디포. 시간외: 마이크론 약 810달러(약 −6%).",
+ "movers": "상승: 앤트로픽 +12.8%, 노르웨이지안 크루즈 +6.96%, 카니발 +6.51%, 크라우드스트라이크 +5.82%, 테슬라 +4.6%, 마이크로소프트 +2.9%, 애플 +2.7%, 엔비디아 +2.5%. 하락: 나이키 −6.65%(2분기 매출 예상 하회·중국 판매 급감), 마이크론 −6.22%, 비트코인 약세에 가상자산주 약세.",
  "drivers": [
   {
    "rank": 1,
    "weight": "핵심",
-   "title": "수출통제 압박 완화 해석 — 러트닉 상원 증언",
-   "detail": "러트닉 상무장관은 상원 은행위에서 엔비디아 칩의 중국 밀수는 ‘확실하다’고 하면서 책임을 베센트 재무장관·그리어 USTR에게 돌렸습니다. 시장은 엔비디아를 직접 겨냥한 추가 규제 압박이 약해진 것으로 해석했고, 랠리는 증언 동안 커졌습니다. 전날 중국 측의 ‘칩 수출 확대 의향’ 발표에 이은 두 번째 완화 신호지만, 어떤 허가·칩인지는 여전히 확인되지 않았습니다.",
-   "path": "중국 매출·규제 리스크 할인 축소 → 엔비디아·AMD 재평가 → 지수 내 비중 큰 반도체가 S&P·나스닥 견인",
-   "src": "Yahoo Finance·TipRanks",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "title": "과매도 되돌림·절세 매도 둔화",
+   "detail": "11월 AI 투매와 12월 초 연준 인상으로 쌓인 매도 포지션이 되감겼습니다. 웨드부시 마소카는 과매도와 연말 절세 매도 둔화를 이유로 꼽았고, 하트넷(BofA)은 12/15 세계 시장의 91%가 50일·200일선 아래로 내려가 ‘글로벌 브레드스 룰’ 매수 신호가 켜졌다고 집계했습니다.",
+   "path": "매도 소진·숏 커버 → 낙폭 컸던 소비재·대형 기술주 반등 → 3거래일 연속 1%+ 상승",
+   "src": "Reuters·TheStreet Pro",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html",
    "check": "보도"
   },
   {
    "rank": 2,
    "weight": "핵심",
-   "title": "AI 수요 확인 — 앤트로픽의 엔비디아 칩 약 170억 달러 구매 협의 보도",
-   "detail": "12/21 나스닥100 편입을 앞둔 앤트로픽이 엔비디아 칩 약 170억 달러어치를 사기 위해 협의 중이라는 보도가 나왔습니다. ‘AI 설비투자가 꺾인다’는 11월 투매 논리와 반대 방향의 재료입니다.",
-   "path": "AI 칩 수요 의구심 완화 → 엔비디아·브로드컴·메모리 동반 상승 → SOX +8.65%",
-   "src": "Yahoo Finance·Quartz",
-   "url": "https://qz.com/the-5-market-moves-driving-the-mid-december-rally-in-ai-chip-stocks",
-   "check": "보도(협의 단계, 확정 계약 아님)"
+   "title": "역대 최대 분기 옵션 만기(연계 주식 약 8.3조 달러)",
+   "detail": "애심 리서치 집계로 올해 12월 만기가 역대 최대였습니다. 풋 헤지가 만기와 함께 사라지면 딜러가 쥐고 있던 선물 매도 헤지를 되사며 지수가 밀려 올라가고 변동성은 눌립니다(추정).",
+   "path": "풋 만기·헤지 해소 → 딜러 선물 환매수 → 지수 상승·VIX 17.39(−14.7%)",
+   "src": "Reuters(Yahoo Finance 게재)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html",
+   "check": "보도+추정"
   },
   {
    "rank": 3,
-   "weight": "배경",
-   "title": "헤지 청산·옵션 만기 앞 포지션 되돌림",
-   "detail": "파이퍼샌들러는 연휴를 앞두고 투자자들이 헤지(풋)를 팔고 있다고 진단했습니다. 공포탐욕 풋/콜 지표가 16.8(극단적 공포)일 만큼 풋이 쌓인 상태에서 금요일(12/18) 분기 옵션 만기를 앞두고 헤지가 풀리면 딜러의 선물·주식 매수로 상승이 커질 수 있습니다(추정).",
-   "path": "풋 매도·헤지 해소 → 딜러 헤지 매수 → 지수 상승 증폭, VIX −14%",
-   "src": "Quartz",
-   "url": "https://qz.com/the-5-market-moves-driving-the-mid-december-rally-in-ai-chip-stocks",
-   "check": "보도+추정"
+   "weight": "핵심",
+   "title": "마이크론 ‘기록적 실적 + 역풍 경고’ → 반도체 쉬어 감",
+   "detail": "매출이 전년 대비 360% 늘었지만 로이터에 따르면 회사가 미국 수출통제, 중국 약세, 데이터센터 규제 강화를 역풍으로 언급했습니다. 직전 2거래일 SOX가 15.2% 급등한 직후라 차익실현과 겹쳤습니다.",
+   "path": "메모리 가이던스·규제 경고 → 마이크론 −6.2% → SOX 상승 멈춤, 소비재로 주도권 이동",
+   "src": "Reuters·Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue",
+   "check": "보도"
   },
   {
    "rank": 4,
    "weight": "배경",
-   "title": "고용 안정 — 신규 실업수당 18.1만 건",
-   "detail": "청구 건수가 18.1만 건으로 낮아 ‘적게 뽑고 적게 자르는’ 노동시장이 유지됐습니다. 경기 급랭 우려를 덜었지만, 연준의 2027년 추가 인상 경로를 바꿀 재료는 아니었습니다.",
-   "path": "경기 침체 우려 완화 → 경기민감주·소형주 동반 상승(러셀 +2.34%)",
+   "title": "앤트로픽 시총 2조 달러·12/21 나스닥100 편입",
+   "detail": "앤트로픽이 12.8% 올라 시총 2조 달러를 넘고 세계 7위가 됐습니다. 지수 편입을 앞둔 추종 자금 매수 기대가 붙었습니다.",
+   "path": "편입 수급 기대 → 앤트로픽 급등 → 나스닥 상대 강세(편입 뒤엔 기존 종목 비중 축소 매도)",
    "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
    "check": "보도"
   },
   {
    "rank": 5,
    "weight": "배경",
-   "title": "마이크론 실적 기대 선반영",
-   "detail": "마이크론은 장중 +7.24% 오른 뒤 실적(매출 636.1억 달러·조정 EPS 39.93달러·2분기 가이던스 680억 달러·조정 이익률 87.0%)을 냈지만 시간외 약 6% 내렸습니다. HBM 2027년 물량 대부분이 계약으로 묶였다는 점은 긍정적이지만, 가이던스 상회 폭이 기대만큼 크지 않았다는 반응입니다.",
-   "path": "메모리 기대 선반영 → 실적 후 차익 실현 → 18일 하이닉스·삼성 시초가 변수",
-   "src": "StockTitan(보도자료)·Quartz",
-   "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
-   "check": "원문"
+   "title": "연준 매파 발언·BoJ 인상 — 금리는 반등을 돕지 않았다",
+   "detail": "윌리엄스 총재가 AI발 수요가 물가를 자극한다며 추가 인상을 시사했고 선물은 1월 인상 확률 약 85%를 반영했습니다. 일본은행은 1.50%로 올렸습니다. 10년물은 4.98%로 거의 변하지 않았습니다.",
+   "path": "긴축 기대 유지 → 장기금리 5% 문턱 → 기술주 멀티플 상단 제한",
+   "src": "TheStreet Pro·Newsquawk",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-18",
+   "check": "보도"
+  },
+  {
+   "rank": 6,
+   "weight": "배경",
+   "title": "미시간대 소비심리 12월 확정치 개선",
+   "detail": "야후·로이터는 12월 소비심리가 개선돼 10개월 만에 가장 높았다고 전했습니다(세부 수치는 기사 본문에서 확인 못 함). 크루즈·소비재 강세와 같은 방향입니다.",
+   "path": "소비 심리 개선 → 경기소비재 상대 강세",
+   "src": "Yahoo Finance·Reuters",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "check": "보도(수치 미확인)"
   }
  ],
- "rates_note": "금리발 반등이 아닙니다. 10년물이 약 4.97%(+8bp)로 올랐고 10년 실질금리도 2.81%(12/16, liq_summary)로 높은데 나스닥(+4.14%)이 다우(+2.21%)를 크게 앞섰고 방어 업종(코카콜라·홈디포)은 상대 약세였습니다. 즉 정책(수출통제)·수요(앤트로픽) 뉴스발 위험 선호이며, 주식 매수와 채권 매도가 동시에 나온 날입니다. 금리가 5%를 넘으면 멀티플 부담이 다시 부각될 수 있습니다. 장단기 금리차: 미국 10−2년 19bp·10년−3개월 51bp(새 신호 없음), 한국 10−2년 3bp(역전까지 3bp 근접)·10−3년 13.5bp(근접).",
- "dash_read": "CNN 공포탐욕 32.0(공포)으로 전일 22.6(극단적 공포)에서 한 단계 올라섰습니다. 하위지표는 시장 모멘텀 10·풋/콜 16.8·정크본드 수요 15.8이 여전히 극단적 공포이고, 안전자산 수요만 56.4(탐욕)입니다. VIX 20.38(−14%), VIX/VIX3M 0.926·VIX9D/VIX 0.956으로 기간구조는 정상(콘탱고)입니다. 하이일드 스프레드 389bp·투자등급 103bp는 경보 상태지만 HYG/IEF 1개월 +0.1%로 신용 경색 신호는 없습니다. 하루 급등에도 모멘텀(125일선 대비)이 바닥이라 추세 전환으로 보기엔 이릅니다.",
+ "rates_note": "금리발 반등이 아닙니다. 10년물 4.979%(+0.8bp)로 그대로였고 10년 실질금리도 2.86%(12/17, liq_summary)로 높은데 나스닥(+1.92%)이 다우(+1.23%)를 앞섰고, 방어 업종이 아닌 경기소비재가 주도했습니다. 하이일드 스프레드 371bp(1주 −5bp)로 신용도 안정이라 신용발도 아닙니다. 즉 옵션 만기·과매도 되돌림이라는 수급발 반등이며, 반도체만 마이크론 실적·규제(정책발) 탓에 빠졌습니다. 장단기 금리차: 미국 10−2년 18bp·10년−3개월 59bp(신호 없음), 한국 10−2년 4.8bp(역전까지 5bp 근접)·10−3년 13.4bp(근접), 새 신호 없음.",
+ "dash_read": "CNN 공포탐욕은 오늘 미갱신으로, 직전 값 32.0(공포, 12/17 마감)을 유지합니다. VIX 17.39(−14.7%)·VIX/VIX3M 0.857·VIX9D/VIX 0.822로 기간구조는 정상(콘탱고)이고, 과매도(RSI<30) 종목은 34개 중 0개입니다. 다만 SKEW 147.4로 꼬리위험 헤지 수요는 높은 편입니다. 하이일드 371bp·투자등급 99bp, HYG/IEF 1개월 +0.0%로 신용은 평온합니다. VIX가 만기 효과로 눌린 만큼 다음 주 VIX가 20을 다시 넘는지 확인할 필요가 있습니다.",
  "lessons": [
   {
    "name": "데이비드 테퍼",
@@ -156,11 +176,11 @@
   }
  ],
  "habits": [
-  "‘두 악재가 동시에 풀린 날’은 그 둘이 공식 확인됐는지부터 본다 — 러트닉 증언도, 앤트로픽 170억 달러도 아직 확정된 정책·계약이 아니다",
-  "동일가중 지수를 같이 본다 — S&P +3.3% 대 RSP +1.7%는 바닥 확인보다 대형주 쏠림이다",
-  "주가와 금리가 같이 오른 날은 금리 덕이 아니라 뉴스 덕이다 — 10년물 5% 돌파 여부를 다음 체크포인트로 적어 둔다",
-  "좋은 실적에 주가가 빠지면(마이크론 시간외 −6%) ‘기대가 얼마나 들어 있었나’를 기록한다 — 실적 전날 +7%면 이미 많이 반영된 것",
-  "옵션 만기 주간의 급등락은 한 박자 늦춰 해석한다 — 헤지 해소로 커진 움직임은 만기 뒤 되돌려지기도 한다"
+  "만기일 급등은 만기 ‘다음 주’에 재평가한다 — 헤지 해소로 커진 상승은 되돌려지기도 한다",
+  "좋은 실적에 주가가 빠지면 경영진이 말한 ‘역풍’ 단어를 적어 둔다 — 마이크론의 수출통제·중국·규제 언급이 다음 분기 숫자보다 먼저다",
+  "반등 주도 업종이 바뀌는지 본다 — 반도체에서 소비재로 넘어갔다면 바닥 확인보다 순환매일 수 있다",
+  "지수와 금리를 같이 본다 — 10년물 5% 문턱에서 주가가 오르면 ‘금리 덕’이 아니므로 금리 돌파 때의 취약성을 기억한다",
+  "매수 신호(브레드스 룰)와 저항선(200일선 7,377)을 함께 적는다 — 신호 하나로 결론 내리지 않는다"
  ],
  "f13": [
   {
@@ -196,76 +216,81 @@
  ],
  "watch": [
   {
-   "when": "12/18(금) · 한국 12/18 낮",
-   "what": "일본은행(BoJ) 금리 결정",
-   "why": "일본 10년물 2.6%대에서 추가 인상 여부가 엔화·글로벌 장기금리에 영향을 줍니다."
-  },
-  {
-   "when": "12/18(금) 오전 · 한국 시간",
-   "what": "한국 증시 — 마이크론 시간외 −6% 반영",
-   "why": "미국 반도체 급등과 마이크론 실적 후 하락이 하이닉스·삼성 시초가에 엇갈려 반영됩니다."
-  },
-  {
-   "when": "12/18(금) · 한국 12/19 새벽 마감",
-   "what": "미국 분기 옵션 만기(트리플위칭)",
-   "why": "풋이 많이 쌓였던 만큼 만기 전후 변동성과 되돌림 가능성에 주의합니다."
-  },
-  {
-   "when": "12/18(금) 오후 · 한국 시간",
-   "what": "SCFI 컨테이너 운임 발표",
-   "why": "유럽·지중해 운임 급등이 이어지는지가 해운 턴 지시등 판단 자료입니다."
+   "when": "12/21(월) · 한국 시간",
+   "what": "한국 12월 1~20일 수출",
+   "why": "반도체 수출 급증이 이어지는지, 경기선행지수 하락 점등·소비 둔화와 엇갈리는지 확인합니다."
   },
   {
    "when": "12/21(월) 개장 전 · 한국 12/21 밤",
    "what": "앤트로픽 나스닥100 편입",
-   "why": "지수 추종 자금의 편입 매수와 기존 종목 비중 축소가 함께 일어납니다."
+   "why": "편입 매수와 기존 대형 기술주 비중 축소 매도가 동시에 일어납니다."
   },
   {
-   "when": "12/21(월) · 한국 시간",
-   "what": "한국 12월 1~20일 수출",
-   "why": "12월 초순 반도체 수출 급증이 이어지는지 — 경기선행지수 하락 점등과 엇갈리는지 확인합니다."
+   "when": "12/21(월)~ · 한국 12/22 새벽부터",
+   "what": "옵션 만기 다음 주의 되돌림 여부",
+   "why": "사상 최대 만기로 눌린 VIX가 다시 20을 넘으면 이번 반등은 헤지 해소 효과였다는 뜻입니다."
+  },
+  {
+   "when": "12/24(목) · 한국 오후",
+   "what": "한국부동산원 주간 아파트 가격",
+   "why": "서울 3주 연속 하락(−0.10%)의 낙폭이 커지는지 — 착공 상승 조짐 지시등과 엇갈립니다."
+  },
+  {
+   "when": "12/24(목) 13시 조기 폐장 · 한국 12/25 03시, 12/25 휴장",
+   "what": "미국 성탄절 연휴 장",
+   "why": "거래가 얇아 작은 수급에도 지수가 크게 움직일 수 있습니다."
+  },
+  {
+   "when": "12/25(금) · 한국 오후",
+   "what": "SCFI 컨테이너 운임",
+   "why": "4주 연속 상승(3,812.91)이 이어지는지 — 해운 지시등 판단 자료입니다."
+  },
+  {
+   "when": "12/30(수) 14시 · 한국 12/31 04시",
+   "what": "FOMC 12월 회의 의사록",
+   "why": "1월 추가 인상(시장 약 85% 반영)에 대한 위원들의 온도차를 확인합니다."
   }
  ],
  "sources": [
   {
-   "title": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
-  },
-  {
-   "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day",
    "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
   },
   {
-   "title": "U.S. Stocks Surge Into the Close as Nasdaq Rises Nearly 1,000 Points",
-   "src": "TipRanks",
-   "url": "https://www.tipranks.com/news/u-s-stocks-surge-into-the-close-as-nasdaq-rises-nearly-1000-points"
+   "title": "Equities climb in broad rally but Micron warning weighs on semis",
+   "src": "Reuters(Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equities-climb-broad-rally-micron-200040019.html"
   },
   {
-   "title": "The AI chip rally lifted Nvidia, Asian stocks, and Anthropic shares",
-   "src": "Quartz",
-   "url": "https://qz.com/the-5-market-moves-driving-the-mid-december-rally-in-ai-chip-stocks"
+   "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300",
+   "src": "Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue"
   },
   {
-   "title": "Micron Technology Reports Record Results for the First Quarter of Fiscal 2027",
-   "src": "StockTitan(보도자료)",
-   "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
+   "title": "Stock Market Today: December 18, 2026",
+   "src": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
   },
   {
-   "title": "Micron fiscal Q1 2027 earnings: record revenue tops guidance",
-   "src": "Quartz",
-   "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+   "title": "Daily US Opening News - 18th December 2026",
+   "src": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
   },
   {
-   "title": "Bank of England holds rates at 4% as ECB raises rates 25 basis points",
-   "src": "Quartz",
-   "url": "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
+   "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html"
   },
   {
-   "title": "Wall Street gives back all of 2026 return",
-   "src": "FXStreet",
-   "url": "https://www.fxstreet.com/analysis/wall-street-gives-back-all-of-2026-return-dow-and-nasdaq-turn-negative-as-the-fed-and-the-ai-trade-collide-202612161515"
+   "title": "European stocks close up 1.2% as chips recover",
+   "src": "MLQ.ai",
+   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/"
+  },
+  {
+   "title": "Oil prices rebound more than 5% this week",
+   "src": "EnergyNow",
+   "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
   }
  ]
 }

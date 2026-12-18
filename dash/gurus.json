@@ -1,5 +1,70 @@
 [
  {
+  "id": "ackman-cheap-1216",
+  "date": "2026-12-16",
+  "name": "빌 애크먼",
+  "role": "퍼싱스퀘어 CEO",
+  "stance": "낙관",
+  "topic": "‘내가 아는 주식은 정말 싸다’…AI 공포가 만든 매수 기회, 단 엔비디아는 보류",
+  "summary": "애크먼은 12/16 X 글과 윌프레드 프로스트의 팟캐스트에서 AI 투매 이후 자신이 아는 종목들이 매우 싸졌다며 2020년 3월과 비교했습니다. 마이크로소프트·아마존·메타가 연 19~24% 이익 성장에 선행 PER 22~26배라고 봤지만, 엔비디아는 5년 뒤 마진을 예측하기 어렵다며 사지 않는다고 했습니다. 시장 전체가 싸다거나 바닥이라고 말한 것은 아니라고 선을 그었습니다.",
+  "check": "보도",
+  "src": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/18/bill-ackman-says-stocks-are-stupid-cheap-wall-streets-ai-panic-has-created-the-best-buying-opportunity-in-6-years/",
+  "channel": "X·팟캐스트(The Master Investor)"
+ },
+ {
+  "id": "williams-demand-1218",
+  "date": "2026-12-18",
+  "name": "존 윌리엄스",
+  "role": "뉴욕 연은 총재",
+  "stance": "매파",
+  "topic": "‘금리를 조금 더 올려야’…AI가 공급보다 수요를 먼저 만들어 물가를 자극",
+  "summary": "윌리엄스는 12/18 CNBC 인터뷰에서 경제가 다소 더 높은 금리를 필요로 한다고 말했습니다. 큰 수요 급증이 인플레이션을 만들고 있고, AI는 공급보다 수요를 먼저 가져온다는 진단입니다. 같은 날 선물시장은 1월 추가 인상 확률을 약 85%로 반영했습니다(더스트리트).",
+  "check": "보도",
+  "src": "TheStreet Pro(CNBC 인터뷰 인용)",
+  "url": "https://pro.thestreet.com/stock-market-today/2026-12-18",
+  "channel": "CNBC 인터뷰"
+ },
+ {
+  "id": "hartnett-breadth-1218",
+  "date": "2026-12-18",
+  "name": "마이클 하트넷",
+  "role": "BofA 수석 투자전략가",
+  "stance": "중립",
+  "topic": "글로벌 ‘시장 폭’ 매수 신호 점등…그래도 S&P 7,377(200일선) 위 안착은 ‘어렵다’",
+  "summary": "하트넷은 12/15(화) 세계 주식시장의 91%가 50일·200일 이동평균 아래로 내려가 2001년 이후 24번째 ‘글로벌 브레드스 룰’ 매수 신호가 켜졌다고 밝혔습니다. 지난주 주식형 펀드에 725억 달러(미국 508억 달러)가 들어왔다고 집계했습니다. 다만 S&P500이 200일선(7,377) 위로 오래 버티는 반등은 어렵다고 봤습니다.",
+  "check": "보도",
+  "src": "TheStreet Pro(BofA 보고서 인용)",
+  "url": "https://pro.thestreet.com/stock-market-today/2026-12-18",
+  "channel": "BofA 주간 보고서"
+ },
+ {
+  "id": "fink-capital-1211",
+  "date": "2026-12-11",
+  "name": "래리 핑크",
+  "role": "블랙록 CEO",
+  "stance": "신중",
+  "topic": "‘금융 50년 경력에서 가장 큰 자본 쟁탈전’…AI 투자에 모두의 차입비용 상승",
+  "summary": "핑크는 WSJ 기고에서 AI 인프라·정부 부채 등이 동시에 자금을 빨아들이며 금융 경력 50년 중 가장 치열한 자본 경쟁이 벌어지고 있다고 썼습니다. 그 결과 모두의 차입비용이 오른다는 경고입니다. 블랙록은 미국의 연간 자금 수요가 2030년 7.5조 달러를 넘을 수 있다고 봤습니다.",
+  "check": "보도",
+  "src": "Yahoo Finance(Moneywise)",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-larry-fink-warns-biggest-134500120.html",
+  "channel": "WSJ 기고"
+ },
+ {
+  "id": "varadhan-gs-1212",
+  "date": "2026-12-12",
+  "name": "아쇽 바라단",
+  "role": "골드만삭스 글로벌 뱅킹·마켓 공동대표",
+  "stance": "낙관",
+  "topic": "AI 투매는 ‘빠져나갈 이유가 아니라 기회’…2027년 주식·채권 모두 좋을 것",
+  "summary": "바라단은 골드만 팟캐스트에서 AI 매도세를 투자 기회로 보고 투자를 유지해야 한다고 말했습니다. 내년 AI 설비투자 자금 수요를 약 1.3~1.4조 달러로 추정했고, 채권은 10년 이상 장기물을 선호한다고 했습니다. 유가는 전쟁 이전 수준으로 서서히 돌아갈 것으로 봤습니다.",
+  "check": "보도(제로헤지 정리)",
+  "src": "ZeroHedge",
+  "url": "https://www.zerohedge.com/markets/watch-goldmans-trading-boss-says-ai-bloodbath-opportunity-14-trillion-capex-bill-comes-due",
+  "channel": "골드만 팟캐스트"
+ },
+ {
   "id": "g20261216-burry",
   "date": "2026-12-16",
   "name": "마이클 버리",
@@ -962,19 +1027,6 @@
   "channel": "서브스택"
  },
  {
-  "id": "burry-1118",
-  "date": "2026-11-18",
-  "name": "마이클 버리",
-  "role": "전 사이언 에셋 창업자",
-  "stance": "비관",
-  "topic": "'반등마다 공매도'…엔비디아 140달러 풋 보유, 나스닥100 풋 2배",
-  "summary": "독자 Q&A에서 앤트로픽 상장이 당장은 선물을 띄우고 있지만 AI주는 반등 때마다 공매도하겠다고 했고, 약세장 반등은 평균 22%라 먼저 오르게 둘 수 있다고 덧붙였습니다. 2027년 2월 만기 엔비디아 140달러 풋을 실적 발표까지 보유했으며, 매출채권 회수기간이 60일→64일로 늘어난 점과 젠슨 황 부재를 우려했습니다.",
-  "check": "보도",
-  "src": "Stocktwits",
-  "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-nvidia-next-ai-trade-michael-burry-what-could-break-bull-case/cNbLwugR9ig",
-  "channel": "서브스택 Q&A"
- },
- {
   "id": "wood-1119",
   "date": "2026-11-19",
   "name": "캐시 우드",
@@ -986,19 +1038,6 @@
   "src": "TheStreet(ARK 일일 매매 공시)",
   "url": "https://www.thestreet.com/investing/stocks/cathie-wood-sells-85-million-dollars-tumbling-semiconductor-stock-nvda-nvidia",
   "channel": "ARK 일일 매매 공시"
- },
- {
-  "id": "lamont-1118",
-  "date": "2026-11-18",
-  "name": "오웬 라몬트",
-  "role": "아카디안 자산운용 포트폴리오 매니저(경제학자)",
-  "stance": "비관",
-  "topic": "'AI 버블일 확률 70%'…1월 '아직 아니다'에서 선회",
-  "summary": "포춘에 이메일로 미국 시장이 이미 AI 버블일 확률을 70%로 본다며, 1월의 '아직 아니다' 판단을 바꿨습니다. 다만 순발행(시총 대비 3.1%)은 1999~2000년·2021년 고점보다 낮아 '터무니없는 고평가'는 아니라고 했습니다.",
-  "check": "보도",
-  "src": "Fortune",
-  "url": "https://fortune.com/2026/11/18/ai-bubble-owen-lamont-70-percent-four-horsemen-stock-issuance-anthropic-ipo/",
-  "channel": "언론 인터뷰(이메일)"
  },
  {
   "id": "qs-2026-11-09-0",
