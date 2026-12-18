@@ -1,6 +1,1 @@
-{
- "meta:DT_1M25001": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?apiKey=NjBiN2FjZWRkMTViZGM5NDUxMjJlNzE5OTliZDc1NTM%3D&format=jso",
- "meta:DT_1M25009": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?apiKey=NjBiN2FjZWRkMTViZGM5NDUxMjJlNzE5OTliZDc1NTM%3D&format=jso",
- "run:총지수": "RuntimeError(\"HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1M25001&apiKey=***&format=json&jsonVD=Y (Caused by \")",
- "run:근원": "RuntimeError(\"HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1M25009&apiKey=***&format=json&jsonVD=Y (Caused by \")"
-}
+{"note":"cleared"}

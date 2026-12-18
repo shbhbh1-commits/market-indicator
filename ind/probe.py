@@ -1,13 +1,14 @@
 # 접속 점검 5: 소비자물가 KOSIS 표 ID 변경 여부(2025=100 개편) 확인 — 짧은 타임아웃, 즉시 기록
 import os, json, requests
 K = os.environ.get('KOSIS_API_KEY', '').strip(); out = {}
-def save(): json.dump(out, open('ind/probe_out.json', 'w'), ensure_ascii=False, indent=1)
+import re
+def save(): json.dump(json.loads(re.sub(r'apiKey=[^&"\\s]+', 'apiKey=***', json.dumps(out, ensure_ascii=False))), open('ind/probe_out.json', 'w'), ensure_ascii=False, indent=1)
 def q(url, **p):
     try:
-        r = requests.get(url, params=dict(apiKey=K, format='json', jsonVD='Y', **p), timeout=(10, 40), headers={'User-Agent': 'Mozilla/5.0'})
+        r = requests.get(url, params=dict(apiKey=K, format='json', jsonVD='Y', **p), timeout=(20, 60), headers={'User-Agent': 'Mozilla/5.0'})
         try: return r.json()
         except Exception: return f'{r.status_code} {r.text[:300]}'
-    except Exception as e: return repr(e)[:200]
+    except Exception as e: return type(e).__name__
 for t in ('DT_1M25001', 'DT_1M25009'):
     j = q('https://kosis.kr/openapi/statisticsData.do', method='getMeta', type='ITM', orgId='101', tblId=t)
     if isinstance(j, list):
