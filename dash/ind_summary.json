@@ -704,13 +704,13 @@
 "release": "매일",
 "transform": "yoy",
 "why": "전선 원가이자 경기 선행. 전선업체는 판가 전가로 금액 성장.",
-"value": 5.4635,
+"value": 5.4665,
 "unit": "USD",
 "asof": "2026-12-18",
 "main": "구리 가격",
 "basis": "전년비(%)",
-"signal_value": -3.13,
-"avg3": 10.65,
+"signal_value": -3.08,
+"avg3": 10.66,
 "trend": "둔화",
 "sign_flip": true,
 "status": "정상 수집",
@@ -866,7 +866,7 @@
 "지중해(달러/TEU)"
 ],
 "news_updated": "2026-12-19",
-"next_release": "2026-12-26",
+"next_release": "2026-12-25",
 "news_src": [
 {
 "title": "글로벌 해상 운임 4주 연속 상승…3800선 돌파 '연중최고' (뉴스1)",
@@ -1153,13 +1153,13 @@
 "release": "매일",
 "transform": "level",
 "why": "실시간 유가.",
-"value": 88.29,
+"value": 88.23,
 "unit": "USD",
 "asof": "2026-12-18",
 "main": "브렌트유(일별)",
 "basis": "수준 (전년비 참고)",
 "trend": "상승",
-"signal_value": 45.33,
+"signal_value": 45.23,
 "status": "정상 수집",
 "series": [
 "브렌트유(일별)"
@@ -1177,13 +1177,13 @@
 "release": "매일",
 "transform": "level",
 "why": "미국 유가.",
-"value": 81.08,
+"value": 81.05,
 "unit": "USD",
 "asof": "2026-12-18",
 "main": "WTI(일별)",
 "basis": "수준 (전년비 참고)",
 "trend": "보합",
-"signal_value": 41.45,
+"signal_value": 41.4,
 "status": "정상 수집",
 "series": [
 "WTI(일별)"
@@ -1201,13 +1201,13 @@
 "release": "매일",
 "transform": "yoy",
 "why": "가스→석탄·LNG 연쇄. 벤처글로벌·피바디 연결.",
-"value": 3.575,
+"value": 3.571,
 "unit": "USD",
 "asof": "2026-12-18",
 "main": "미국 천연가스",
 "basis": "전년비(%)",
-"signal_value": -1.19,
-"avg3": -19.01,
+"signal_value": -1.3,
+"avg3": -19.04,
 "trend": "둔화",
 "sign_flip": false,
 "status": "정상 수집",
@@ -2211,7 +2211,7 @@
 "transform": "yoy",
 "why": "소비 여력·금리 경로. 식료품·외식 물가는 식품주 판가.",
 "status": "수집 실패",
-"error": "총지수: 메타 조회 실패: {'err': '30', 'errMsg': '데이터가 존재하지 않습니다.'}"
+"error": "총지수: '0 총지수' 항목을 찾지 못함 (후보 예: 총지수, 식료품 및 비주류음료, 식료품, 곡물 및 곡물제품, 쌀, 현미)"
 },
 {
 "id": "card",
