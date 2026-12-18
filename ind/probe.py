@@ -8,9 +8,16 @@ def q(url, **p):
         try: return r.json()
         except Exception: return f'{r.status_code} {r.text[:300]}'
     except Exception as e: return repr(e)[:200]
-for q_ in ('소비자물가지수', '근원물가'):
-    j = q('https://kosis.kr/openapi/statisticsSearch.do', method='getList', searchNm=q_, orgId='101', resultCount='40')
-    out['search:' + q_] = [{k: x.get(k) for k in ('TBL_ID', 'TBL_NM', 'STRT_PRD_DE', 'END_PRD_DE')} for x in j] if isinstance(j, list) else j; save()
-for t in ('DT_1J22001', 'DT_1J22009', 'DT_1J25001', 'DT_1J25009', 'DT_1J20001'):
+for t in ('DT_1M25001', 'DT_1M25009'):
     j = q('https://kosis.kr/openapi/statisticsData.do', method='getMeta', type='ITM', orgId='101', tblId=t)
-    out['meta:' + t] = sorted({(x['OBJ_ID'], x.get('ITM_NM', '')[:20]) for x in j})[:12] if isinstance(j, list) else j; save()
+    if isinstance(j, list):
+        d = {}
+        for x in j: d.setdefault(x['OBJ_ID'], []).append(x.get('ITM_NM', ''))
+        out['meta:' + t] = {k: v[:10] for k, v in d.items()}
+    else: out['meta:' + t] = j
+    save()
+import sys; sys.path.insert(0, 'ind'); import collect as c
+for nm, a in (('총지수', ('DT_1M25001', '소비자물가지수', ['전국', '0 총지수'])), ('근원', ('DT_1M25009', '소비자물가지수', ['식료품 및 에너지제외 지수'])), ('식료품', ('DT_1M25001', '소비자물가지수', ['전국', '01.1 식료품']))):
+    try: s, u = c.kosis('101', *a); out['run:' + nm] = [u, list(s.items())[-3:]]
+    except Exception as e: out['run:' + nm] = repr(e)[:300]
+    save()
