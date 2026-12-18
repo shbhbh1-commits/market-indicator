@@ -1,42 +1,272 @@
 {
- "nv_m_KR2YT=RR": {
-  "code": 400,
-  "body": "{\"detailCode\":\"too_small\",\"message\":\"{\\\"formErrors\\\":[],\\\"fieldErrors\\\":{\\\"pageSize\\\":[\\\"Too small: expected number to be >=10\\\"]}}\"}"
+ "search:소비자물가지수": [
+  {
+   "TBL_ID": "DT_2IFS002",
+   "TBL_NM": "소비자물가지수",
+   "STRT_PRD_DE": "1960",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_2OEEO0121",
+   "TBL_NM": "소비자물가지수",
+   "STRT_PRD_DE": "1960",
+   "END_PRD_DE": "2028"
+  },
+  {
+   "TBL_ID": "DT_2KAA601_02",
+   "TBL_NM": "소비자물가지수",
+   "STRT_PRD_DE": "1989",
+   "END_PRD_DE": "2025"
+  },
+  {
+   "TBL_ID": "DT_1M25010",
+   "TBL_NM": "특수분류 소비자물가지수(2025=100)",
+   "STRT_PRD_DE": "2015",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1M25006",
+   "TBL_NM": "자가주거비포함 소비자물가지수(2025=100)",
+   "STRT_PRD_DE": "1995",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1M25112",
+   "TBL_NM": "품목별 소비자물가지수(품목성질별: 2025=100)",
+   "STRT_PRD_DE": "1975",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1M25003",
+   "TBL_NM": "소비자물가지수(2025=100)",
+   "STRT_PRD_DE": "1965",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1M25001",
+   "TBL_NM": "지출목적별 소비자물가지수(품목포함, 2025=100)",
+   "STRT_PRD_DE": "1965",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_2STES021",
+   "TBL_NM": "금융 시장 > 실질 실효 환율 - 소비자물가지수 기반",
+   "STRT_PRD_DE": "1970",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1M25002",
+   "TBL_NM": "품목성질별 소비자물가지수(2025=100)",
+   "STRT_PRD_DE": "1985",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_XNS0103",
+   "TBL_NM": "소비자 물가지수 - 남부·동남아시아",
+   "STRT_PRD_DE": "1989",
+   "END_PRD_DE": "2025"
+  },
+  {
+   "TBL_ID": "DT_1M25135",
+   "TBL_NM": "연도별 지출목적별 소비자물가지수(9개도, 40개시: 2025=100)",
+   "STRT_PRD_DE": "1975",
+   "END_PRD_DE": "2025"
+  },
+  {
+   "TBL_ID": "DT_2AQ4516",
+   "TBL_NM": "환율 및 물가",
+   "STRT_PRD_DE": "1960",
+   "END_PRD_DE": "2025"
+  },
+  {
+   "TBL_ID": "DT_1M25136",
+   "TBL_NM": "연도별 품목성질별 소비자물가지수(9개도, 40개시: 2025=100)",
+   "STRT_PRD_DE": "1985",
+   "END_PRD_DE": "2025"
+  },
+  {
+   "TBL_ID": "DT_XNN0103",
+   "TBL_NM": "소비자 물가지수 - 동북·중앙아시아",
+   "STRT_PRD_DE": "1989",
+   "END_PRD_DE": "2025"
+  },
+  {
+   "TBL_ID": "DT_2FAIA",
+   "TBL_NM": "물가",
+   "STRT_PRD_DE": "1960",
+   "END_PRD_DE": "2023"
+  },
+  {
+   "TBL_ID": "DT_1M25004",
+   "TBL_NM": "신선식품지수(2025=100)",
+   "STRT_PRD_DE": "1990",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1M25005",
+   "TBL_NM": "생활물가지수(2025=100)",
+   "STRT_PRD_DE": "1995",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1M25009",
+   "TBL_NM": "식료품 및 에너지제외지수(2025=100)",
+   "STRT_PRD_DE": "1990",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1M25007",
+   "TBL_NM": "농산물 및 석유류제외지수(2025=100)",
+   "STRT_PRD_DE": "1975",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1J22017",
+   "TBL_NM": "연쇄방식 소비자물가지수(2020=100)",
+   "STRT_PRD_DE": "2006",
+   "END_PRD_DE": "2025"
+  },
+  {
+   "TBL_ID": "DT_2WEO011",
+   "TBL_NM": "물가상승률, 소비자물가지수",
+   "STRT_PRD_DE": "1980",
+   "END_PRD_DE": "2031"
+  },
+  {
+   "TBL_ID": "DT_2WEO012",
+   "TBL_NM": "물가상승률, 기간말 소비자물가지수",
+   "STRT_PRD_DE": "1980",
+   "END_PRD_DE": "2031"
+  },
+  {
+   "TBL_ID": "DT_1C8016",
+   "TBL_NM": "경기종합지수(2020=100) 구성지표 시계열 (10차)",
+   "STRT_PRD_DE": "1970",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_2KAAD36",
+   "TBL_NM": "인플레이션 전망",
+   "STRT_PRD_DE": "1961",
+   "END_PRD_DE": "2027"
+  },
+  {
+   "TBL_ID": "DT_2OEEM1019",
+   "TBL_NM": "불변 가격 기준 실제 최저임금",
+   "STRT_PRD_DE": "1960",
+   "END_PRD_DE": "2024"
+  },
+  {
+   "TBL_ID": "DT_1L9R033",
+   "TBL_NM": "가구당 월평균 가계지출 (도시,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1YL20581",
+   "TBL_NM": "소비자물가 등락률(시도/시)",
+   "STRT_PRD_DE": "2000",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1L9O002",
+   "TBL_NM": "가구당 월평균 가계수지 (도시,2인이상,실질)",
+   "STRT_PRD_DE": "1990",
+   "END_PRD_DE": "2019"
+  },
+  {
+   "TBL_ID": "DT_1C8015",
+   "TBL_NM": "경기종합지수(2020=100)(10차)",
+   "STRT_PRD_DE": "1970",
+   "END_PRD_DE": "2026"
+  },
+  {
+   "TBL_ID": "DT_1L9R032",
+   "TBL_NM": "가구원수별 가구당 월평균 가계지출 (전국,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R031",
+   "TBL_NM": "소득5분위별 가구당 가계지출(전국,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R035",
+   "TBL_NM": "가구원수별 가구당 월평균 가계지출 (도시,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R034",
+   "TBL_NM": "소득5분위별 가구당 가계지출(도시,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R130",
+   "TBL_NM": "가구당 월평균 가계지출 (전국,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R030",
+   "TBL_NM": "가구당 월평균 가계지출 (전국,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R133",
+   "TBL_NM": "가구당 월평균 가계지출 (도시,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R134",
+   "TBL_NM": "소득5분위별 가구당 가계지출(도시,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R135",
+   "TBL_NM": "가구원수별 가구당 월평균 가계지출 (도시,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  },
+  {
+   "TBL_ID": "DT_1L9R132",
+   "TBL_NM": "가구원수별 가구당 월평균 가계지출 (전국,1인이상,실질)",
+   "STRT_PRD_DE": "2017",
+   "END_PRD_DE": "2018"
+  }
+ ],
+ "search:근원물가": [
+  {
+   "TBL_ID": "DT_2OEEO0122",
+   "TBL_NM": "근원물가지수 증감률",
+   "STRT_PRD_DE": "1961",
+   "END_PRD_DE": "2028"
+  }
+ ],
+ "meta:DT_1J22001": {
+  "err": "30",
+  "errMsg": "데이터가 존재하지 않습니다."
  },
- "nv_api_KR2YT=RR": {
-  "code": 200,
-  "body": "[{\"localTradedAt\":\"2026-12-14T15:49:19+09:00\",\"closePrice\":\"3.6620\",\"fluctuationsType\":{\"code\":\"5\",\"text\":\"하락\",\"name\":\"FALLING\"},\"fluctuations\":\"-0.0030\",\"fluctuationsRatio\":\"-0.08\",\"openPrice\":\"3.6860\",\"highPrice\":\"3.6890\",\"lowPrice\":\"3.6440\"},{\"localTradedAt\":\"2026-12-11T16:17:29+09:00\",\"closePrice\":\"3.6650\",\"fluctuationsType\":{\"code\":\"5\",\"text\":\"하락\",\"name\":\"FALLING\"},\"fluctuations\":\"-0.0510\",\"fluctuationsRatio\":\"-1.37\",\"openPrice\":\"3.6920\",\"highPrice\":\"3.6950\",\"lowPrice\":\"3.6560\"},{\"localTradedAt\":\"2026-12-10T15:49:59+09:00\",\"closePrice\":\"3.7160\",\"fluctuationsType\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuations\":\"0.0120\",\"fluctuationsRatio\":\"0.32\",\"openPrice\":\"3.7130\",\"highPrice\":"
+ "meta:DT_1J22009": {
+  "err": "30",
+  "errMsg": "데이터가 존재하지 않습니다."
  },
- "nv_m_KR3YT=RR": {
-  "code": 400,
-  "body": "{\"detailCode\":\"too_small\",\"message\":\"{\\\"formErrors\\\":[],\\\"fieldErrors\\\":{\\\"pageSize\\\":[\\\"Too small: expected number to be >=10\\\"]}}\"}"
+ "meta:DT_1J25001": {
+  "err": "30",
+  "errMsg": "데이터가 존재하지 않습니다."
  },
- "nv_api_KR3YT=RR": {
-  "code": 200,
-  "body": "[{\"localTradedAt\":\"2026-12-14T15:52:00+09:00\",\"closePrice\":\"3.5570\",\"fluctuationsType\":{\"code\":\"3\",\"text\":\"보합\",\"name\":\"UNCHANGED\"},\"fluctuations\":\"0.0000\",\"fluctuationsRatio\":\"0.00\",\"openPrice\":\"3.5800\",\"highPrice\":\"3.5810\",\"lowPrice\":\"3.5390\"},{\"localTradedAt\":\"2026-12-11T16:06:38+09:00\",\"closePrice\":\"3.5570\",\"fluctuationsType\":{\"code\":\"5\",\"text\":\"하락\",\"name\":\"FALLING\"},\"fluctuations\":\"-0.0690\",\"fluctuationsRatio\":\"-1.90\",\"openPrice\":\"3.5920\",\"highPrice\":\"3.6030\",\"lowPrice\":\"3.5530\"},{\"localTradedAt\":\"2026-12-10T15:45:59+09:00\",\"closePrice\":\"3.6260\",\"fluctuationsType\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuations\":\"0.0310\",\"fluctuationsRatio\":\"0.86\",\"openPrice\":\"3.6170\",\"highPrice\":"
+ "meta:DT_1J25009": {
+  "err": "30",
+  "errMsg": "데이터가 존재하지 않습니다."
  },
- "nv_m_KR10YT=RR": {
-  "code": 400,
-  "body": "{\"detailCode\":\"too_small\",\"message\":\"{\\\"formErrors\\\":[],\\\"fieldErrors\\\":{\\\"pageSize\\\":[\\\"Too small: expected number to be >=10\\\"]}}\"}"
- },
- "nv_api_KR10YT=RR": {
-  "code": 200,
-  "body": "[{\"localTradedAt\":\"2026-12-14T15:54:55+09:00\",\"closePrice\":\"3.6540\",\"fluctuationsType\":{\"code\":\"2\",\"text\":\"상승\",\"name\":\"RISING\"},\"fluctuations\":\"0.0090\",\"fluctuationsRatio\":\"0.25\",\"openPrice\":\"3.6600\",\"highPrice\":\"3.6660\",\"lowPrice\":\"3.6140\"},{\"localTradedAt\":\"2026-12-11T16:18:50+09:00\",\"closePrice\":\"3.6450\",\"fluctuationsType\":{\"code\":\"5\",\"text\":\"하락\",\"name\":\"FALLING\"},\"fluctuations\":\"-0.0750\",\"fluctuationsRatio\":\"-2.02\",\"openPrice\":\"3.6870\",\"highPrice\":\"3.7350\",\"lowPrice\":\"3.6370\"},{\"localTradedAt\":\"2026-12-10T16:13:24+09:00\",\"closePrice\":\"3.7200\",\"fluctuationsType\":{\"code\":\"5\",\"text\":\"하락\",\"name\":\"FALLING\"},\"fluctuations\":\"-0.0310\",\"fluctuationsRatio\":\"-0.83\",\"openPrice\":\"3.7200\",\"highPrice\":"
- },
- "nv_fin_bond": {
-  "code": 410,
-  "body": "<html lang='ko'>\n<head>\n<title>Npay 증권</title>\n<meta http-equiv='Content-Type' content='text/html; charset=euc-kr'>\n<meta http-equiv=\"Content-Script-Type\" content=\"text/javascript\">\n<meta http-equiv=\"Content-Style-Type\" content=\"text/css\">\n<link rel=\"stylesheet\" type=\"text/css\" href=\"https://ssl.pstatic.net/imgstock/static.pc/20261202154521/css/finance.css\">\n\n\n</head>\n<body>\n<div class=\"section_exchange2\">\n\t<h3 class=\"h_today\"><span>일별 시세</span></h3>\n\t<table border=\"1\" class=\"tbl_exchange today\" summary=\"일별 시세 리스트\">\n\t<caption>일별 시세</caption>\n\t<colgroup>\n\t<col width=\"85\">\n\t<col width=\"83\">\n\t<col width=\"83\">\n\t<col width=\"82\">\n\t</colgroup>\n\t<thead>\n\t<tr>\n\t<th class=\"th_today1\"><span>날짜</span></"
- },
- "kofia_getBondYieldInfo": {
-  "code": 400,
-  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"returnReasonCode\": \"12\"\n    }\n  }\n}\n"
- },
- "kofia_getBondMarketYield": {
-  "code": 400,
-  "body": "{\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"returnAuthMsg\": \"해당 오픈API 서비스가 없거나 폐기됨\",\n      \"returnReasonCode\": \"12\"\n    }\n  }\n}\n"
- },
- "ecos_nokey": {
-  "code": 200,
-  "body": "{\"StatisticSearch\":{\"list_total_count\":10,\"row\":[{\"STAT_CODE\":\"817Y002\",\"STAT_NAME\":\"1.3.2.1. 시장금리(일별)\",\"ITEM_CODE1\":\"010200000\",\"ITEM_NAME1\":\"국고채(3년)\",\"ITEM_CODE2\":null,\"ITEM_NAME2\":null,\"ITEM_CODE3\":null,\"ITEM_NAME3\":null,\"ITEM_CODE4\":null,\"ITEM_NAME4\":null,\"UNIT_NAME\":\"연%\",\"WGT\":null,\"TIME\":\"20261201\",\"DATA_VALUE\":\"3.693\"},{\"STAT_CODE\":\"817Y002\",\"STAT_NAME\":\"1.3.2.1. 시장금리(일별)\",\"ITEM_CODE1\":\"010200000\",\"ITEM_NAME1\":\"국고채(3년)\",\"ITEM_CODE2\":null,\"ITEM_NAME2\":null,\"ITEM_CODE3\":null,\"ITEM_NAME3\":null,\"ITEM_CODE4\":null,\"ITEM_NAME4\":null,\"UNIT_NAME\":\"연%\",\"WGT\":null,\"TIME\":\"20261202\",\"DATA_VALUE\":\"3.739\"},{\"STAT_CODE\":\"817Y002\",\"STAT_NAME\":\"1.3.2.1. 시장금리(일별)\",\"ITEM_CODE1\":\"010200000\",\"ITEM_NAME1\":"
+ "meta:DT_1J20001": {
+  "err": "30",
+  "errMsg": "데이터가 존재하지 않습니다."
  }
 }
