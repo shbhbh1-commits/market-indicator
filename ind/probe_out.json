@@ -1,5 +1,1 @@
-{
- "meta:DT_1M25001": "ConnectTimeout",
- "meta:DT_1M25009": "ConnectTimeout",
- "run:총지수": "RuntimeError(\"HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1M25001&apiKey=***&format=json&jsonVD=Y (Caused by \")"
-}
+{"note":"cleared"}
