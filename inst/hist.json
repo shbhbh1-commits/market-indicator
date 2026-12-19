@@ -16519,7 +16519,7 @@
 "price": null,
 "value_chg_eok": null,
 "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000007",
-"kind": "시장 매매",
+"kind": "거래·이벤트",
 "hold_eok": null,
 "flow_eok": null,
 "week": "2026-12-14"
@@ -16944,7 +16944,7 @@
 "price": 3525,
 "value_chg_eok": -21.0,
 "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000079",
-"kind": "시장 매매",
+"kind": "거래·이벤트",
 "hold_eok": 134.6,
 "flow_eok": -21.0,
 "week": "2026-12-14"

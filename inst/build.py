@@ -12,7 +12,7 @@ for p in sys.argv[1:]:
         hist[r['rcept_no']] = r
 CC = json.load(open(os.path.join(H, 'corp_cache.json'))) if os.path.exists(os.path.join(H, 'corp_cache.json')) else {}
 IND = {v.get('stock'): v.get('induty') for v in CC.values() if isinstance(v, dict)}
-EVENT = r'신규상장|상장|콜옵션|풋옵션|발행주식 총수|발행주식총수|특별관계자|유상증자|무상증자|감자|사채|전환|교환|신주인수권|주식매수선택권|보호예수|대차|질권|인수합병|전환사채|교환사채|\bCB\b|\bEB\b|신주인수권|주식매매계약|최대주주 변경|양수도|현물배분|조합 해산|신규 상장|상장에 따른|유상증자|합병|자기주식 소각|공동보유|대표보고자|근질권|담보|상환|인수에 따른|해산|분할'
+EVENT = r'유상신주|특관자|신규상장|상장|콜옵션|풋옵션|발행주식 총수|발행주식총수|특별관계자|유상증자|무상증자|감자|사채|전환|교환|신주인수권|주식매수선택권|보호예수|대차|질권|인수합병|전환사채|교환사채|\bCB\b|\bEB\b|신주인수권|주식매매계약|최대주주 변경|양수도|현물배분|조합 해산|신규 상장|상장에 따른|유상증자|합병|자기주식 소각|공동보유|대표보고자|근질권|담보|상환|인수에 따른|해산|분할'
 rows = []
 cut = str(dt.date.today() - dt.timedelta(days=182))
 for r in hist.values():
