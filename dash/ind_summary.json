@@ -1227,13 +1227,13 @@
 "release": "매일",
 "transform": "level",
 "why": "정유사 이익의 직접 변수.",
-"value": 21.8,
+"value": 21.62,
 "unit": "달러/배럴",
-"asof": "2026-12-17",
+"asof": "2026-12-18",
 "main": "복합 정제마진(자체 계산)",
 "basis": "수준 (전년비 참고)",
 "trend": "하락",
-"signal_value": 133.91,
+"signal_value": 131.97,
 "status": "정상 수집",
 "series": [
 "복합 정제마진(자체 계산)",
@@ -2472,10 +2472,9 @@
 "avg3": -0.53,
 "trend": "가속",
 "sign_flip": false,
-"status": "정상 수집",
+"status": "일부 실패",
 "series": [
 "총수",
-"한국",
 "중국",
 "대만",
 "미국"
