@@ -14,10 +14,14 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 TODAY = dt.date.today()
 MONTHS = 40
 LOG = {}
+T0 = time.time(); BUDGET = float(os.environ.get('IND_BUDGET_MIN', '30')) * 60   # 작업 제한(40분) 전에 결과를 쓰도록: 예산을 넘기면 남은 요청은 바로 실패 처리
 
 def get(url, params=None, timeout=(15, 90), tries=3):
     last = None
     for a in range(tries):
+        left = BUDGET - (time.time() - T0)
+        if left < 20: raise RuntimeError(f'시간 예산 초과로 건너뜀 (last: {str(last)[:80]})')
+        timeout = (timeout[0], min(timeout[1], left)) if isinstance(timeout, tuple) else min(timeout, left)
         try:
             r = requests.get(url, params=params, headers=UA, timeout=timeout); r.raise_for_status(); return r
         except Exception as e:
