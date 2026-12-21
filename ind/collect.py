@@ -355,6 +355,9 @@ def main():
         for iid, lab, val, err in ex.map(run, jobs):
             res.setdefault(iid, []).append((lab, val, err))
     summary, series = [], []
+    try:   # 보조 시리즈가 이번에 실패하면 직전 파일의 값을 유지해 화면에서 사라지지 않게 한다(상태는 '일부 실패' 그대로)
+        PREV = json.load(open(os.path.join(ROOT, 'dash', 'ind_series.json')))
+    except Exception: PREV = []
     for x in cat['indicators']:
         base = dict(id=x['id'], sector=x['sector'], sector_name=secs[x['sector']], name=x['name'], src=x['src'], ref=x['ref'], role=x['role'],
                     freq=x['freq'], release=x['release'], transform=x['transform'], why=x['why'])
@@ -372,6 +375,12 @@ def main():
         for lab, (s, unit), _ in got:
             for d, v in sorted(s.items()):
                 if d[:7] >= cut: series.append(dict(id=x['id'], label=lab, date=d if len(d) == 10 else d + '-01', value=round(v, 4)))
+        miss = [lab for lab in order[1:] if lab not in [r[0] for r in got]]
+        kept = []
+        for lab in miss:
+            old = [r for r in PREV if r.get('id') == x['id'] and r.get('label') == lab]
+            if old: series.extend(old); kept.append(lab)
+        if kept: LOG[x['id']]['kept_prev'] = kept; base['kept_prev'] = kept
         if sig:
             for d, v in sorted(sig.items()):
                 if d >= cut: series.append(dict(id=x['id'], label='신호', date=d + '-01', value=round(v, 3)))
