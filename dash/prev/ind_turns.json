@@ -51,6 +51,13 @@
   "case": null,
   "news": [
    {
+    "date": "2026-12-17",
+    "title": "정부, 12월 그린북서 소비 진단 하향…'완만한 개선에서 다소 주춤'",
+    "src": "공감신문",
+    "url": "https://www.gokorea.kr/news/articleView.html?idxno=889598",
+    "point": "11월 카드 국내승인액 +0.7%(10월 +5.9%)로 둔화, 소비자심리지수 103.1(전월 105.4)로 하락해 정부가 소비 판단을 '다소 주춤'으로 낮춤."
+   },
+   {
     "date": "2026-12-11",
     "title": "12월 초순 수출 377억달러 역대 최대⋯반도체 243% 급증",
     "src": "이투데이(관세청 잠정치)",
@@ -63,13 +70,6 @@
     "src": "파이낸셜뉴스(산업통상부 발표)",
     "url": "https://www.fnnews.com/news/202612010903219420",
     "point": "수출은 +100.2%로 사상 최대지만 반도체(51.8%)를 빼면 +35%, 내수(10월 소비 −4.2%)와 괴리가 큽니다."
-   },
-   {
-    "date": "2026-11-30",
-    "title": "10월 생산·소비·투자 '트리플 감소'…건설기성도 5.6% 줄어",
-    "src": "뉴스핌(국가데이터처 발표)",
-    "url": "https://www.newspim.com/news/view/20261130000043",
-    "point": "10월 선행종합지수 순환변동치는 103.7로 전월 대비 0.4p 내려 3개월 연속 하락했고, 동행지수 순환변동치도 101.8로 0.4p 떨어졌다."
    }
   ],
   "news_q": [
@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "auto_export",
@@ -132,6 +132,13 @@
   "case": null,
   "news": [
    {
+    "date": "2026-12-17",
+    "title": "카드승인액 증가율 올 들어 최저…정부 '소비 다소 주춤'",
+    "src": "경향신문(키오스크뉴스 전재)",
+    "url": "https://kiosknews.app/article/fac52315e96488d3",
+    "point": "11월 백화점 카드승인 −2.3%·할인점 −7.3%, 국산 승용차 내수판매 −4.0%로 한 달 만에 다시 감소."
+   },
+   {
     "date": "2026-12-11",
     "title": "12월 초순 수출 377억달러 역대 최대⋯반도체 243% 급증",
     "src": "이투데이(관세청 잠정치)",
@@ -144,13 +151,6 @@
     "src": "이투데이",
     "url": "https://www.etoday.co.kr/news/view/2656948",
     "point": "11월 전체 자동차 수출은 2.6% 줄었지만 대미 수출은 28% 늘었습니다."
-   },
-   {
-    "date": "2026-12-01",
-    "title": "현대차·기아, 11월 글로벌 판매 61만대…현대차 5.9%↓·기아 6.0%↑",
-    "src": "서울경제TV",
-    "url": "https://www.sentv.co.kr/article/view/sentv202612010266",
-    "point": "11월 현대차 331,494대(−5.9%, 해외 −5.7%), 기아 278,180대(+6.0%, 해외 +6.5%)로 엇갈렸습니다."
    }
   ],
   "news_q": [
@@ -159,7 +159,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "build_start",
@@ -253,88 +253,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-18"
- },
- {
-  "id": "gas_coal",
-  "sector": "chem",
-  "title": "가스값 급등 → 석탄·LNG로 번짐",
-  "lamp": "상승 조짐",
-  "side": "상승",
-  "look": "석탄(발전용 대체 수요), LNG 수출·운송",
-  "action": "유럽 가스 저장률·한파 예보 확인",
-  "lag": "0~3개월",
-  "why": "가스가 비싸지면 발전소가 석탄으로 갈아타 석탄 값도 오른다.",
-  "confirm": "확인 지표 1/1개 같은 방향",
-  "triggers": [
-   {
-    "ind": "natgas",
-    "name": "미국 천연가스",
-    "role": "핵심",
-    "invert": false,
-    "raw": "상승 조짐",
-    "read": "상승 조짐",
-    "cur": 0.5,
-    "asof": "2026-12",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "coking_coal",
-    "name": "호주 석탄",
-    "role": "확인",
-    "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 36.58,
-    "asof": "2026-11",
-    "basis": "전년비(%)",
-    "kind": "신호"
-   },
-   {
-    "ind": "lng_rate",
-    "name": "LNG선 스팟 운임",
-    "role": "확인",
-    "invert": false,
-    "raw": "판단 보류",
-    "read": "판단 보류",
-    "cur": 12500.0,
-    "asof": null,
-    "basis": "수준(달러/일, Spark30S 대서양)",
-    "kind": "신호"
-   }
-  ],
-  "case": null,
-  "news": [
-   {
-    "date": "2026-12-14",
-    "title": "Coal Hovers 3-Year High on Strong Asian Demand (Trading Economics)",
-    "src": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/coal/news/609353",
-    "point": "석탄 가격 톤당 약 160달러로 3년여 만의 고점 — 중동 긴장으로 LNG가 비싸지자 중국·일본·한국·인도가 발전용 석탄 수입을 늘림"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "Natural gas prices weekly update: JKM, TTF and Henry Hub (14 December 2026)",
-    "src": "Global LNG Hub",
-    "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-14-december-2026/",
-    "point": "12/11 헨리허브 1월물 4.0달러로 전주(3.6달러)보다 올랐지만 TTF는 25.4→23.7달러, JKM은 23달러대로 내려 미국 가스만 강세(한파 예보)."
-   },
-   {
-    "date": "2026-12-14",
-    "title": "Natural gas slips to $3.881 after a $4.03 10-month high; record LNG pull keeps $4.10 in play",
-    "src": "TradingNEWS",
-    "url": "https://www.tradingnews.com/news/natural-gas-slips-to-3881-after-a-403-10-month-high-record-lng-pull-keeps-410-usd-in-play",
-    "point": "헨리허브 1월물이 12/11 장중 4.03달러(10개월 최고) 뒤 12/14 3.881달러로 밀렸지만, 12월 LNG 수출용 공급(feedgas)은 하루 평균 20.0Bcf로 사상 최대입니다."
-   }
-  ],
-  "news_q": [
-   "천연가스 가격",
-   "석탄 가격 뉴캐슬"
-  ],
-  "prev_lamp": "상승 조짐",
-  "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "consumer",
@@ -346,7 +265,7 @@
   "action": "내수 소비재 포지션 점검",
   "lag": "1~3개월",
   "why": "심리가 먼저, 지갑이 나중이다.",
-  "confirm": "확인 지표 1/2개 같은 방향",
+  "confirm": "확인 지표 2/2개 같은 방향",
   "triggers": [
    {
     "ind": "csi",
@@ -365,10 +284,10 @@
     "name": "카드 승인액",
     "role": "확인",
     "invert": false,
-    "raw": "상승 지속",
-    "read": "상승 지속",
-    "cur": 5.9,
-    "asof": "2026-10",
+    "raw": "하락 조짐",
+    "read": "하락 조짐",
+    "cur": 0.7,
+    "asof": "2026-11",
     "basis": "전년비(%)",
     "kind": "신호"
    },
@@ -388,25 +307,25 @@
   "case": null,
   "news": [
    {
+    "date": "2026-12-17",
+    "title": "정부, 12월 그린북서 소비 진단 하향…'완만한 개선에서 다소 주춤'",
+    "src": "공감신문",
+    "url": "https://www.gokorea.kr/news/articleView.html?idxno=889598",
+    "point": "11월 카드 국내승인액 +0.7%(10월 +5.9%)로 둔화, 소비자심리지수 103.1(전월 105.4)로 하락해 정부가 소비 판단을 '다소 주춤'으로 낮춤."
+   },
+   {
+    "date": "2026-12-17",
+    "title": "카드승인액 증가율 올 들어 최저…정부 '소비 다소 주춤'",
+    "src": "경향신문(키오스크뉴스 전재)",
+    "url": "https://kiosknews.app/article/fac52315e96488d3",
+    "point": "11월 백화점 카드승인 −2.3%·할인점 −7.3%, 국산 승용차 내수판매 −4.0%로 한 달 만에 다시 감소."
+   },
+   {
     "date": "2026-12-08",
     "title": "KDI 경제동향 2026.12",
     "src": "KDI 한국개발연구원",
     "url": "https://www.kdi.re.kr/research/monTrends?pub_no=19348",
     "point": "KDI는 실질임금 개선이 더디고 금융 여건이 부담으로 작용하면서 소비 개선세가 약화됐고, 이것이 관련 업종의 생산과 고용으로 번지고 있다고 진단했다."
-   },
-   {
-    "date": "2026-11-30",
-    "title": "10월 생산 2.1%↓·투자 0.9%↓…소비 4.2%↓, 6년 3개월 만 최대 폭 감소",
-    "src": "머니투데이방송(국가데이터처 발표)",
-    "url": "https://news.mtn.co.kr/article/2026113010182934144",
-    "point": "10월 소매판매는 전월 대비 4.2% 줄어 6년 3개월 만에 최대 폭으로 감소했다."
-   },
-   {
-    "date": "2026-11-24",
-    "title": "11월 소비자심리지수 103.1…전월 대비 2.3p 하락",
-    "src": "중기이코노미(한국은행 발표)",
-    "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38617",
-    "point": "11월 소비자심리지수(CCSI)는 103.1로 전월보다 2.3p 내려 두 달 연속 하락했고, 현재경기판단 CSI는 78로 4p 떨어졌다."
    }
   ],
   "news_q": [
@@ -415,7 +334,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "kfood",
@@ -484,7 +403,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "battery_ev",
@@ -505,8 +424,8 @@
     "invert": false,
     "raw": "상승 지속",
     "read": "상승 지속",
-    "cur": -3370.0,
-    "asof": "2026-10",
+    "cur": -6977.0,
+    "asof": "2026-11",
     "basis": "전년비(%)",
     "kind": "수준 변화"
    },
@@ -543,7 +462,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "build_unsold",
@@ -576,7 +495,7 @@
     "invert": false,
     "raw": "판단 보류",
     "read": "판단 보류",
-    "cur": -0.05,
+    "cur": -0.1,
     "asof": null,
     "basis": "전월비(%)",
     "kind": "신호"
@@ -624,7 +543,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "refining",
@@ -645,7 +564,7 @@
     "invert": false,
     "raw": "하락 지속",
     "read": "하락 지속",
-    "cur": -1.68,
+    "cur": -1.77,
     "asof": "2026-12",
     "basis": "수준 (전년비 참고)",
     "kind": "수준 변화"
@@ -693,7 +612,88 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
+ },
+ {
+  "id": "gas_coal",
+  "sector": "chem",
+  "title": "가스값 급등 → 석탄·LNG로 번짐",
+  "lamp": "꺼짐",
+  "side": "하락",
+  "look": "가스·석탄 가격 하락 전환은 석탄·LNG 이익 축소",
+  "action": "에너지 원자재 포지션 점검",
+  "lag": "0~3개월",
+  "why": "가스가 비싸지면 발전소가 석탄으로 갈아타 석탄 값도 오른다.",
+  "confirm": "확인 지표 0/1개 같은 방향",
+  "triggers": [
+   {
+    "ind": "natgas",
+    "name": "미국 천연가스",
+    "role": "핵심",
+    "invert": false,
+    "raw": "하락 지속",
+    "read": "하락 지속",
+    "cur": -2.76,
+    "asof": "2026-12",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "coking_coal",
+    "name": "호주 석탄",
+    "role": "확인",
+    "invert": false,
+    "raw": "상승 지속",
+    "read": "상승 지속",
+    "cur": 36.58,
+    "asof": "2026-11",
+    "basis": "전년비(%)",
+    "kind": "신호"
+   },
+   {
+    "ind": "lng_rate",
+    "name": "LNG선 스팟 운임",
+    "role": "확인",
+    "invert": false,
+    "raw": "판단 보류",
+    "read": "판단 보류",
+    "cur": 12500.0,
+    "asof": null,
+    "basis": "수준(달러/일, Spark30S 대서양)",
+    "kind": "신호"
+   }
+  ],
+  "case": null,
+  "news": [
+   {
+    "date": "2026-12-14",
+    "title": "Coal Hovers 3-Year High on Strong Asian Demand (Trading Economics)",
+    "src": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/coal/news/609353",
+    "point": "석탄 가격 톤당 약 160달러로 3년여 만의 고점 — 중동 긴장으로 LNG가 비싸지자 중국·일본·한국·인도가 발전용 석탄 수입을 늘림"
+   },
+   {
+    "date": "2026-12-16",
+    "title": "Natural gas prices weekly update: JKM, TTF and Henry Hub (14 December 2026)",
+    "src": "Global LNG Hub",
+    "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-14-december-2026/",
+    "point": "12/11 헨리허브 1월물 4.0달러로 전주(3.6달러)보다 올랐지만 TTF는 25.4→23.7달러, JKM은 23달러대로 내려 미국 가스만 강세(한파 예보)."
+   },
+   {
+    "date": "2026-12-14",
+    "title": "Natural gas slips to $3.881 after a $4.03 10-month high; record LNG pull keeps $4.10 in play",
+    "src": "TradingNEWS",
+    "url": "https://www.tradingnews.com/news/natural-gas-slips-to-3881-after-a-403-10-month-high-record-lng-pull-keeps-410-usd-in-play",
+    "point": "헨리허브 1월물이 12/11 장중 4.03달러(10개월 최고) 뒤 12/14 3.881달러로 밀렸지만, 12월 LNG 수출용 공급(feedgas)은 하루 평균 20.0Bcf로 사상 최대입니다."
+   }
+  ],
+  "news_q": [
+   "천연가스 가격",
+   "석탄 가격 뉴캐슬"
+  ],
+  "prev_lamp": "상승 조짐",
+  "new": false,
+  "asof": "2026-12-21"
  },
  {
   "id": "food_cost",
@@ -764,7 +764,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "japan_yen",
@@ -785,7 +785,7 @@
     "invert": false,
     "raw": "상승 지속",
     "read": "상승 지속",
-    "cur": 0.79,
+    "cur": 0.9,
     "asof": "2026-12",
     "basis": "수준 (전년비 참고)",
     "kind": "수준 변화"
@@ -857,7 +857,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "machine_capex",
@@ -928,7 +928,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "paper_board",
@@ -1004,7 +1004,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "power_grid",
@@ -1061,7 +1061,7 @@
     "invert": false,
     "raw": "하락 턴",
     "read": "하락 턴",
-    "cur": -2.77,
+    "cur": -2.75,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -1076,7 +1076,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "semi_cycle",
@@ -1148,7 +1148,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "semi_equip",
@@ -1207,7 +1207,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "ship_price",
@@ -1270,7 +1270,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "kculture",
@@ -1347,7 +1347,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "ship_freight",
@@ -1394,7 +1394,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  },
  {
   "id": "steel_spread",
@@ -1465,6 +1465,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-18"
+  "asof": "2026-12-21"
  }
 ]
