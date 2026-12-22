@@ -1,28 +1,28 @@
 [
  {
   "indicator": "종합 지수",
-  "score": 40.0,
+  "score": 44.1,
   "rating": "공포"
  },
  {
   "indicator": "시장 모멘텀(S&P500 vs 125일선)",
-  "score": 14,
+  "score": 14.2,
   "rating": "극단적 공포"
  },
  {
   "indicator": "주가 강도(52주 신고가-신저가)",
-  "score": 42,
+  "score": 43.8,
   "rating": "공포"
  },
  {
   "indicator": "시장 폭(상승-하락 거래량)",
-  "score": 42,
-  "rating": "공포"
+  "score": 49.4,
+  "rating": "중립"
  },
  {
   "indicator": "풋/콜 옵션",
-  "score": 28,
-  "rating": "공포"
+  "score": 56.2,
+  "rating": "탐욕"
  },
  {
   "indicator": "변동성(VIX vs 50일선)",
@@ -31,12 +31,12 @@
  },
  {
   "indicator": "정크본드 수요",
-  "score": 13,
+  "score": 12.4,
   "rating": "극단적 공포"
  },
  {
   "indicator": "안전자산 수요(주식 vs 국채)",
-  "score": 94,
+  "score": 82.8,
   "rating": "극단적 탐욕"
  }
 ]

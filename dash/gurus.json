@@ -1,5 +1,31 @@
 [
  {
+  "id": "burry-nvda-1221",
+  "date": "2026-12-22",
+  "name": "마이클 버리",
+  "role": "전 사이언 캐피털 창업자",
+  "stance": "비관",
+  "topic": "엔비디아 콜옵션 1주도 안 돼 처분 ‘지금 엔비디아 포지션 없다’…팔란티어 공매도 재개",
+  "summary": "버리는 12/21 업데이트에서 지난주 산 엔비디아 장기 콜옵션(LEAP)을 팔았고 그 전에 남은 풋도 정리해 엔비디아 포지션이 없다고 밝혔습니다. 같은 날 팔란티어 공매도를 다시 시작했다고 했습니다. 그는 시장에 가치는 많지만 지수 안에 있지는 않다고 덧붙였습니다.",
+  "check": "보도",
+  "src": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/22/michael-burry-ditched-his-nvidia-calls-in-less-than-a-week-today-its-sliding-4-as-congress-sends-china-chip-curbs-to-trump/",
+  "channel": "본인 업데이트(Substack) 인용 보도"
+ },
+ {
+  "id": "wood-nvda-1221",
+  "date": "2026-12-22",
+  "name": "캐시 우드",
+  "role": "ARK 인베스트 CEO",
+  "stance": "중립",
+  "topic": "ARKK, 12/21에도 엔비디아 1만500주 매도 — 11/30 이후 보유 주식 수 52% 감소",
+  "summary": "ARK 이노베이션 ETF가 12/21 엔비디아 1만500주(약 150만 달러)를 팔아 12월 들어 이어진 매도를 계속했습니다. 24/7 Wall St.는 11/30부터 12/22까지 ARKK의 엔비디아 보유 주식 수가 52% 줄었다고 집계했습니다. 매도 이유에 대한 본인 발언은 확인되지 않았습니다.",
+  "check": "보도",
+  "src": "24/7 Wall St.(Stocktwits 인용)",
+  "url": "https://247wallst.com/investing/2026/12/22/michael-burry-ditched-his-nvidia-calls-in-less-than-a-week-today-its-sliding-4-as-congress-sends-china-chip-curbs-to-trump/",
+  "channel": "ARK 일일 매매 공시"
+ },
+ {
   "id": "burry-ant-1221",
   "date": "2026-12-21",
   "name": "마이클 버리",
@@ -895,32 +921,6 @@
   "src": "The Next Web",
   "url": "https://thenextweb.com/news/jensen-huang-return-reactions-musk-altman-ackman-burry",
   "channel": "X"
- },
- {
-  "id": "peters-1122",
-  "date": "2026-11-22",
-  "name": "에릭 피터스",
-  "role": "원리버 애셋매니지먼트 CIO",
-  "stance": "경계",
-  "topic": "‘시장은 당신의 가장 약한 순간을 안다’…레버리지·손절 연쇄가 급락을 키운다",
-  "summary": "피터스는 주간 노트에서 레버리지와 손절 주문이 연쇄적으로 작동하면 단순한 하락이 강제 청산으로 바뀐다고 설명하며, 2018년 2월 인버스 변동성 상품이 하루 오후에 96%를 잃은 사례를 들었습니다. 그는 손실을 한 번에 크게가 아니라 작게 나눠 받아들이라고 권했습니다.",
-  "check": "보도",
-  "src": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/11/23/hedge-fund-says-the-stock-market-knows-your-weakest-moment-and-uses-it-against-you/",
-  "channel": "주간 투자 노트"
- },
- {
-  "id": "wood-1122",
-  "date": "2026-11-22",
-  "name": "캐시 우드",
-  "role": "ARK 인베스트 CEO",
-  "stance": "낙관",
-  "topic": "앤트로픽(ANT) 164만 주(약 1.46억 달러) 매수…엔비디아·브로드컴·TSMC는 줄임",
-  "summary": "ARK 펀드들은 앤트로픽 상장일인 19일과 급락한 20일 이틀에 걸쳐 ANT 1,640,950주를 사들였고, 20일 종가(88.91달러) 기준 약 1억 4,590만 달러 규모입니다. 같은 기간 AMD·코어위브·세레브라스는 늘린 반면 엔비디아·팔란티어·브로드컴·TSMC는 줄였습니다(주식 수 미공개).",
-  "check": "보도",
-  "src": "TheStreet(ARK 일일 매매내역 인용)",
-  "url": "https://www.thestreet.com/investing/stocks/cathie-wood-buys-145-9-million-of-popular-ai-stock-anthropic-ant",
-  "channel": "ARK 일일 매매 공시"
  },
  {
   "id": "qs-2026-11-09-0",
