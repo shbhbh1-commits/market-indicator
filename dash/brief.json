@@ -1,145 +1,110 @@
 {
- "date": "2026-12-23",
- "session": "2026-12-22(화) 미국 정규장",
- "headline": "칩 수출통제법 하원 통과(331대0)·엔비디아 신용등급 강등에 SOX −4.6% — S&P 4연승 마감(−0.4%, 7,318), 그러나 대부분 종목은 올라 ‘좁은 하락’",
- "lead": "화요일 미국장은 ‘반도체만 크게 빠진’ 날이었습니다. 월요일 장 마감 뒤 하원이 최첨단 AI 칩의 대중 수출 허가를 금지하는 ‘수출통제 현대화법’을 331대0으로 통과시켜 트럼프 서명만 남겼고, 장중에는 S&P글로벌이 엔비디아 신용등급을 AA−로 한 단계 낮췄습니다. 필라델피아 반도체지수는 −4.57%(9,662.63), 엔비디아 −4.6%, 케이던스 −13.9%·시놉시스 −10.7%로 칩→장비→설계 소프트웨어까지 매도가 번졌습니다. 그러나 동일가중 S&P는 −0.1%에 그쳤고 에너지(+1.5%)·필수소비재(+0.8%)·유틸리티·금융이 올라 대부분 종목은 상승했습니다. 여기에 12월 소비자신뢰가 92.2로 예상(약 101.5)을 크게 밑돌고, 호르무즈 선박 공격으로 WTI가 +3.3% 오른 것이 심리를 더 눌렀습니다. 정리하면 금리·신용발이 아니라 ‘정책발 반도체 충격’이고, 10년물 5.02%가 반등의 천장 역할을 계속하는 구도입니다.",
+ "date": "2026-12-24",
+ "session": "2026-12-23(수) 미국 정규장",
+ "headline": "트럼프의 칩 법안 ‘회의론’에 엔비디아 +4.4% 반등 — S&P +0.8%(7,378)·다우 5만 회복, 근원 PCE 3.4%(3년 최고)는 예상 부합이라 소화",
+ "lead": "수요일 미국장은 화요일 반도체 급락을 일부 되돌린 날이었습니다. 트럼프 대통령이 의회를 통과한 ‘수출통제 현대화법’이 미국 칩 산업을 해칠 수 있다며 서명 여부를 밝히지 않자 엔비디아가 4.36% 올랐고, S&P500 +0.82%·나스닥 +1.14%·다우 +0.65%(50,106)로 마감했습니다. 아침에 나온 11월 근원 PCE는 3.4%로 3년 만에 가장 높았지만 예상과 같아 10년물은 5.03%(+2bp)로 크게 움직이지 않았습니다. 다만 중국 매출 비중이 큰 장비주는 반등이 약했고, 같은 날 대만 가권은 −3.6%로 법안 충격이 아시아에 이어졌습니다. 공포탐욕지수는 48.7로 ‘중립’에 올라섰습니다.",
  "moves": [
   {
    "name": "S&P500",
-   "chg": "−0.42%",
-   "note": "7,318.07 · 4연승 마감"
+   "chg": "+0.82%",
+   "note": "7,378.44"
   },
   {
    "name": "다우",
-   "chg": "−0.04%",
-   "note": "49,781.23"
+   "chg": "+0.65%",
+   "note": "50,106.46 · 5만 회복"
   },
   {
-   "name": "나스닥 종합",
-   "chg": "−1.08%",
-   "note": "24,745.98"
-  },
-  {
-   "name": "나스닥100",
-   "chg": "−1.3%",
-   "note": "27,528.26 · 대시보드 야후 종가"
-  },
-  {
-   "name": "러셀2000",
-   "chg": "−0.70%",
-   "note": "2,676.87"
+   "name": "나스닥",
+   "chg": "+1.14%",
+   "note": "25,028.96"
   },
   {
    "name": "필라델피아 반도체(SOX)",
-   "chg": "−4.57%",
-   "note": "9,662.63 · 6/22 고점 대비 −34%"
+   "chg": "약 +1.7%",
+   "note": "9,831.26 (12/22 종가 9,662.64 대비 계산, Admiral·야후 종가)"
   },
   {
    "name": "엔비디아",
-   "chg": "−4.6%",
-   "note": "134.93달러 · S&P 신용등급 AA→AA−"
+   "chg": "+4.36%",
+   "note": "140.81달러"
   },
   {
-   "name": "AMD",
-   "chg": "−5.8%",
-   "note": "475.64달러"
+   "name": "AMD·램리서치·AMAT·KLA",
+   "chg": "약 +2.5%·+0.7%·+0.7%·+1.6%",
+   "note": "12/22 종가(Admiral) 대비 야후 종가로 계산 — 장비주 반등 약함"
   },
   {
-   "name": "마이크론",
-   "chg": "−3.3%",
-   "note": "773.91달러"
-  },
-  {
-   "name": "케이던스",
-   "chg": "−13.9%",
-   "note": "277.71달러"
-  },
-  {
-   "name": "시놉시스",
-   "chg": "−10.7%",
-   "note": "422.10달러"
+   "name": "앤트로픽",
+   "chg": "+10.92%",
+   "note": "152.91달러"
   },
   {
    "name": "VIX",
-   "chg": "+2.1%",
-   "note": "17.35 · 대시보드 야후 종가"
+   "chg": "15.68",
+   "note": "VIX/VIX3M 0.818(정상)"
   },
   {
    "name": "미 10년물",
-   "chg": "0bp",
-   "note": "5.02% · 2년물 4.85%"
-  },
-  {
-   "name": "WTI",
-   "chg": "+3.3%",
-   "note": "84.34달러(2월물)"
+   "chg": "5.03%",
+   "note": "+2bp, PCE 예상 부합"
   }
  ],
- "movers": "상승: 미국 안티모니 +33.7%·MP머티리얼즈 +15.9%·니오코프 +16.1%(중국 광물 보복 가능성 보도), 플라워스푸즈 +15.9%, 메타 +1.3%, 아마존 +1.2%, 코노코필립스 +2.4%·셰브런 +2.0%(유가 급등). 하락: 케이던스 −13.9%, 코히런트 약 −13.6%(15시 기준), 시놉시스 −10.7%, FMC 약 −10.6%(배당 중단), 마벨 −7.6%, AMD −5.8%, AMAT −5.6%, 엔비디아 −4.6%.",
+ "movers": "상승: 앤트로픽 +10.9%(이틀간 −11% 뒤 반등), 엔비디아 +4.4%, AMD 약 +2.5%, 항공주(유가 하락), 스페이스X(스타십 회수 성공 보도). 약세·소외: 램리서치(장 초반 −1.4%, 종가 기준 약 +0.7%)·AMAT 등 장비주, 마이크론 약 −0.4%, 캠텍(이틀간 −8.6%). 아시아: 대만 가권 −3.61%·TSMC −3.73%.",
  "drivers": [
   {
    "rank": 1,
    "weight": "핵심",
-   "title": "‘수출통제 현대화법’ 하원 331대0 통과 → 트럼프 서명만 남아",
-   "detail": "최고 성능 데이터센터 AI 칩의 중국 등 무기금수국 수출 허가를 금지하고(H200급은 의회 15일 통지 후 허가 가능), 핵심 장비 수출과 클라우드 원격 접근에도 허가를 요구합니다. 하원 외교위원장 마스트 의원은 의회 역사상 가장 포괄적인 수출통제 패키지라고 했고, 중국은 대응 조치를 경고했습니다.",
-   "path": "중국향 매출 추정 하향(칩·장비·EDA) → 엔비디아·AMD·AMAT·케이던스 급락 → SOX −4.6%",
-   "src": "StockTitan·24/7 Wall St.",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+   "title": "트럼프, 칩 수출법 서명 유보·‘업계 해칠 수도’ 회의론",
+   "detail": "상원(12/20)·하원(12/21, 331대0)을 통과한 S.6088에 대해 트럼프는 ‘지켜보겠다’며 서명 여부를 밝히지 않았고, 미국 칩 산업에 해가 될 수 있다고 말했습니다. 서명·거부 시한은 1/1(금)로 계산됩니다.",
+   "path": "법안 무산·완화 가능성 → 중국 매출 할인 일부 축소 → 엔비디아·AMD 반등, 장비주는 이미 반영된 중국 매출 감소 안내 탓에 반등 약함",
+   "src": "Reuters(Business Recorder)·Admiral Markets",
+   "url": "https://www.brecorder.com/news/40454947/south-korea-shares-rise-after-trump-expresses-scepticism-of-bill-to-curb-chip-exports",
    "check": "보도"
   },
   {
    "rank": 2,
    "weight": "핵심",
-   "title": "S&P글로벌, 엔비디아 신용등급 AA→AA−(전망 부정적)",
-   "detail": "12:02 ET 발표. 회사가 공개한 내부통제 취약점과 수출통제 위반 가능성에 대한 조사를 근거로 들었고, 위반이 확인된 것은 아니라고 밝혔습니다. 의회는 엔비디아 칩의 중국 유입 경위를 조사 중입니다.",
-   "path": "거버넌스 리스크가 주식→신용으로 확산 → 엔비디아 오후 약세 지속(−4.6%) → AI 대표주 심리 위축",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+   "title": "근원 PCE 3.4%(3년 최고)지만 예상 부합 — 금리 쇼크 없음",
+   "detail": "11월 근원 PCE 전월비 +0.2%·전년비 3.4%, 헤드라인 +0.1%·3.8%(예상 3.7%). 개인소비 +0.4%. 10년물은 5.024%→5.028%로 거의 그대로였고 1월 인상 확률은 발표 전 85% 수준이었습니다.",
+   "path": "예상 범위 → 채권 매도 없음 → 성장주 반등을 막지 않음(단 5% 천장은 유지)",
+   "src": "FXEmpire·Yahoo Finance",
+   "url": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685",
    "check": "보도"
   },
   {
    "rank": 3,
    "weight": "배경",
-   "title": "중국 보복 시나리오 — 핵심 광물 수출 제한 가능성",
-   "detail": "러트닉 상무장관이 중국의 핵심 광물 수출 제한 보복 가능성을 언급했다는 보도(WSJ 인용)에 희토류·안티모니주가 급등했습니다. 상무부가 중국 기업의 미국 AI 데이터센터 이용 허점도 막으려 한다는 보도가 함께 나왔습니다.",
-   "path": "미·중 기술 갈등 확대 기대 → 반도체 매도·광물주 매수의 업종 간 자금 이동",
-   "src": "StockTitan(CNBC·WSJ 인용)",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+   "title": "연휴 직전 얇은 거래·‘산타 랠리’ 구간 진입",
+   "detail": "크리스마스 전 마지막 정규 거래일(12/24는 13시 조기폐장)이라 거래가 얇았고, 하루 전 급락 종목에 저가 매수가 몰렸습니다. 앤트로픽은 보호예수 물량 부담으로 이틀간 11% 빠진 뒤 10.9% 반등했습니다.",
+   "path": "얇은 수급 → 낙폭 과대주 되돌림 폭 확대",
+   "src": "AP(BNN Bloomberg)·Yahoo Finance",
+   "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/",
    "check": "보도"
   },
   {
    "rank": 4,
    "weight": "배경",
-   "title": "12월 소비자신뢰 92.2 — 예상 대비 약 9포인트 하회",
-   "detail": "현재 상황 119.9(전월 132.8)·기대 73.8(83.6)로 모두 급락했고, 기대지수는 침체 신호선(80) 아래입니다. 조사 기간은 12/1~16으로 칩 법안 이전입니다.",
-   "path": "소비 둔화 우려 + 인상 기대(물가) 공존 → 스태그플레이션 경계 → 경기민감 성장주 부담",
-   "src": "1Trader",
-   "url": "https://1trader.com/en/us-consumer-confidence-2026-12-22/",
+   "title": "유가 하락 → 항공주·유럽 에너지 약세",
+   "detail": "AP는 유가 하락이 항공주를 도왔다고 전했고, 유럽에서는 에너지 업종만 내렸습니다(토탈 −0.3%·에니 −0.5%, 장중).",
+   "path": "유가↓ → 비용 업종(항공) 강세, 에너지 업종 약세",
+   "src": "AP(BNN Bloomberg)·Trading Economics",
+   "url": "https://tradingeconomics.com/euro-area/stock-market/news/612107",
    "check": "보도"
   },
   {
    "rank": 5,
    "weight": "배경",
-   "title": "호르무즈 선박 공격 → WTI +3.3%",
-   "detail": "호르무즈 해협 일대 선박 공격이 이어지며 WTI 2월물이 84.34달러로 3.3% 올랐고, 코르파칸 앞바다에서 LNG 운반선이 피격됐습니다. 에너지 업종이 +1.5%로 지수 방어에 기여했습니다.",
-   "path": "유가↑ → 기대인플레이션·금리 하방 경직 → 성장주 멀티플 부담, 에너지주로 순환",
-   "src": "StockTitan·ETI",
-   "url": "https://etint.substack.com/p/eti-gas-and-lng-price-note-22-december",
-   "check": "보도"
-  },
-  {
-   "rank": 6,
-   "weight": "배경",
-   "title": "연휴 단축 주간의 얇은 거래 + 오늘 밤 PCE·GDP",
-   "detail": "24일 13시(ET) 조기폐장, 25일 휴장입니다. 직전 3거래일 반도체 급반등(SMH 목요일 +8.3%) 뒤라 차익실현 물량이 법안 뉴스에 한꺼번에 나왔습니다.",
-   "path": "얇은 유동성 + 단기 급등 후 차익실현 → 업종 하락 폭 확대",
-   "src": "StockAnalysis·The Company Chronicle",
-   "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/",
+   "title": "신규주택 판매 2022년 9월 이후 최저",
+   "detail": "11월 신규주택 판매 56.2만 채(전년비 −26%), 10월도 70.1만→63.2만 채로 하향 수정.",
+   "path": "고금리의 실물 전이 신호 → 경기민감주에 부담, 다만 당일 지수 영향은 제한",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
    "check": "보도"
   }
  ],
- "rates_note": "금리발 조정이 아닙니다. 10년물은 5.02%로 보합, 2년물은 4.85%(−1bp)였고 10년 실질금리도 2.87%(12/21, liq_summary)로 전일과 비슷합니다. 나스닥100(−1.3%)이 다우(−0.04%)에 크게 뒤졌지만, 하락은 반도체에 집중됐고 에너지·필수소비재·유틸리티가 오른 ‘업종 순환’ 형태였습니다. 하이일드 스프레드 357bp(1주 −28bp)로 신용도 안정이라 신용발도 아닙니다. 판정: 정책발(수출통제·엔비디아 거버넌스) 반도체 충격, 금리 5%는 반등 천장으로 작용. 장단기 금리차: 미국 10−2년 16bp·10년−3개월 57bp(12/21, 신호 없음), 한국 10−2년 8.6bp(역전까지 9bp 근접)·10−3년 17.6bp(12/22), 새 신호 없음.",
- "dash_read": "CNN 공포탐욕은 44.1(공포)로 전일 40.1에서 올랐고 1주 전 24.0·1개월 전 18.6보다 크게 회복했습니다(12/22 마감 후 기준). 하위지표는 시장 모멘텀 14.2·정크본드 수요 12.4가 극단적 공포, 안전자산 수요 82.8이 극단적 탐욕인 반면 풋/콜은 56.2(탐욕)·시장 폭 49.4(중립)입니다. VIX 17.35·VIX/VIX3M 0.862·VIX9D/VIX 0.865로 기간구조 정상, SKEW 152.3으로 꼬리위험 헤지 수요는 높습니다. 하이일드 357bp(1년 백분위 94%)·투자등급 96bp, HYG/IEF 1개월 −0.7%로 평온합니다. 과매도(RSI<30)는 34개 중 0개로 전일과 같습니다.",
+ "rates_note": "금리발 반등이 아닙니다. 10년물은 5.03%(+2bp)로 PCE 발표에도 보합권이었고, 10년 실질금리는 2.86%(12/22, liq_summary, 1년 백분위 91%)로 높은 수준이 유지됐습니다. 나스닥(+1.14%)이 다우(+0.65%)를 앞섰지만 이는 반도체 정책 불확실성 완화 덕분이고, 하이일드 스프레드 358bp(1주 −33bp)로 신용은 오히려 개선돼 신용발 위험도 아닙니다. 판정: 정책발(칩 법안 서명 유보) 반등, 금리 5%는 여전히 멀티플 천장. 장단기 금리차: 미국 10−2년 17bp·10년−3개월 57bp(12/22, 신호 없음), 한국 10−2년 10.1bp(역전까지 10bp, 근접)·10−3년 19.7bp(12/23) — 새 신호 없음.",
+ "dash_read": "CNN 공포탐욕은 48.7(중립)로 전일 44.1에서 올랐고 1주 전 28.2·1개월 전 14.9에서 크게 회복했습니다(12/23 마감 후 기준, 1년 전 58.6). 하위지표는 시장 모멘텀 17.2·정크본드 수요 12.2가 여전히 극단적 공포, 안전자산 수요 87.8은 극단적 탐욕인 반면 풋/콜 70.6·시장 폭 57.4는 탐욕입니다. VIX 15.68·VIX/VIX3M 0.818·VIX9D/VIX 0.813으로 기간구조 정상, SKEW 154.8로 꼬리위험 헤지 수요는 높습니다. 하이일드 358bp(1년 백분위 94%)·투자등급 97bp, HYG/IEF 1개월 −0.6%로 평온합니다. 과매도(RSI<30)는 34개 중 0개로 전일과 같습니다.",
  "lessons": [
   {
    "name": "워런 버핏",
@@ -183,11 +148,11 @@
   }
  ],
  "habits": [
-  "정책 뉴스로 업종이 급락한 날은 ‘동일가중 지수’를 먼저 본다 — 오늘 S&P −0.4%지만 RSP는 −0.1%, 대부분 종목은 올랐다",
-  "법안은 단계(상원→하원→서명→시행규칙)마다 주가 반응을 기록한다 — 과거 5번의 수출통제 강화 때 엔비디아는 다음 날 2~8% 빠졌다(24/7 Wall St. 집계)",
-  "‘누가 맞는 쪽에 섰나’보다 ‘누가 포지션을 바꿨나’를 본다 — 버리는 엔비디아 콜을 1주도 안 돼 정리했다",
-  "신용등급 하향은 주가 하향과 다르게 기록한다 — 거버넌스 문제는 실적보다 오래 간다",
-  "휴일 직전 얇은 장에서는 하루 등락으로 추세를 판단하지 않고, 연휴 뒤 첫 주 거래량으로 확인한다"
+  "정책 뉴스로 급락한 다음 날 반등은 ‘정책이 바뀌었나, 말만 바뀌었나’로 나눠 기록한다 — 오늘은 서명 유보 ‘발언’뿐이고 법안은 살아 있다",
+  "같은 법안에 대한 반응을 업종별로 비교한다 — 칩 설계(엔비디아 +4.4%)와 장비(약 +0.7%)의 반등 차이가 중국 의존도의 차이다",
+  "예상과 같은 물가 지표는 ‘높다’보다 ‘예상 대비’로 읽는다 — 근원 PCE 3.4%는 3년 최고지만 시장 반응은 2bp였다",
+  "대가의 경고는 시기가 아니라 대비책으로 듣는다 — 엘에리언도 비관을 말하면서 10단계 중 4단계까지 나눠 사고 있다",
+  "연휴 전 얇은 장의 반등은 연휴 뒤 첫 주 외국인 수급(한국)과 거래량(미국)으로 다시 확인한다"
  ],
  "f13": [
   {
@@ -233,81 +198,86 @@
  ],
  "watch": [
   {
-   "when": "12/23(수) 08:30 ET · 한국 22:30",
-   "what": "미국 11월 PCE·3분기 GDP 확정·11월 내구재·주간 실업수당",
-   "why": "근원 PCE 3.3%(로이터 조사) 상회 시 1월 인상 기대와 10년물 5% 고착 강화"
+   "when": "12/24(목) 13:00 ET · 한국 12/25 03:00",
+   "what": "미국 증시 조기폐장(채권 14:00 ET)",
+   "why": "얇은 거래 속 반도체 반등 지속 여부"
   },
   {
-   "when": "12/23(수) 10:00 ET · 한국 12/24 00:00",
-   "what": "미국 11월 신규주택 판매",
-   "why": "소비자신뢰 급락 뒤 실물 경기 확인"
-  },
-  {
-   "when": "이번 주~(일정 미정)",
-   "what": "트럼프 대통령 ‘수출통제 현대화법’ 서명 여부·중국 대응 조치",
-   "why": "서명 시 시행 일정과 H200급 허가 절차, 중국 광물 보복이 다음 변수"
-  },
-  {
-   "when": "12/24(목) · 한국 12/24 08:30",
-   "what": "도쿄 12월 CPI, 미국 증시 13:00 ET 조기폐장",
-   "why": "BoJ 경로와 얇은 거래 속 변동성"
+   "when": "12/24(목) 14:00 KST",
+   "what": "한국부동산원 12월 3주 주간 아파트 가격",
+   "why": "서울 −0.10%(2주)로 낙폭 확대 — 하락 지속 여부"
   },
   {
    "when": "12/25(금)",
    "what": "미국·유럽 증시 휴장(크리스마스)",
-   "why": "‘산타 랠리’ 구간(12/24~1/5) — 반도체 반등 여부"
+   "why": "‘산타 랠리’ 구간(12/24~1/5)"
+  },
+  {
+   "when": "12/30(수) 14:00 ET · 한국 12/31 04:00",
+   "what": "FOMC 12월 회의 의사록(회의 3주 뒤 공개)",
+   "why": "‘추가 인상’ 논의 강도 — 1월 인상 확률 85% 검증"
   },
   {
    "when": "12/31(목)",
-   "what": "삼성·SK하이닉스 중국 공장 장비 반입 허가 만료(연말 갱신 여부)",
-   "why": "작년엔 12/30 승인 — 미 법안 이후 갱신 지연 시 메모리 공급·장비주 변수"
+   "what": "삼성·SK하이닉스 중국 공장 장비 반입 허가 만료(갱신 여부)",
+   "why": "법안 서명 여부와 맞물려 메모리 공급·장비주 변수"
+  },
+  {
+   "when": "~1/1(금) (계산상 시한)",
+   "what": "트럼프 ‘수출통제 현대화법’ 서명·거부 결정",
+   "why": "서명 시 장비·EDA 재하락, 거부·보류 시 반도체 추가 안도"
+  },
+  {
+   "when": "1/5(월)",
+   "what": "앤트로픽 2차 보호예수 해제(최대 3.03억 주)",
+   "why": "AI 모델주 단기 수급 부담"
   }
  ],
  "sources": [
   {
-   "title": "Most S&P 500 stocks rose, but a 4.6% chip selloff snapped the four-day rally",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+   "title": "US stocks rise in their last full day of trading for the week (AP)",
+   "src": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
   },
   {
-   "title": "Stock Market Today Live, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
   },
   {
-   "title": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak",
-   "src": "AP(BNN Bloomberg 게재)",
-   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+   "title": "Will Trump Sign the Chip Export Bill by 1 January 2027?",
+   "src": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/will-trump-sign-chip-export-bill"
   },
   {
-   "title": "'I Let You Down,' Jensen Huang Just Told Nvidia Employees…",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/22/i-let-you-down-jensen-huang-just-told-nvidia-employees-the-same-day-investors-got-a-warning-from-washington-the-first-5-times-chip-export-rules-tightened-the-stock-was-higher-a-year-later/"
-  },
-  {
-   "title": "Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump",
-   "src": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
-  },
-  {
-   "title": "US Consumer Confidence Dec at 92.2, Below Forecast",
-   "src": "1Trader",
-   "url": "https://1trader.com/en/us-consumer-confidence-2026-12-22/"
-  },
-  {
-   "title": "U.S. chip bill clouds license renewals for Samsung, SK hynix plants in China",
-   "src": "Korea JoongAng Daily",
-   "url": "https://www.koreajoongangdaily.com/business/us-chip-bill-clouds-license-renewals-for-samsung-sk-hynix-plants-in-chinanbsp/13034496"
-  },
-  {
-   "title": "ETI Gas & LNG Price Note, 22 December 2026",
-   "src": "ETI",
-   "url": "https://etint.substack.com/p/eti-gas-and-lng-price-note-22-december"
-  },
-  {
-   "title": "European shares rise as banks, defence stocks gain; tech lags",
+   "title": "South Korea shares rise after Trump expresses scepticism of bill to curb chip exports",
    "src": "Reuters(Business Recorder)",
-   "url": "https://www.brecorder.com/news/40454800/european-shares-rise-as-banks-defence-stocks-gain-tech-lags"
+   "url": "https://www.brecorder.com/news/40454947/south-korea-shares-rise-after-trump-expresses-scepticism-of-bill-to-curb-chip-exports"
+  },
+  {
+   "title": "US PCE inflation rises 3.8% as consumer spending picks up in November",
+   "src": "FXEmpire",
+   "url": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685"
+  },
+  {
+   "title": "Lam Research Planned for Lower Sales in China Before the Export Bill Passed",
+   "src": "Yahoo Finance(GuruFocus)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-planned-lower-sales-203452582.html"
+  },
+  {
+   "title": "KOSPI shrugs off Wall Street slump as Korean chip stocks stabilize",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize"
+  },
+  {
+   "title": "SK Hynix holds near 1.18 million won while Taiwan falls 3.6%",
+   "src": "FinanceFeeds",
+   "url": "https://financefeeds.com/sk-hynix-stock-holds-near-1-18-million-won-after-a-5-2-drop-while-taiwan-falls-3-6/"
+  },
+  {
+   "title": "European Stocks Gain for 5th Session",
+   "src": "Trading Economics",
+   "url": "https://tradingeconomics.com/euro-area/stock-market/news/612107"
   }
  ]
 }
