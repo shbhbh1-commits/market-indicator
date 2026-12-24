@@ -1,23 +1,23 @@
 [
  {
-  "asof": "2026-12-24 07:31 KST",
+  "asof": "2026-12-25 07:31 KST",
   "n_oversold": 0,
   "n_total": 34,
-  "vix": 15.68,
-  "vix_ratio": 0.818,
+  "vix": 14.82,
+  "vix_ratio": 0.792,
   "vix_state": "정상",
-  "sox_rsi": 51.8,
-  "sox_d1": -2.9,
-  "spx_rsi": 55.0,
-  "kospi_rsi": 49.8,
-  "kospi_d1": -1.3,
+  "sox_rsi": 50.8,
+  "sox_d1": -0.9,
+  "spx_rsi": 57.1,
+  "kospi_rsi": 50.6,
+  "kospi_d1": 0.4,
   "n_events": 20,
-  "cnn_fg": 48.7,
-  "cnn_fg_prev": 44.1,
-  "cnn_fg_week": 28.2,
-  "cnn_fg_month": 14.9,
-  "cnn_fg_year": 58.6,
+  "cnn_fg": 54.3,
+  "cnn_fg_prev": 48.7,
+  "cnn_fg_week": 37.4,
+  "cnn_fg_month": 11.0,
+  "cnn_fg_year": 58.0,
   "cnn_fg_rating": "중립",
-  "cnn_fg_asof": "2026-12-23T22:04:57+00:00"
+  "cnn_fg_asof": "2026-12-24T22:13:24+00:00"
  }
 ]

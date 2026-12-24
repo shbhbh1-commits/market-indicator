@@ -78,7 +78,7 @@
   ],
   "prev_lamp": "하락 점등",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "auto_export",
@@ -159,7 +159,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "build_start",
@@ -253,7 +253,7 @@
   ],
   "prev_lamp": "상승 조짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "consumer",
@@ -334,7 +334,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "kfood",
@@ -403,7 +403,7 @@
   ],
   "prev_lamp": "하락 조짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "battery_ev",
@@ -462,7 +462,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "build_unsold",
@@ -495,7 +495,7 @@
     "invert": false,
     "raw": "판단 보류",
     "read": "판단 보류",
-    "cur": -0.1,
+    "cur": -0.11,
     "asof": null,
     "basis": "전월비(%)",
     "kind": "신호"
@@ -543,7 +543,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "refining",
@@ -564,7 +564,7 @@
     "invert": false,
     "raw": "하락 지속",
     "read": "하락 지속",
-    "cur": -3.11,
+    "cur": -3.2,
     "asof": "2026-12",
     "basis": "수준 (전년비 참고)",
     "kind": "수준 변화"
@@ -612,7 +612,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "gas_coal",
@@ -693,7 +693,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "food_cost",
@@ -764,7 +764,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "japan_yen",
@@ -857,7 +857,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "machine_capex",
@@ -928,7 +928,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "paper_board",
@@ -1004,7 +1004,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "power_grid",
@@ -1061,7 +1061,7 @@
     "invert": false,
     "raw": "하락 턴",
     "read": "하락 턴",
-    "cur": -2.45,
+    "cur": -2.24,
     "asof": "2026-12",
     "basis": "전년비(%)",
     "kind": "신호"
@@ -1076,7 +1076,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "semi_cycle",
@@ -1148,7 +1148,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "semi_equip",
@@ -1207,7 +1207,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "ship_price",
@@ -1270,7 +1270,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "kculture",
@@ -1347,7 +1347,7 @@
   ],
   "prev_lamp": "꺼짐",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "ship_freight",
@@ -1394,7 +1394,7 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  },
  {
   "id": "steel_spread",
@@ -1465,6 +1465,6 @@
   ],
   "prev_lamp": "자료 부족",
   "new": false,
-  "asof": "2026-12-24"
+  "asof": "2026-12-25"
  }
 ]

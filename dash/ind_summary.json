@@ -203,8 +203,23 @@
 "release": "익월 말",
 "transform": "yoy",
 "why": "금액은 가격 효과가 섞인다. 물량지수로 실제 수요를 분리한다. 금액↑·물량↓면 가격 주도 사이클 후반.",
-"status": "수집 실패",
-"error": "총지수: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=301&tblId=DT_403Y002&apiKey=***&format=json&jsonVD=Y (Caused by "
+"value": 181.09,
+"unit": "2020＝100",
+"asof": "2026-11",
+"main": "총지수",
+"basis": "전년비(%)",
+"signal_value": 44.99,
+"avg3": 40.43,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"총지수",
+"반도체",
+"자동차및부품",
+"화학제품"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "cli",
@@ -218,8 +233,19 @@
 "release": "익월 말",
 "transform": "level",
 "why": "한국 경기의 6~9개월 선행. 순환변동치가 바닥을 찍고 2~3개월 오르면 경기 저점 통과로 본다.",
-"status": "수집 실패",
-"error": "선행지수 순환변동치: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C"
+"value": 103.7,
+"unit": "",
+"asof": "2026-10",
+"main": "선행지수 순환변동치",
+"basis": "수준 (전년비 참고)",
+"trend": "보합",
+"signal_value": 4.12,
+"status": "정상 수집",
+"series": [
+"선행지수 순환변동치",
+"동행지수 순환변동치"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "cli_parts",
@@ -233,8 +259,26 @@
 "release": "익월 말",
 "transform": "yoy",
 "why": "선행지수가 왜 움직였는지 분해. 재고순환지표(출하−재고 증가율)는 제조업 사이클의 핵심.",
-"status": "수집 실패",
-"error": "재고순환지표(전월차)(%p): HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C"
+"value": -1.3,
+"unit": "",
+"asof": "2026-10",
+"main": "재고순환지표(전월차)(%p)",
+"basis": "전년비(%)",
+"signal_value": -45.83,
+"avg3": -110.75,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"재고순환지표(전월차)(%p)",
+"경제심리지수(전월차)(p)",
+"기계류내수출하지수(선박제외)(전월비)(%)",
+"건설수주액(전월비)(%)",
+"수출입물가비율(전월비)(%)",
+"코스피(전월비)(%)",
+"장단기금리차(전월차)(%p)"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "ipi_sector",
@@ -248,8 +292,21 @@
 "release": "익월 말",
 "transform": "yoy",
 "why": "업종별 재고순환(출하 YoY − 재고 YoY) 계산의 재료. 플러스 전환이 업황 바닥 신호.",
-"status": "수집 실패",
-"error": "제조업 출하: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1F02001&apiKey=***&format=json&jsonVD=Y (Caused by "
+"value": 110.4,
+"unit": "2020＝100",
+"asof": "2026-10",
+"main": "제조업 출하",
+"basis": "전년비(%)",
+"signal_value": 11.97,
+"avg3": 2.68,
+"trend": "가속",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"제조업 출하",
+"제조업 재고"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "semi_exp",
@@ -310,8 +367,23 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "메모리만 따로. 수출금액÷중량으로 단가 추세를 근사.",
-"status": "수집 실패",
-"error": "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=854232 (Caused b"
+"value": 40307.322,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 296.58,
+"avg3": 295.02,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체",
+"중국",
+"대만",
+"미국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "semi_cycle",
@@ -325,8 +397,21 @@
 "release": "익월 말",
 "transform": "spread",
 "why": "출하 YoY − 재고 YoY가 마이너스→플러스면 바닥, 플러스 고점에서 꺾이면 고점 신호. 주가는 보통 이 바닥에서 반등을 시작했다.",
-"status": "수집 실패",
-"error": "반도체 출하: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1F02001&apiKey=***&format=json&jsonVD=Y (Caused by "
+"value": 180.7,
+"unit": "2020＝100",
+"asof": "2026-10",
+"main": "반도체 출하",
+"basis": "출하 전년비 − 재고 전년비(%p)",
+"signal_value": -10.96,
+"avg3": -11.33,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"반도체 출하",
+"반도체 재고"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "dram_price",
@@ -550,8 +635,21 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "미국 송배전·데이터센터 투자가 한국 전력기기 수주로 오는 통로. HD현대일렉트릭·효성중공업·LS일렉트릭.",
-"status": "수집 실패",
-"error": "미국: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 304.1704,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "미국",
+"basis": "전년비(%)",
+"signal_value": 93.23,
+"avg3": 90.47,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"미국",
+"전체"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "cable_exp",
@@ -565,8 +663,21 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "해저·초고압 케이블 수요. LS전선·대한전선.",
-"status": "수집 실패",
-"error": "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8544 (Caused by "
+"value": 517.8393,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 51.49,
+"avg3": 45.2,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체",
+"미국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "us_xfmr_ppi",
@@ -632,8 +743,20 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "인도 시점 매출. 수주 이후 2~3년 뒤에 찍히는 후행 지표.",
-"status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 2320.229,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 37.91,
+"avg3": 7.11,
+"trend": "가속",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"전체"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "newbuild",
@@ -775,7 +898,7 @@
 "date": "2026-12-04"
 }
 ],
-"note": "12/18 조사: 12/11 미서안 5,899달러/FEU(−3.2%)·미동안 8,115(+0.2%) 보강. 12/18 SCFI는 금요일 오후 발표라 다음 회차 / 12/12 조사: 12/11 SCFI 3,715.63(+109.19p, +3.0% w/w, 3주 연속 상승, 3,700선 회복). 유럽 2,969(+346, +13%), 지중해 4,875(+481, +10%), 미서안 약세·미동안 하락 후 안정(수치 미확보). 전년 동기(2025-12-12) 값이 없어 전년비 미산출 / 12/4 SCFI 3,606.44(+36.9p, +1.03% w/w, 2주 연속 상승). 유럽 2,623(+7.72%), 지중해 4,394(+3.12%), 미서안 6,091(-4.18%), 미동안 8,096(-2%). 전년비는 2025-12-05(1,397.63) 대비 +158.0%. / 이전: 11/27 SCFI 3,569.54(+65.76p, +1.9% w/w; 전주 11/20는 역산 시 3,503.78). 유럽 +8.1%, 지중해 +15.9%, 미서안 -5.3%, 미동안 -5.9%. 전년비는 2025-11-28(1,403.13) 대비 +154.4%. 기존 11/20 이전 데이터는 유지. / 12/18 SCFI 3,812.91(+97.28p, 4주 연속↑, 뉴스1). 노선별 운임은 기사 본문에서 확인 못 해 비움.",
+"note": "12/25 07시 조사: 12/25(금) SCFI는 상하이 오후 발표라 아직 미발표 — 다음 회차에 반영 / 12/18 조사: 12/11 미서안 5,899달러/FEU(−3.2%)·미동안 8,115(+0.2%) 보강. 12/18 SCFI는 금요일 오후 발표라 다음 회차 / 12/12 조사: 12/11 SCFI 3,715.63(+109.19p, +3.0% w/w, 3주 연속 상승, 3,700선 회복). 유럽 2,969(+346, +13%), 지중해 4,875(+481, +10%), 미서안 약세·미동안 하락 후 안정(수치 미확보). 전년 동기(2025-12-12) 값이 없어 전년비 미산출 / 12/4 SCFI 3,606.44(+36.9p, +1.03% w/w, 2주 연속 상승). 유럽 2,623(+7.72%), 지중해 4,394(+3.12%), 미서안 6,091(-4.18%), 미동안 8,096(-2%). 전년비는 2025-12-05(1,397.63) 대비 +158.0%. / 이전: 11/27 SCFI 3,569.54(+65.76p, +1.9% w/w; 전주 11/20는 역산 시 3,503.78). 유럽 +8.1%, 지중해 +15.9%, 미서안 -5.3%, 미동안 -5.9%. 전년비는 2025-11-28(1,403.13) 대비 +154.4%. 기존 11/20 이전 데이터는 유지. / 12/18 SCFI 3,812.91(+97.28p, 4주 연속↑, 뉴스1). 노선별 운임은 기사 본문에서 확인 못 해 비움.",
 "signal_value": 158.04,
 "avg3": 154.62,
 "trend": "가속",
@@ -840,8 +963,21 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "관세·환율 영향을 같이 본다.",
-"status": "수집 실패",
-"error": "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8703 (Caused by "
+"value": 5885.212,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": -2.62,
+"avg3": 2.69,
+"trend": "가속",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"전체",
+"미국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "parts_exp",
@@ -855,8 +991,21 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "현지 생산 확대 시 완성차 대신 부품 수출이 는다.",
-"status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 1428.454,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 9.28,
+"avg3": 5.12,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체",
+"미국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "hk_sales",
@@ -921,8 +1070,21 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "배터리 셀 수출. 미국 현지생산 전환으로 해석 주의.",
-"status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with)"
+"value": 463.6026,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 6.58,
+"avg3": 9.68,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체",
+"미국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "us_ev",
@@ -984,8 +1146,18 @@
 "release": "월간",
 "transform": "level",
 "why": "한국 정유사 원가 기준 유가.",
-"status": "수집 실패",
-"error": "두바이유: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 91.4005,
+"unit": "",
+"asof": "2026-11",
+"main": "두바이유",
+"basis": "수준 (전년비 참고)",
+"trend": "상승",
+"signal_value": 42.02,
+"status": "정상 수집",
+"series": [
+"두바이유"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "brent",
@@ -999,8 +1171,18 @@
 "release": "매일",
 "transform": "level",
 "why": "실시간 유가.",
-"status": "수집 실패",
-"error": "브렌트유(일별): 시간 예산 초과로 건너뜀 (last: None)"
+"value": 88.4,
+"unit": "USD",
+"asof": "2026-12-23",
+"main": "브렌트유(일별)",
+"basis": "수준 (전년비 참고)",
+"trend": "상승",
+"signal_value": 45.51,
+"status": "정상 수집",
+"series": [
+"브렌트유(일별)"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "wti",
@@ -1014,8 +1196,18 @@
 "release": "매일",
 "transform": "level",
 "why": "미국 유가.",
-"status": "수집 실패",
-"error": "WTI(일별): 시간 예산 초과로 건너뜀 (last: None)"
+"value": 81.26,
+"unit": "USD",
+"asof": "2026-12-23",
+"main": "WTI(일별)",
+"basis": "수준 (전년비 참고)",
+"trend": "보합",
+"signal_value": 41.77,
+"status": "정상 수집",
+"series": [
+"WTI(일별)"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "natgas",
@@ -1029,8 +1221,20 @@
 "release": "매일",
 "transform": "yoy",
 "why": "가스→석탄·LNG 연쇄. 벤처글로벌·피바디 연결.",
-"status": "수집 실패",
-"error": "미국 천연가스: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 3.189,
+"unit": "USD",
+"asof": "2026-12-23",
+"main": "미국 천연가스",
+"basis": "전년비(%)",
+"signal_value": -11.86,
+"avg3": -22.56,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"미국 천연가스"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "refining_margin",
@@ -1165,8 +1369,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "고로 원가. 중국 부동산 경기의 거울.",
-"status": "수집 실패",
-"error": "철광석: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 93.4238,
+"unit": "",
+"asof": "2026-11",
+"main": "철광석",
+"basis": "전년비(%)",
+"signal_value": -12.06,
+"avg3": -9.8,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"철광석"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "coking_coal",
@@ -1180,8 +1396,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "원료탄·발전용 석탄. 피바디 등 석탄주와 연결.",
-"status": "수집 실패",
-"error": "호주 석탄: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 157.6607,
+"unit": "",
+"asof": "2026-11",
+"main": "호주 석탄",
+"basis": "전년비(%)",
+"signal_value": 36.58,
+"avg3": 38.57,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"호주 석탄"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "crude_steel",
@@ -1253,8 +1481,8 @@
 "상하이 열연 Q235B 3.5mm(위안/톤)",
 "열연 수출 FOB 톈진 SS400 3mm(달러/톤)"
 ],
-"news_updated": "2026-12-24",
-"next_release": "2026-12-25",
+"news_updated": "2026-12-25",
+"next_release": "2026-12-28",
 "news_src": [
 {
 "title": "【聚焦周末】多空交织 短期钢价或延续震荡偏弱 (Mysteel via 新浪)",
@@ -1272,7 +1500,7 @@
 "date": "2026-12-03"
 }
 ],
-"note": "12/24 조사: 12/11 이후 Mysteel 4.75mm 전국 평균 공개값 미확보(검색 결과는 과거 연도 기사뿐) / 12/22 조사: 12/18 이후 4.75mm 전국 평균 공개값 미확보(Mysteel 유료) / 12/21 조사: MeltValue 12/18 중국 내수 현물 HRC 3,134위안/톤(전일비 −0.23%, 규격·도시 미표기라 levels 미반영). 4.75mm 24개 도시 평균 12/18 값 미확보 / 12/18 조사: 12/11 열연 4.75mm 24개 도시 평균 3,152위안(주간 −50, Mysteel 주간 기사). 12/9 값과 집계 기준이 조금 다를 수 있음. 2025년 같은 날 값 미확보라 전년비 미갱신 / 12/12 조사: 전국 열연 Q235B 4.75mm 12/9 3,179위안(12/1 3,200 대비 −21). Mysteel 12/10 속보 '전국 열연 평균가' 3,170위안(규격 미표기, levels 미반영). 12/10~11 4.75mm 값 미확보. 전년비는 2025-11-18(3,321) 대비 근사(−4.3%) / 전국 열연 Q235B 4.75mm 12/1 3,200위안(보합), 11월 중순 3,170대에서 소폭 반등. SHFE 주력 12/1 3,198. 12/3 SMM 수출 성약가 479~484달러/톤. 전년비는 2025-11-18(3,321) 대비 근사(-3.6%). 12/2~3 전국가 미확보.",
+"note": "12/25 조사: 12/11 이후 Mysteel 4.75mm 전국 평균 공개값 여전히 미확보(12/18~24 가격표는 유료로 값 비공개). 참고: 12/24 중국 열연 수출 FOB SS400 3mm 470달러/톤(Mysteel 표, 전일비 보합)은 규격 달라 levels 미반영 / 12/24 조사: 12/11 이후 Mysteel 4.75mm 전국 평균 공개값 미확보(검색 결과는 과거 연도 기사뿐) / 12/22 조사: 12/18 이후 4.75mm 전국 평균 공개값 미확보(Mysteel 유료) / 12/21 조사: MeltValue 12/18 중국 내수 현물 HRC 3,134위안/톤(전일비 −0.23%, 규격·도시 미표기라 levels 미반영). 4.75mm 24개 도시 평균 12/18 값 미확보 / 12/18 조사: 12/11 열연 4.75mm 24개 도시 평균 3,152위안(주간 −50, Mysteel 주간 기사). 12/9 값과 집계 기준이 조금 다를 수 있음. 2025년 같은 날 값 미확보라 전년비 미갱신 / 12/12 조사: 전국 열연 Q235B 4.75mm 12/9 3,179위안(12/1 3,200 대비 −21). Mysteel 12/10 속보 '전국 열연 평균가' 3,170위안(규격 미표기, levels 미반영). 12/10~11 4.75mm 값 미확보. 전년비는 2025-11-18(3,321) 대비 근사(−4.3%) / 전국 열연 Q235B 4.75mm 12/1 3,200위안(보합), 11월 중순 3,170대에서 소폭 반등. SHFE 주력 12/1 3,198. 12/3 SMM 수출 성약가 479~484달러/톤. 전년비는 2025-11-18(3,321) 대비 근사(-3.6%). 12/2~3 전국가 미확보.",
 "signal_value": -4.28,
 "avg3": -3.66,
 "trend": "둔화",
@@ -1290,8 +1518,21 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "수입 철근 증가 = 국내 철근 가격 압박(건설 경기).",
-"status": "수집 실패",
-"error": "수입: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 12.1725,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "수입",
+"basis": "전년비(%)",
+"signal_value": 17.95,
+"avg3": 51.55,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"수입",
+"수출"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "pipe_us",
@@ -1305,8 +1546,20 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "미국 셰일·인프라 수요, 관세 영향.",
-"status": "수집 실패",
-"error": "미국: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 156.9408,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "미국",
+"basis": "전년비(%)",
+"signal_value": 190.5,
+"avg3": 198.61,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"미국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "needle_coke",
@@ -1320,8 +1573,20 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "전기로·흑연전극·음극재 원료.",
-"status": "수집 실패",
-"error": "수입: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 0.6636,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "수입",
+"basis": "전년비(%)",
+"signal_value": -9.17,
+"avg3": 11.59,
+"trend": "둔화",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"수입"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "us_steel_ppi",
@@ -1335,8 +1600,20 @@
 "release": "매월 중순",
 "transform": "yoy",
 "why": "미국 철강 가격 사이클.",
-"status": "수집 실패",
-"error": "미국 철강 PPI: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 399.467,
+"unit": "",
+"asof": "2026-11",
+"main": "미국 철강 PPI",
+"basis": "전년비(%)",
+"signal_value": 29.72,
+"avg3": 25.13,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"미국 철강 PPI"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "nickel",
@@ -1350,8 +1627,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "배터리·스테인리스.",
-"status": "수집 실패",
-"error": "니켈: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 15645.9229,
+"unit": "",
+"asof": "2026-11",
+"main": "니켈",
+"basis": "전년비(%)",
+"signal_value": 6.65,
+"avg3": 5.61,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"니켈"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "zinc",
@@ -1365,8 +1654,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "고려아연.",
-"status": "수집 실패",
-"error": "아연: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 3734.8552,
+"unit": "",
+"asof": "2026-11",
+"main": "아연",
+"basis": "전년비(%)",
+"signal_value": 17.56,
+"avg3": 25.14,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"아연"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "alum",
@@ -1380,8 +1681,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "경기·전력 비용.",
-"status": "수집 실패",
-"error": "알루미늄: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 3091.6438,
+"unit": "",
+"asof": "2026-11",
+"main": "알루미늄",
+"basis": "전년비(%)",
+"signal_value": 9.67,
+"avg3": 14.24,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"알루미늄"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "permit",
@@ -1395,8 +1708,21 @@
 "release": "익월 말",
 "transform": "sum12_yoy",
 "why": "2~3년 뒤 착공·분양 물량. 12개월 합계 YoY로 본다.",
-"status": "수집 실패",
-"error": "전국: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 28504.0,
+"unit": "호",
+"asof": "2026-10",
+"main": "전국",
+"basis": "12개월 합계 전년비(%)",
+"signal_value": -17.57,
+"avg3": -13.83,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전국",
+"수도권"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "start",
@@ -1410,8 +1736,20 @@
 "release": "익월 말",
 "transform": "sum12_yoy",
 "why": "6~12개월 뒤 건설사 매출·시멘트 수요.",
-"status": "수집 실패",
-"error": "전국: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 24920.0,
+"unit": "호",
+"asof": "2026-10",
+"main": "전국",
+"basis": "12개월 합계 전년비(%)",
+"signal_value": 2.05,
+"avg3": 1.78,
+"trend": "둔화",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"전국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "unsold",
@@ -1425,8 +1763,19 @@
 "release": "익월 말",
 "transform": "level",
 "why": "미분양 감소 전환 = 분양 시장 바닥 통과 신호. 준공후 미분양은 건설사 유동성 위험.",
-"status": "수집 실패",
-"error": "미분양(전국): 시간 예산 초과로 건너뜀 (last: None)"
+"value": 67412.0,
+"unit": "호",
+"asof": "2026-10",
+"main": "미분양(전국)",
+"basis": "수준 (전년비 참고)",
+"trend": "상승",
+"signal_value": -2.4,
+"status": "정상 수집",
+"series": [
+"미분양(전국)",
+"준공후 미분양"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "orders",
@@ -1440,8 +1789,22 @@
 "release": "익월 말",
 "transform": "sum12_yoy",
 "why": "건설 경기의 1~2년 선행. 선행지수 구성지표.",
-"status": "수집 실패",
-"error": "수주총액: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 17371097.0,
+"unit": "백만원",
+"asof": "2026-10",
+"main": "수주총액",
+"basis": "12개월 합계 전년비(%)",
+"signal_value": 20.48,
+"avg3": 14.32,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"수주총액",
+"건축",
+"토목"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "apt_price",
@@ -1456,37 +1819,37 @@
 "transform": "mom",
 "why": "주택 경기 체감. 매수우위지수와 함께.",
 "status": "보도 수집",
-"value": -0.1,
+"value": -0.11,
 "unit": "%",
-"asof": "2026-12-14",
+"asof": "2026-12-21",
 "main": "서울 주간변동률(%)",
 "basis": "전월비(%)",
 "series": [
 "서울 주간변동률(%)",
 "전국 주간변동률(%)"
 ],
-"news_updated": "2026-12-24",
-"next_release": "2026-12-24",
+"news_updated": "2026-12-25",
+"next_release": "2026-12-31",
 "news_src": [
+{
+"title": "[속보] 서울 아파트값, 낙폭 키우며 4주째 하락…송파 0.73%↓ (헤럴드경제)",
+"url": "https://biz.heraldcorp.com/article/10979580",
+"date": "2026-12-24"
+},
+{
+"title": "4주 연속 빠진 서울 아파트값…한강벨트 낙폭↑ (아시아경제)",
+"url": "https://view.asiae.co.kr/article/2026122414264886792",
+"date": "2026-12-24"
+},
 {
 "title": "서울 아파트값 0.10%↓…강남 3구 급락에 3년 8개월 만에 최대 낙폭 (세계일보)",
 "url": "https://www.segye.com/newsView/20261217512474",
 "date": "2026-12-17"
-},
-{
-"title": "서울 아파트 매매가격 0.05%↓…낙폭 키우며 2주 연속 하락세(쿠키뉴스)",
-"url": "https://www.kukinews.com/article/view/kuk202612100188",
-"date": "2026-12-10"
-},
-{
-"title": "한국부동산원, 전국 아파트 매매 0.03%·전세 0.07% 상승…서울 매매는 하락 (국제뉴스)",
-"url": "https://www.gukjenews.com/news/articleView.html?idxno=3771816",
-"date": "2026-12-03"
 }
 ],
-"note": "12/24 조사: 12월 3주(12/21 기준) 부동산원 주간동향은 오늘(목) 14시 발표분으로 아직 기사 미확인 — 다음 회차 재확인. 12월 2주 서울 −0.1% 재확인(비즈워치 12/18) / 12/18 조사: 12월 2주(12/14 기준) 부동산원 주간동향 기사 검색 색인 미반영 — 다음 회차 재확인 / 12/17 07시: 12월 2주(12/14 기준) 부동산원 주간동향은 오늘(목) 14시 발표 예정 — 다음 회차 반영. / 12월 1주(12/7 기준) 서울 −0.05%(2주 연속 하락, 낙폭 확대; 송파 −0.58%·강남 −0.38%·서초 −0.23%), 서울 전세 +0.10%. 전국 매매 변동률은 확인한 기사에 없어 비움(쿠키뉴스 12/10). / 12/10 07시 기준 12월 1주 미발표(목 14시). / 날짜키는 부동산원 조사기준일(월요일), 발표는 목요일. 11월 5주(11/30 기준) 서울 -0.01%로 95주 만에 하락 전환(전주 +0.01%), 전국 +0.03%, 수도권 +0.08%, 지방 -0.01%. 전세 전국 +0.07%·서울 +0.09%. 2025-11-24 기준일은 발표기사(11/27)에 기준일 미기재로 통상 일정으로 추정. 2025-11-10 값은 2025-11-17 기사 전주값(서울 0.17, 전국 0.06). signal_basis는 주간 전주비(%) 수준값임. | 12/3 07시 회차: 12월 첫째 주 부동산원 주간동향은 12/3 오후 발표 예정이라 미반영.",
-"signal_value": -0.1,
-"avg3": -0.05,
+"note": "12/25: 12월 셋째 주(12/21 기준) 서울 −0.11%(4주 연속↓, 송파 −0.73%), 전국 0.00% 반영. 다음 발표는 연말 일정상 12/31(목) 예상 / 12/24 조사: 12월 3주(12/21 기준) 부동산원 주간동향은 오늘(목) 14시 발표분으로 아직 기사 미확인 — 다음 회차 재확인. 12월 2주 서울 −0.1% 재확인(비즈워치 12/18) / 12/18 조사: 12월 2주(12/14 기준) 부동산원 주간동향 기사 검색 색인 미반영 — 다음 회차 재확인 / 12/17 07시: 12월 2주(12/14 기준) 부동산원 주간동향은 오늘(목) 14시 발표 예정 — 다음 회차 반영. / 12월 1주(12/7 기준) 서울 −0.05%(2주 연속 하락, 낙폭 확대; 송파 −0.58%·강남 −0.38%·서초 −0.23%), 서울 전세 +0.10%. 전국 매매 변동률은 확인한 기사에 없어 비움(쿠키뉴스 12/10). / 12/10 07시 기준 12월 1주 미발표(목 14시). / 날짜키는 부동산원 조사기준일(월요일), 발표는 목요일. 11월 5주(11/30 기준) 서울 -0.01%로 95주 만에 하락 전환(전주 +0.01%), 전국 +0.03%, 수도권 +0.08%, 지방 -0.01%. 전세 전국 +0.07%·서울 +0.09%. 2025-11-24 기준일은 발표기사(11/27)에 기준일 미기재로 통상 일정으로 추정. 2025-11-10 값은 2025-11-17 기사 전주값(서울 0.17, 전국 0.06). signal_basis는 주간 전주비(%) 수준값임. | 12/3 07시 회차: 12월 첫째 주 부동산원 주간동향은 12/3 오후 발표 예정이라 미반영.",
+"signal_value": -0.11,
+"avg3": -0.09,
 "trend": "보합",
 "sign_flip": false
 },
@@ -1502,8 +1865,21 @@
 "release": "익월 중순",
 "transform": "yoy",
 "why": "시멘트사 판가.",
-"status": "수집 실패",
-"error": "포틀랜드시멘트: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 157.69,
+"unit": "2020＝100",
+"asof": "2026-11",
+"main": "포틀랜드시멘트",
+"basis": "전년비(%)",
+"signal_value": -0.39,
+"avg3": -0.34,
+"trend": "보합",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"포틀랜드시멘트",
+"레미콘"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "overseas",
@@ -1611,8 +1987,22 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "제조업 설비투자.",
-"status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 166.3193,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 2.96,
+"avg3": 12.39,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체",
+"미국",
+"중국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "jmtba",
@@ -1722,8 +2112,20 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "한국 건설기계 수출.",
-"status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 183.3535,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": -16.47,
+"avg3": -11.76,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "csi",
@@ -1737,8 +2139,18 @@
 "release": "매월 하순",
 "transform": "level",
 "why": "100 위면 낙관. 유통·소비재 매출의 1~3개월 선행.",
-"status": "수집 실패",
-"error": "소비자심리지수: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 103.1,
+"unit": "",
+"asof": "2026-11",
+"main": "소비자심리지수",
+"basis": "수준 (전년비 참고)",
+"trend": "하락",
+"signal_value": -8.19,
+"status": "정상 수집",
+"series": [
+"소비자심리지수"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "retail_fmt",
@@ -1752,8 +2164,24 @@
 "release": "익월 말",
 "transform": "yoy",
 "why": "업태별 명암. 면세점은 여행 섹터에서도 사용.",
-"status": "수집 실패",
-"error": "백화점: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 136.2,
+"unit": "2020＝100",
+"asof": "2026-10",
+"main": "백화점",
+"basis": "전년비(%)",
+"signal_value": -3.4,
+"avg3": 0.26,
+"trend": "둔화",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"백화점",
+"대형마트",
+"면세점",
+"편의점",
+"인터넷 쇼핑"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "online",
@@ -1767,8 +2195,22 @@
 "release": "익월 초",
 "transform": "yoy",
 "why": "택배·골판지 수요와 연결.",
-"status": "수집 실패",
-"error": "합계: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 24674474.0,
+"unit": "백만원",
+"asof": "2026-10",
+"main": "합계",
+"basis": "전년비(%)",
+"signal_value": 6.71,
+"avg3": 6.2,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"합계",
+"음·식료품",
+"화장품"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "parcel",
@@ -1782,8 +2224,20 @@
 "release": "익월 말",
 "transform": "yoy",
 "why": "택배 물동량 대리.",
-"status": "수집 실패",
-"error": "소화물 전문 운송업: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 137.7,
+"unit": "2020＝100",
+"asof": "2026-10",
+"main": "소화물 전문 운송업",
+"basis": "전년비(%)",
+"signal_value": 17.29,
+"avg3": 9.58,
+"trend": "보합",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"소화물 전문 운송업"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "cpi",
@@ -1797,8 +2251,22 @@
 "release": "매월 초",
 "transform": "yoy",
 "why": "소비 여력·금리 경로. 식료품·외식 물가는 식품주 판가.",
-"status": "수집 실패",
-"error": "총지수: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 103.36,
+"unit": "",
+"asof": "2026-11",
+"main": "총지수",
+"basis": "전년비(%)",
+"signal_value": 2.83,
+"avg3": 2.9,
+"trend": "보합",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"총지수",
+"근원(식료품·에너지 제외)",
+"식료품"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "card",
@@ -1858,8 +2326,24 @@
 "release": "익월 하순",
 "transform": "yoy",
 "why": "면세·카지노·화장품·호텔 매출의 원천.",
-"status": "수집 실패",
-"error": "총계: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 2155791.0,
+"unit": "명",
+"asof": "2026-10",
+"main": "총계",
+"basis": "전년비(%)",
+"signal_value": 23.97,
+"avg3": 22.8,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"총계",
+"중국",
+"일본",
+"미국",
+"대만"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "outbound",
@@ -1873,8 +2357,20 @@
 "release": "익월 하순",
 "transform": "yoy",
 "why": "항공·여행사. 엔저 때 일본행 급증.",
-"status": "수집 실패",
-"error": "국민 해외출국: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 2639861.0,
+"unit": "명",
+"asof": "2026-10",
+"main": "국민 해외출국",
+"basis": "전년비(%)",
+"signal_value": -1.44,
+"avg3": 0.14,
+"trend": "가속",
+"sign_flip": true,
+"status": "정상 수집",
+"series": [
+"국민 해외출국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "icn_pax",
@@ -1982,8 +2478,23 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "K뷰티의 무게중심이 중국→미국·일본으로 이동 중인지.",
-"status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 1169.419,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 52.91,
+"avg3": 44.99,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체",
+"중국",
+"미국",
+"일본"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "jp_inbound",
@@ -2073,8 +2584,18 @@
 "release": "매일",
 "transform": "level",
 "why": "엔저 강도. 150엔 이상이면 방일 수요 강세 구간.",
-"status": "수집 실패",
-"error": "엔/달러: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 161.729,
+"unit": "JPY",
+"asof": "2026-12-23",
+"main": "엔/달러",
+"basis": "수준 (전년비 참고)",
+"trend": "상승",
+"signal_value": 3.15,
+"status": "정상 수집",
+"series": [
+"엔/달러"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "jp_dept",
@@ -2099,8 +2620,8 @@
 "면세 매출(억엔)",
 "면세 전년비(%)"
 ],
-"news_updated": "2026-12-24",
-"next_release": "2026-12-25",
+"news_updated": "2026-12-25",
+"next_release": "2026-12-28",
 "news_src": [
 {
 "title": "全国百貨店売上高概況 2026年7月 (日本百貨店協会, 13개월 전년비 추이표 포함)",
@@ -2118,7 +2639,7 @@
 "date": "2026-11-25"
 }
 ],
-"note": "12/24 조사: 일본백화점협회 2026년 11월 전국 매출·면세 매출 미발표(검색 결과는 2025년 11월분 5,214억엔 +0.9%·면세 502억엔 −2.5%, 12/25 발표였음) — 12/25 발표 추정 / signal=전국 백화점 매출 전년비(점포수 조정후). 2025-10~2026-07은 협회 7월 개황 PDF 추이표, 2026-09는 협회 발표(4,434억엔, +4.2%), 2026-10은 닛케이 헤드라인 '6%증 4,874억엔'(반올림치, 원문 미열람·소수점 미확인). 2026-08 전국 전년비는 확보 실패(협회 8월 PDF 접근 불가). 면세 매출은 2025-12~2026-02, 2026-04, 2026-10 미확보(10월 면세 금액 미확인, 구매객 61만명 사상최다만 확인). next_release(11월분)는 추정.",
+"note": "12/25 조사: 일본백화점협회 11월 전국 집계 미확인. 참고(대형사 속보, WWD JAPAN 12/1): 11월 면세 매출 다카시마야 −29.1%·다이마루마쓰자카야 −25.5%·미쓰코시이세탄 −8.0%·한큐한신 약 −20% — 11/1부터 면세 환급(리펀드) 방식 전환 영향 / 12/24 조사: 일본백화점협회 2026년 11월 전국 매출·면세 매출 미발표(검색 결과는 2025년 11월분 5,214억엔 +0.9%·면세 502억엔 −2.5%, 12/25 발표였음) — 12/25 발표 추정 / signal=전국 백화점 매출 전년비(점포수 조정후). 2025-10~2026-07은 협회 7월 개황 PDF 추이표, 2026-09는 협회 발표(4,434억엔, +4.2%), 2026-10은 닛케이 헤드라인 '6%증 4,874억엔'(반올림치, 원문 미열람·소수점 미확인). 2026-08 전국 전년비는 확보 실패(협회 8월 PDF 접근 불가). 면세 매출은 2025-12~2026-02, 2026-04, 2026-10 미확보(10월 면세 금액 미확인, 구매객 61만명 사상최다만 확인). next_release(11월분)는 추정.",
 "signal_value": 6.0,
 "avg3": 5.1,
 "trend": "보합",
@@ -2230,8 +2751,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "라면·제과·제분 원가(6개월 시차).",
-"status": "수집 실패",
-"error": "밀: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 196.3506,
+"unit": "",
+"asof": "2026-11",
+"main": "밀",
+"basis": "전년비(%)",
+"signal_value": 16.04,
+"avg3": 37.79,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"밀"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "corn",
@@ -2245,8 +2778,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "사료·전분당 원가.",
-"status": "수집 실패",
-"error": "옥수수: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 210.2919,
+"unit": "",
+"asof": "2026-11",
+"main": "옥수수",
+"basis": "전년비(%)",
+"signal_value": 4.28,
+"avg3": 11.54,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"옥수수"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "soy",
@@ -2260,8 +2805,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "식용유·사료.",
-"status": "수집 실패",
-"error": "대두: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 445.1715,
+"unit": "",
+"asof": "2026-11",
+"main": "대두",
+"basis": "전년비(%)",
+"signal_value": 8.53,
+"avg3": 20.91,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"대두"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "sugar",
@@ -2275,8 +2832,20 @@
 "release": "월간",
 "transform": "yoy",
 "why": "제당·제과.",
-"status": "수집 실패",
-"error": "원당: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 18.189,
+"unit": "",
+"asof": "2026-11",
+"main": "원당",
+"basis": "전년비(%)",
+"signal_value": 24.39,
+"avg3": 22.62,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"원당"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "ramen_exp",
@@ -2290,8 +2859,22 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "K푸드 수출. 삼양식품·농심.",
-"status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 166.4153,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 32.1,
+"avg3": 26.63,
+"trend": "둔화",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체",
+"미국",
+"중국"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "snack_exp",
@@ -2305,8 +2888,20 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "오리온 등.",
-"status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 56.2702,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "전체",
+"basis": "전년비(%)",
+"signal_value": 14.03,
+"avg3": 12.52,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"전체"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "tobacco",
@@ -2334,8 +2929,21 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "제지 원가.",
-"status": "수집 실패",
-"error": "수입 단가: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 626.0725,
+"unit": "달러/톤",
+"asof": "2026-11",
+"main": "수입 단가",
+"basis": "전년비(%)",
+"signal_value": 8.59,
+"avg3": 6.87,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"수입 단가",
+"수입액"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "fluting",
@@ -2349,8 +2957,21 @@
 "release": "매월 15일",
 "transform": "yoy",
 "why": "골판지 업황.",
-"status": "수집 실패",
-"error": "수출: 시간 예산 초과로 건너뜀 (last: None)"
+"value": 25.4785,
+"unit": "백만달러",
+"asof": "2026-11",
+"main": "수출",
+"basis": "전년비(%)",
+"signal_value": 13.94,
+"avg3": 12.45,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"수출",
+"수입"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 },
 {
 "id": "oldpaper",
@@ -2364,7 +2985,19 @@
 "release": "월간",
 "transform": "yoy",
 "why": "골판지 원가.",
-"status": "수집 실패",
-"error": "폐골판지(8개 권역 평균): 시간 예산 초과로 건너뜀 (last: None)"
+"value": 93.66,
+"unit": "원/kg",
+"asof": "2026-10",
+"main": "폐골판지(8개 권역 평균)",
+"basis": "전년비(%)",
+"signal_value": 5.17,
+"avg3": 2.61,
+"trend": "가속",
+"sign_flip": false,
+"status": "정상 수집",
+"series": [
+"폐골판지(8개 권역 평균)"
+],
+"note": "12/25 06시 자동수집 실패(KOSIS·관세청·FRED·야후 접속 오류) → 12/24 수집값 유지."
 }
 ]
