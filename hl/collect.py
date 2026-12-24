@@ -242,6 +242,12 @@ def main():
         cp.append(row)
     # 수출 선행성
     lead = lead_lag(bidx)
+    if not lead:  # 수출 시계열을 못 읽은 날은 직전 결과 유지(빈 화면 방지)
+        try: lead = json.load(open('hl/raw_hl_lead.json')) or []
+        except Exception: lead = []
+        if not lead:
+            try: lead = json.load(open('dash/hl_lead.json')) or []
+            except Exception: lead = []
     meta = {'generated': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'universe': {m: len(P[m]) for m in P},
             'week': {m: [sorted(set().union(*[d.index for d in P[m].values()]))[-5].strftime('%Y-%m-%d'), sorted(set().union(*[d.index for d in P[m].values()]))[-1].strftime('%Y-%m-%d')] for m in P if P[m]},
             'kr_min_mcap_eok': KR_MIN, 'unmapped': {m: sorted({U[m][k]['sector'] for k in U[m] if U[m][k]['bucket'] == '상사·지주·기타'}) for m in U}, 'log': LOG[-40:]}

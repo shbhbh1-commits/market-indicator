@@ -368,7 +368,11 @@ def main():
         errs = [f'{lab}: {err}' for lab, v, err in res.get(x['id'], []) if err]
         LOG[x['id']] = {'ok': [r[0] for r in got], 'err': errs}
         if not got or got[0][0] != order[0]:
-            base.update(status='수집 실패', error=(errs[0] if errs else '대표 시리즈 없음')); summary.append(base); continue
+            base.update(status='수집 실패', error=(errs[0] if errs else '대표 시리즈 없음')); summary.append(base)
+            # 전부 실패(사이트 접속 불가·시간 초과)해도 직전 시계열을 남겨 ind_series 를 읽는 다른 계산(hl_lead 등)이 비지 않게 한다
+            old = [r for r in PREV if r.get('id') == x['id']]
+            if old: series.extend(old); LOG[x['id']]['kept_prev'] = sorted({r.get('label') for r in old}); base['kept_prev'] = LOG[x['id']]['kept_prev']
+            continue
         row, sig = summarize(x, [(lab, v) for lab, v, _ in got])
         base.update(row, status='정상 수집' if not errs else '일부 실패', series=[lab for lab, _, _ in got]); summary.append(base)
         cut = shift(TODAY.strftime('%Y-%m'), -37)
