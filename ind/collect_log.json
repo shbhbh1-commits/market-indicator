@@ -1,54 +1,54 @@
 {
  "exp_volume": {
-  "ok": [],
-  "err": [
-   "총지수: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=301&tblId=DT_403Y002&apiKey=***&format=json&jsonVD=Y (Caused by ",
-   "반도체: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=301&tblId=DT_403Y002&apiKey=***&format=json&jsonVD=Y (Caused by ",
-   "자동차및부품: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=301&tblId=DT_403Y002&apiKey=***&format=json&jsonVD=Y (Caused by ",
-   "화학제품: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=301&tblId=DT_403Y002&apiKey=***&format=json&jsonVD=Y (Caused by "
-  ]
+  "ok": [
+   "총지수",
+   "반도체",
+   "자동차및부품",
+   "화학제품"
+  ],
+  "err": []
  },
  "cli": {
-  "ok": [],
-  "err": [
-   "선행지수 순환변동치: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C",
-   "동행지수 순환변동치: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C"
-  ]
+  "ok": [
+   "선행지수 순환변동치",
+   "동행지수 순환변동치"
+  ],
+  "err": []
  },
  "cli_parts": {
-  "ok": [],
-  "err": [
-   "재고순환지표(전월차)(%p): HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C",
-   "경제심리지수(전월차)(p): HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C",
-   "기계류내수출하지수(선박제외)(전월비)(%): HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C",
-   "건설수주액(전월비)(%): HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C",
-   "수출입물가비율(전월비)(%): HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C",
-   "코스피(전월비)(%): HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C",
-   "장단기금리차(전월차)(%p): HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1C8015&apiKey=***&format=json&jsonVD=Y (Caused by C"
-  ]
+  "ok": [
+   "재고순환지표(전월차)(%p)",
+   "경제심리지수(전월차)(p)",
+   "기계류내수출하지수(선박제외)(전월비)(%)",
+   "건설수주액(전월비)(%)",
+   "수출입물가비율(전월비)(%)",
+   "코스피(전월비)(%)",
+   "장단기금리차(전월차)(%p)"
+  ],
+  "err": []
  },
  "ipi_sector": {
-  "ok": [],
-  "err": [
-   "제조업 출하: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1F02001&apiKey=***&format=json&jsonVD=Y (Caused by ",
-   "제조업 재고: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1F02001&apiKey=***&format=json&jsonVD=Y (Caused by "
-  ]
+  "ok": [
+   "제조업 출하",
+   "제조업 재고"
+  ],
+  "err": []
  },
  "semi_hs_mem": {
-  "ok": [],
-  "err": [
-   "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=854232 (Caused b",
-   "중국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=CN&hsSgn=854232 (Caused",
-   "대만: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=TW&hsSgn=854232 (Caused",
-   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=854232 (Caused"
-  ]
+  "ok": [
+   "전체",
+   "중국",
+   "대만",
+   "미국"
+  ],
+  "err": []
  },
  "semi_cycle": {
-  "ok": [],
-  "err": [
-   "반도체 출하: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1F02001&apiKey=***&format=json&jsonVD=Y (Caused by ",
-   "반도체 재고: HTTPSConnectionPool(host='kosis.kr', port=443): Max retries exceeded with url: /openapi/statisticsData.do?method=getMeta&type=ITM&orgId=101&tblId=DT_1F02001&apiKey=***&format=json&jsonVD=Y (Caused by "
-  ]
+  "ok": [
+   "반도체 출하",
+   "반도체 재고"
+  ],
+  "err": []
  },
  "sox": {
   "ok": [
@@ -57,18 +57,18 @@
   "err": []
  },
  "xfmr_exp": {
-  "ok": [],
-  "err": [
-   "미국: 시간 예산 초과로 건너뜀 (last: None)",
-   "전체: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "미국",
+   "전체"
+  ],
+  "err": []
  },
  "cable_exp": {
-  "ok": [],
-  "err": [
-   "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8544 (Caused by ",
-   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8544 (Caused b"
-  ]
+  "ok": [
+   "전체",
+   "미국"
+  ],
+  "err": []
  },
  "us_xfmr_ppi": {
   "ok": [
@@ -83,55 +83,55 @@
   "err": []
  },
  "ship_exp": {
-  "ok": [],
-  "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전체"
+  ],
+  "err": []
  },
  "car_exp": {
-  "ok": [],
-  "err": [
-   "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8703 (Caused by ",
-   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8703 (Caused b"
-  ]
+  "ok": [
+   "전체",
+   "미국"
+  ],
+  "err": []
  },
  "parts_exp": {
-  "ok": [],
-  "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)",
-   "미국: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전체",
+   "미국"
+  ],
+  "err": []
  },
  "battery_exp": {
-  "ok": [],
-  "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with)",
-   "미국: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전체",
+   "미국"
+  ],
+  "err": []
  },
  "dubai": {
-  "ok": [],
-  "err": [
-   "두바이유: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "두바이유"
+  ],
+  "err": []
  },
  "brent": {
-  "ok": [],
-  "err": [
-   "브렌트유(일별): 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "브렌트유(일별)"
+  ],
+  "err": []
  },
  "wti": {
-  "ok": [],
-  "err": [
-   "WTI(일별): 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "WTI(일별)"
+  ],
+  "err": []
  },
  "natgas": {
-  "ok": [],
-  "err": [
-   "미국 천연가스: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "미국 천연가스"
+  ],
+  "err": []
  },
  "refining_margin": {
   "ok": [
@@ -142,171 +142,171 @@
   "err": []
  },
  "iron_ore": {
-  "ok": [],
-  "err": [
-   "철광석: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "철광석"
+  ],
+  "err": []
  },
  "coking_coal": {
-  "ok": [],
-  "err": [
-   "호주 석탄: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "호주 석탄"
+  ],
+  "err": []
  },
  "rebar_trade": {
-  "ok": [],
-  "err": [
-   "수입: 시간 예산 초과로 건너뜀 (last: None)",
-   "수출: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "수입",
+   "수출"
+  ],
+  "err": []
  },
  "pipe_us": {
-  "ok": [],
-  "err": [
-   "미국: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "미국"
+  ],
+  "err": []
  },
  "needle_coke": {
-  "ok": [],
-  "err": [
-   "수입: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "수입"
+  ],
+  "err": []
  },
  "us_steel_ppi": {
-  "ok": [],
-  "err": [
-   "미국 철강 PPI: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "미국 철강 PPI"
+  ],
+  "err": []
  },
  "nickel": {
-  "ok": [],
-  "err": [
-   "니켈: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "니켈"
+  ],
+  "err": []
  },
  "zinc": {
-  "ok": [],
-  "err": [
-   "아연: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "아연"
+  ],
+  "err": []
  },
  "alum": {
-  "ok": [],
-  "err": [
-   "알루미늄: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "알루미늄"
+  ],
+  "err": []
  },
  "permit": {
-  "ok": [],
-  "err": [
-   "전국: 시간 예산 초과로 건너뜀 (last: None)",
-   "수도권: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전국",
+   "수도권"
+  ],
+  "err": []
  },
  "start": {
-  "ok": [],
-  "err": [
-   "전국: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전국"
+  ],
+  "err": []
  },
  "unsold": {
-  "ok": [],
-  "err": [
-   "미분양(전국): 시간 예산 초과로 건너뜀 (last: None)",
-   "준공후 미분양: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "미분양(전국)",
+   "준공후 미분양"
+  ],
+  "err": []
  },
  "orders": {
-  "ok": [],
-  "err": [
-   "수주총액: 시간 예산 초과로 건너뜀 (last: None)",
-   "건축: 시간 예산 초과로 건너뜀 (last: None)",
-   "토목: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "수주총액",
+   "건축",
+   "토목"
+  ],
+  "err": []
  },
  "cement_ppi": {
-  "ok": [],
-  "err": [
-   "포틀랜드시멘트: 시간 예산 초과로 건너뜀 (last: None)",
-   "레미콘: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "포틀랜드시멘트",
+   "레미콘"
+  ],
+  "err": []
  },
  "mt_exp": {
-  "ok": [],
-  "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)",
-   "미국: 시간 예산 초과로 건너뜀 (last: None)",
-   "중국: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전체",
+   "미국",
+   "중국"
+  ],
+  "err": []
  },
  "excav_exp": {
-  "ok": [],
-  "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전체"
+  ],
+  "err": []
  },
  "csi": {
-  "ok": [],
-  "err": [
-   "소비자심리지수: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "소비자심리지수"
+  ],
+  "err": []
  },
  "retail_fmt": {
-  "ok": [],
-  "err": [
-   "백화점: 시간 예산 초과로 건너뜀 (last: None)",
-   "대형마트: 시간 예산 초과로 건너뜀 (last: None)",
-   "면세점: 시간 예산 초과로 건너뜀 (last: None)",
-   "편의점: 시간 예산 초과로 건너뜀 (last: None)",
-   "인터넷 쇼핑: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "백화점",
+   "대형마트",
+   "면세점",
+   "편의점",
+   "인터넷 쇼핑"
+  ],
+  "err": []
  },
  "online": {
-  "ok": [],
-  "err": [
-   "합계: 시간 예산 초과로 건너뜀 (last: None)",
-   "음·식료품: 시간 예산 초과로 건너뜀 (last: None)",
-   "화장품: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "합계",
+   "음·식료품",
+   "화장품"
+  ],
+  "err": []
  },
  "parcel": {
-  "ok": [],
-  "err": [
-   "소화물 전문 운송업: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "소화물 전문 운송업"
+  ],
+  "err": []
  },
  "cpi": {
-  "ok": [],
-  "err": [
-   "총지수: 시간 예산 초과로 건너뜀 (last: None)",
-   "근원(식료품·에너지 제외): 시간 예산 초과로 건너뜀 (last: None)",
-   "식료품: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "총지수",
+   "근원(식료품·에너지 제외)",
+   "식료품"
+  ],
+  "err": []
  },
  "inbound": {
-  "ok": [],
-  "err": [
-   "총계: 시간 예산 초과로 건너뜀 (last: None)",
-   "중국: 시간 예산 초과로 건너뜀 (last: None)",
-   "일본: 시간 예산 초과로 건너뜀 (last: None)",
-   "미국: 시간 예산 초과로 건너뜀 (last: None)",
-   "대만: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "총계",
+   "중국",
+   "일본",
+   "미국",
+   "대만"
+  ],
+  "err": []
  },
  "outbound": {
-  "ok": [],
-  "err": [
-   "국민 해외출국: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "국민 해외출국"
+  ],
+  "err": []
  },
  "cosme_exp": {
-  "ok": [],
-  "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)",
-   "중국: 시간 예산 초과로 건너뜀 (last: None)",
-   "미국: 시간 예산 초과로 건너뜀 (last: None)",
-   "일본: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전체",
+   "중국",
+   "미국",
+   "일본"
+  ],
+  "err": []
  },
  "jp_inbound": {
   "ok": [
@@ -319,69 +319,311 @@
   "err": []
  },
  "usdjpy": {
-  "ok": [],
-  "err": [
-   "엔/달러: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "엔/달러"
+  ],
+  "err": []
  },
  "wheat": {
-  "ok": [],
-  "err": [
-   "밀: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "밀"
+  ],
+  "err": []
  },
  "corn": {
-  "ok": [],
-  "err": [
-   "옥수수: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "옥수수"
+  ],
+  "err": []
  },
  "soy": {
-  "ok": [],
-  "err": [
-   "대두: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "대두"
+  ],
+  "err": []
  },
  "sugar": {
-  "ok": [],
-  "err": [
-   "원당: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "원당"
+  ],
+  "err": []
  },
  "ramen_exp": {
-  "ok": [],
-  "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)",
-   "미국: 시간 예산 초과로 건너뜀 (last: None)",
-   "중국: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전체",
+   "미국",
+   "중국"
+  ],
+  "err": []
  },
  "snack_exp": {
-  "ok": [],
-  "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "전체"
+  ],
+  "err": []
  },
  "pulp_imp": {
-  "ok": [],
-  "err": [
-   "수입 단가: 시간 예산 초과로 건너뜀 (last: None)",
-   "수입액: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "수입 단가",
+   "수입액"
+  ],
+  "err": []
  },
  "fluting": {
-  "ok": [],
-  "err": [
-   "수출: 시간 예산 초과로 건너뜀 (last: None)",
-   "수입: 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "수출",
+   "수입"
+  ],
+  "err": []
  },
  "oldpaper": {
-  "ok": [],
-  "err": [
-   "폐골판지(8개 권역 평균): 시간 예산 초과로 건너뜀 (last: None)"
-  ]
+  "ok": [
+   "폐골판지(8개 권역 평균)"
+  ],
+  "err": []
  },
- "_run": "2026-12-24T22:23:45Z",
- "_hs_leaf": {}
+ "_run": "2026-12-24T23:41:04Z",
+ "_hs_leaf": {
+  "854232": [
+   "8542321010",
+   "8542321020",
+   "8542321030",
+   "8542321090",
+   "8542322000",
+   "8542323000",
+   "8542324000"
+  ],
+  "8504": [
+   "850410",
+   "850421",
+   "850422",
+   "850423",
+   "850431",
+   "850432",
+   "850433",
+   "850434",
+   "850440",
+   "850450",
+   "850490"
+  ],
+  "8544": [
+   "854411",
+   "854419",
+   "854420",
+   "854430",
+   "854442",
+   "854449",
+   "854460",
+   "854470"
+  ],
+  "89": [
+   "8901",
+   "8902",
+   "8903",
+   "8904",
+   "8905",
+   "8906",
+   "8907",
+   "8908"
+  ],
+  "8703": [
+   "870310",
+   "870321",
+   "870322",
+   "870323",
+   "870324",
+   "870331",
+   "870332",
+   "870333",
+   "870340",
+   "870350",
+   "870360",
+   "870370",
+   "870380",
+   "870390"
+  ],
+  "8708": [
+   "870810",
+   "870821",
+   "870822",
+   "870829",
+   "870830",
+   "870840",
+   "870850",
+   "870870",
+   "870880",
+   "870891",
+   "870892",
+   "870893",
+   "870894",
+   "870895",
+   "870899"
+  ],
+  "850760": [
+   "8507602000",
+   "8507603000",
+   "8507609000"
+  ],
+  "7214": [
+   "721410",
+   "721420",
+   "721430",
+   "721491",
+   "721499"
+  ],
+  "7305": [
+   "730511",
+   "730512",
+   "730519",
+   "730520",
+   "730531",
+   "730539",
+   "730590"
+  ],
+  "7306": [
+   "730611",
+   "730619",
+   "730621",
+   "730629",
+   "730630",
+   "730640",
+   "730650",
+   "730661",
+   "730669",
+   "730690"
+  ],
+  "270820": [
+   "2708200000"
+  ],
+  "8456": [
+   "845611",
+   "845612",
+   "845620",
+   "845630",
+   "845640",
+   "845650",
+   "845690"
+  ],
+  "8457": [
+   "845710",
+   "845720",
+   "845730"
+  ],
+  "842952": [
+   "8429521011",
+   "8429521012",
+   "8429521021",
+   "8429521022",
+   "8429521090",
+   "8429529000"
+  ],
+  "8458": [
+   "845811",
+   "845819",
+   "845891",
+   "845899"
+  ],
+  "3304": [
+   "330410",
+   "330420",
+   "330430",
+   "330491",
+   "330499"
+  ],
+  "8459": [
+   "845910",
+   "845921",
+   "845929",
+   "845931",
+   "845939",
+   "845941",
+   "845949",
+   "845951",
+   "845959",
+   "845961",
+   "845969",
+   "845970"
+  ],
+  "8460": [
+   "846012",
+   "846019",
+   "846022",
+   "846023",
+   "846024",
+   "846029",
+   "846031",
+   "846039",
+   "846040",
+   "846090"
+  ],
+  "8461": [
+   "846120",
+   "846130",
+   "846140",
+   "846150",
+   "846190"
+  ],
+  "8462": [
+   "846211",
+   "846219",
+   "846222",
+   "846223",
+   "846224",
+   "846225",
+   "846226",
+   "846229",
+   "846232",
+   "846233",
+   "846239",
+   "846242",
+   "846249",
+   "846251",
+   "846259",
+   "846261",
+   "846262",
+   "846263",
+   "846269",
+   "846290"
+  ],
+  "1902301010": [
+   "1902301010"
+  ],
+  "8463": [
+   "846310",
+   "846320",
+   "846330",
+   "846390"
+  ],
+  "1704": [
+   "170410",
+   "170490"
+  ],
+  "4703": [
+   "470311",
+   "470319",
+   "470321",
+   "470329"
+  ],
+  "1905": [
+   "190510",
+   "190520",
+   "190531",
+   "190532",
+   "190540",
+   "190590"
+  ],
+  "4805": [
+   "480511",
+   "480512",
+   "480519",
+   "480524",
+   "480525",
+   "480530",
+   "480540",
+   "480550",
+   "480591",
+   "480592",
+   "480593"
+  ]
+ }
 }
