@@ -526,13 +526,13 @@
 "release": "매일",
 "transform": "level",
 "why": "글로벌 반도체 주가. 한국 반도체 ETF와 괴리를 본다.",
-"value": 9831.2646,
+"value": 9743.2529,
 "unit": "USD",
-"asof": "2026-12-23",
+"asof": "2026-12-24",
 "main": "필라델피아 반도체지수(SOX)",
 "basis": "수준 (전년비 참고)",
 "trend": "하락",
-"signal_value": 33.44,
+"signal_value": 32.25,
 "status": "정상 수집",
 "series": [
 "필라델피아 반도체지수(SOX)"
@@ -551,7 +551,7 @@
 "transform": "yoy",
 "why": "미국 송배전·데이터센터 투자가 한국 전력기기 수주로 오는 통로. HD현대일렉트릭·효성중공업·LS일렉트릭.",
 "status": "수집 실패",
-"error": "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8504 (Caused b"
+"error": "미국: 시간 예산 초과로 건너뜀 (last: None)"
 },
 {
 "id": "cable_exp",
@@ -606,13 +606,13 @@
 "release": "매일",
 "transform": "yoy",
 "why": "전선 원가이자 경기 선행. 전선업체는 판가 전가로 금액 성장.",
-"value": 5.484,
+"value": 5.5135,
 "unit": "USD",
 "asof": "2026-12-24",
 "main": "구리 가격",
 "basis": "전년비(%)",
-"signal_value": -2.77,
-"avg3": 10.77,
+"signal_value": -2.24,
+"avg3": 10.94,
 "trend": "둔화",
 "sign_flip": true,
 "status": "정상 수집",
@@ -633,7 +633,7 @@
 "transform": "yoy",
 "why": "인도 시점 매출. 수주 이후 2~3년 뒤에 찍히는 후행 지표.",
 "status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with)"
+"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
 },
 {
 "id": "newbuild",
@@ -841,7 +841,7 @@
 "transform": "yoy",
 "why": "관세·환율 영향을 같이 본다.",
 "status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"error": "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8703 (Caused by "
 },
 {
 "id": "parts_exp",
@@ -922,7 +922,7 @@
 "transform": "yoy",
 "why": "배터리 셀 수출. 미국 현지생산 전환으로 해석 주의.",
 "status": "수집 실패",
-"error": "전체: 시간 예산 초과로 건너뜀 (last: None)"
+"error": "전체: 시간 예산 초과로 건너뜀 (last: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with)"
 },
 {
 "id": "us_ev",
@@ -2006,15 +2006,13 @@
 "avg3": -0.53,
 "trend": "가속",
 "sign_flip": false,
-"status": "일부 실패",
+"status": "정상 수집",
 "series": [
 "총수",
+"한국",
 "중국",
 "대만",
 "미국"
-],
-"kept_prev": [
-"한국"
 ]
 },
 {

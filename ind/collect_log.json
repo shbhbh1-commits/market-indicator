@@ -59,8 +59,8 @@
  "xfmr_exp": {
   "ok": [],
   "err": [
-   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8504 (Caused b",
-   "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8504 (Caused by "
+   "미국: 시간 예산 초과로 건너뜀 (last: None)",
+   "전체: 시간 예산 초과로 건너뜀 (last: None)"
   ]
  },
  "cable_exp": {
@@ -85,14 +85,14 @@
  "ship_exp": {
   "ok": [],
   "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with)"
+   "전체: 시간 예산 초과로 건너뜀 (last: None)"
   ]
  },
  "car_exp": {
   "ok": [],
   "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)",
-   "미국: 시간 예산 초과로 건너뜀 (last: None)"
+   "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8703 (Caused by ",
+   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8703 (Caused b"
   ]
  },
  "parts_exp": {
@@ -105,7 +105,7 @@
  "battery_exp": {
   "ok": [],
   "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)",
+   "전체: 시간 예산 초과로 건너뜀 (last: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with)",
    "미국: 시간 예산 초과로 건너뜀 (last: None)"
   ]
  },
@@ -311,16 +311,12 @@
  "jp_inbound": {
   "ok": [
    "총수",
+   "한국",
    "중국",
    "대만",
    "미국"
   ],
-  "err": [
-   "한국: partially initialized module 'openpyxl' has no attribute 'Workbook' (most likely due to a circular import)"
-  ],
-  "kept_prev": [
-   "한국"
-  ]
+  "err": []
  },
  "usdjpy": {
   "ok": [],
@@ -386,6 +382,6 @@
    "폐골판지(8개 권역 평균): 시간 예산 초과로 건너뜀 (last: None)"
   ]
  },
- "_run": "2026-12-24T01:52:15Z",
+ "_run": "2026-12-24T22:23:45Z",
  "_hs_leaf": {}
 }
