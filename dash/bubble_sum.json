@@ -1,0 +1,44 @@
+[
+ {
+  "mkt": "US",
+  "name": "미국",
+  "score": 6.0,
+  "quant": 6.0,
+  "qual": 0,
+  "raw": 3,
+  "raw_max": 6,
+  "n_ok": 3,
+  "n_all": 6,
+  "phase": "주의",
+  "budget": "70~80%",
+  "asof": "2026-12-25"
+ },
+ {
+  "mkt": "KR",
+  "name": "한국",
+  "score": 0.0,
+  "quant": 0.0,
+  "qual": 0,
+  "raw": 0,
+  "raw_max": 8,
+  "n_ok": 4,
+  "n_all": 6,
+  "phase": "정상",
+  "budget": "100%",
+  "asof": "2026-12-25"
+ },
+ {
+  "mkt": "JP",
+  "name": "일본",
+  "score": 0.0,
+  "quant": 0.0,
+  "qual": 0,
+  "raw": 0,
+  "raw_max": 4,
+  "n_ok": 2,
+  "n_all": 6,
+  "phase": "정상",
+  "budget": "100%",
+  "asof": "2026-12-25"
+ }
+]

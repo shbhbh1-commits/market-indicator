@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-25T12:12:05.964271Z",
+ "log": [
+  "[주의] raw_breadth 없음 [Errno 2] No such file or directory: 'hl/raw_breadth.json'",
+  "HTTP 403 https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+  "HTTP 403 https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+  "HTTP 403 https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
+  "[미수집] US margin 수집 실패: 'NoneType' object has no attribute 'text'",
+  "ERR https://api.nasdaq.com/api/ipo/calendar?date=2026-12 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
+  "ERR https://api.nasdaq.com/api/ipo/calendar?date=2026-11 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
+  "ERR https://api.nasdaq.com/api/ipo/calendar?date=2026-10 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
+  "[미수집] US ipo 수집 실패: Nasdaq IPO API 응답 없음(연속 3회)",
+  "[미수집] US breadth 수집 실패: raw_breadth에 이 시장 없음(52주 신고가 수집 후 생성)",
+  "FreeSIS 예탁금 실패 → 대시보드 시계열 Expecting value: line 1 column 1 (char 0)",
+  "VKOSPI 대신 코스피 21일 실현변동성 사용: KRX_API_KEY 없음",
+  "FreeSIS 신용 실패 → 대시보드 시계열 Expecting value: line 1 column 1 (char 0)",
+  "ERR https://www.38.co.kr/html/fund/index.htm?o=nw&page=1 HTTPSConnectionPool(host='www.38.co.kr', port=443): Max retries exceeded with ur",
+  "ERR https://www.38.co.kr/html/fund/index.htm?o=nw&page=1 HTTPSConnectionPool(host='www.38.co.kr', port=443): Max retries exceeded with ur",
+  "[미수집] KR ipo 수집 실패: ['date']",
+  "[미수집] KR breadth 수집 실패: raw_breadth에 이 시장 없음(52주 신고가 수집 후 생성)",
+  "[미수집] JP pc 일본 개인 심리 지표의 무료 일별 원천 없음 — 신용 매수잔고(지표 3)가 대신 반영",
+  "JPX 신용 페이지 엑셀 링크 ['/markets/statistics-equities/margin/tvdivq0000001rq1-att/20261201_mtcurrent_hist.xlsx', '/markets/statistics-equities/margin/tvdivq0000001rq1-att/20260925_mtgk.xls', '/markets/statistics-equities/margin/tvdivq0000001rq1-att/20260925_mtsk.xls']",
+  "[미수집] JP margin 수집 실패: JPX 엑셀 형식 확인 필요(다음 실행에서 열 정의 반영)",
+  "[미수집] JP ipo 일본 IPO 첫날 수익률의 무료 정형 원천 미확보 — 정성 점검",
+  "[미수집] JP breadth 수집 실패: raw_breadth에 이 시장 없음(52주 신고가 수집 후 생성)"
+ ]
+}
