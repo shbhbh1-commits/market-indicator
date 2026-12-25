@@ -23,4 +23,4 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       - name: 커밋
         if: always()
-        run: bash dash/push.sh "버블 점수 $(date -u +%F)" dash/bubble_sum.json dash/bubble_ind.json dash/bubble_hist.json bubble/hist.json bubble/log.json
+        run: bash dash/push.sh "버블 점수 $(date -u +%F)" dash/bubble_sum.json dash/bubble_ind.json dash/bubble_hist.json bubble/hist.json bubble/log.json bubble/jp_margin.json

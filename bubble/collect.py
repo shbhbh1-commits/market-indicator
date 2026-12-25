@@ -195,7 +195,7 @@ def kr_credit():
     v, y = yoy(s); ath = v >= s.max() * 0.999 if full else None
     pts = 2 if (y >= 20 and ath) else 1 if y >= 10 else 0
     add('KR', 'margin', '신용거래융자 잔고 전년비', round(y, 1), '%', pts, '전년비 +20%↑ & 사상 최고 2점 / +10~20% 1점 / +10% 이하 0점', src,
-        s.index[-1].strftime('%Y-%m-%d'), f'잔고 {v:,.1f}조원' + ((' · 사상 최고' if ath else f' · 최고치 대비 {(v/s.max()-1)*100:.1f}%') if full else ' · 사상 최고 여부 미확인(장기 시계열 실패)'))
+        s.index[-1].strftime('%Y-%m-%d'), f'잔고 {v:,.1f}조원' + ((' · 사상 최고' if ath else f' · 최고치 대비 {(v/s.max()-1)*100:.1f}%') if full else f' · 받은 기간({s.index[0]:%Y-%m}~) 최고치 대비 {(v/s.max()-1)*100:.1f}%(2021년 고점 이전 자료 없음)'))
 def kr_ipo():
     rows = []
     for p in range(1, 31):
@@ -267,20 +267,30 @@ def jp_margin():
     link = next((l for l in links if 'hist' in l), links[0]); link = link if link.startswith('http') else 'https://www.jpx.co.jp' + link
     raw = pd.read_excel(io.BytesIO(get(link, tries=2).content), sheet_name=None, header=None)
     for nm, t in raw.items():
-        log('JPX 시트', nm, t.shape); [log('  ', [str(v)[:14] for v in t.iloc[i, :14].tolist()]) for i in range(min(12, len(t)))]
+        log('JPX 시트', nm, t.shape)
     t = next(iter(raw.values()))
-    dates = pd.to_datetime(t.iloc[:, 0].astype(str).str.replace(r'[年月]', '-', regex=True).str.replace('日', ''), errors='coerce')
-    body = t[dates.notna()].copy(); body.index = dates[dates.notna()]
-    # 買残 금액 열: 수치 열 중 값이 가장 큰 열을 쓰지 않고, 머리글에 '買' 와 '金額' 이 함께 있는 첫 열을 찾는다
-    head = t[dates.isna()].astype(str).apply(lambda c: ' '.join(c.values))
-    col = next((i for i, h in enumerate(head) if '買' in h and ('金額' in h or '億' in h or '百万' in h)), None)
-    if col is None: raise RuntimeError('JPX 엑셀에서 買残 금액 열을 못 찾음(log.json 시트 구조 참고)')
-    s = pd.to_numeric(body.iloc[:, col].astype(str).str.replace(',', ''), errors='coerce').dropna().sort_index()
+    dates = pd.to_datetime(t.iloc[:, 0], errors='coerce')
+    head = [' '.join(str(v) for v in t.iloc[:10, i].tolist()) for i in range(t.shape[1])]
+    cand = [i for i, h in enumerate(head) if '金額' in h or 'Value' in h]
+    tot = next((i for i, h in enumerate(head) if '合計' in h), None)
+    # 합계(合計) 블록의 금액 열은 [売残 금액, 買残 금액] 순 → 합계 블록 안 두 번째 금액 열이 買残 금액
+    col = [i for i in cand if tot is not None and i >= tot][1]
+    body = t[dates.notna()]
+    new = pd.Series(pd.to_numeric(body.iloc[:, col].astype(str).str.replace(',', ''), errors='coerce').values, index=dates[dates.notna()]).dropna()
+    # JPX 파일은 최근 몇 달치뿐이라 주간 값을 저장소에 누적해 1년 시계열을 만든다
+    try: acc = json.load(open('bubble/jp_margin.json'))
+    except Exception: acc = {}
+    acc.update({d.strftime('%Y-%m-%d'): float(v) for d, v in new.items()}); json.dump(dict(sorted(acc.items())), open('bubble/jp_margin.json', 'w'))
+    s = pd.Series({pd.Timestamp(k): v for k, v in acc.items()}).sort_index() / 1e6   # 백만엔 → 조엔
+    span = (s.index[-1] - s.index[0]).days
+    if span < 360:
+        miss('JP', 'margin', '신용 매수잔고(금액) 전년비', '전년비 +20%↑ & 사상 최고 2점', 'JPX 信用取引現在高(주간)',
+             f'JPX 파일이 최근 {len(s)}주치뿐 — 매주 누적 중, 1년이 차면 자동 채점(현재 {s.iloc[-1]:.2f}조엔, {s.index[-1].date()})')
+        return
     v, y = yoy(s); ath = v >= s.max() * 0.999
     pts = 2 if (y >= 20 and ath) else 1 if y >= 10 else 0
     add('JP', 'margin', '신용 매수잔고(금액) 전년비', round(y, 1), '%', pts, '전년비 +20%↑ & 사상 최고 2점 / +10~20% 1점 / +10% 이하 0점', 'JPX 信用取引現在高(주간)',
-        s.index[-1].strftime('%Y-%m-%d'), f'열: {str(head.iloc[col])[:40]}' + (' · 사상 최고' if ath else f' · 최고치 대비 {(v/s.max()-1)*100:.1f}%'))
-
+        s.index[-1].strftime('%Y-%m-%d'), f'잔고 {v:.2f}조엔' + (' · 누적 기간 최고' if ath else f' · 누적 기간 최고치 대비 {(v/s.max()-1)*100:.1f}%'))
 def main():
     # 미국
     safe(us_pc, 'US', 'pc', '풋/콜 비율(5일 평균)', 'P/C<0.70 2점', 'CNN')
