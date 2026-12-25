@@ -675,7 +675,7 @@
 "lab_a": "1주",
 "lab_b": "1개월",
 "pct_years": 1,
-"fresh": false,
+"fresh": true,
 "value": 26.0372,
 "asof": "2026-12-23",
 "chg_1w": 0.6097999999999999,
@@ -684,7 +684,7 @@
 "median_1y": 32.72,
 "alert": false,
 "why": "",
-"status": "수집 실패: 네이버 증시자금동향 파싱 실패"
+"status": "정상 수집"
 },
 {
 "id": "kr_margin",
@@ -700,16 +700,16 @@
 "lab_a": "1주",
 "lab_b": "1개월",
 "pct_years": 1,
-"fresh": false,
-"value": 35.0474,
+"fresh": true,
+"value": 35.05,
 "asof": "2026-12-23",
-"chg_1w": -21.087799999999994,
-"chg_1m": -76.4237,
+"chg_1w": -21.090000000000003,
+"chg_1m": -76.42,
 "pct_1y": 5,
-"median_1y": 120.4786,
+"median_1y": 120.48,
 "alert": false,
 "why": "",
-"status": "수집 실패: Expecting value: line 1 column 1 (char 0)"
+"status": "정상 수집"
 },
 {
 "id": "kr_cratio",
@@ -725,15 +725,15 @@
 "lab_a": "1주",
 "lab_b": "1개월",
 "pct_years": 1,
-"fresh": false,
+"fresh": true,
 "value": 29.5691,
 "asof": "2026-12-23",
 "chg_1w": 0.6718999999999973,
 "chg_1m": -0.8314000000000021,
 "pct_1y": 41,
-"median_1y": 30.0866,
+"median_1y": 30.0867,
 "alert": false,
 "why": "",
-"status": "수집 실패: 네이버 증시자금동향 파싱 실패"
+"status": "정상 수집"
 }
 ]
