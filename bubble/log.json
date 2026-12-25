@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T12:16:51.867774Z",
+ "at": "2026-12-25T12:21:59.406494Z",
  "log": [
   "HTTP 403 https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
   "FINRA 실패 → FRED 대체 'NoneType' object has no attribute 'text'",
@@ -11,19 +11,7 @@
   "[미수집] JP pc 일본 개인 심리 지표의 무료 일별 원천 없음 — 신용 매수잔고(지표 3)가 대신 반영",
   "JPX 신용 페이지 엑셀 링크 ['/markets/statistics-equities/margin/tvdivq0000001rq1-att/20261201_mtcurrent_hist.xlsx', '/markets/statistics-equities/margin/tvdivq0000001rq1-att/20260925_mtgk.xls', '/markets/statistics-equities/margin/tvdivq0000001rq1-att/20260925_mtsk.xls']",
   "JPX 시트 信用取引現在高 (23, 26)",
-  "   ['信用取引現在高', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']",
-  "   ['Current outsta', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']",
-  "   ['nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']",
-  "   ['月日', '制度信用取引 Standar', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', '一般信用取引 Negotia', 'nan', 'nan', 'nan', '合計 Total']",
-  "   ['nan', '自己 Proprietary', 'nan', 'nan', 'nan', '委託 Customer Ac', 'nan', 'nan', 'nan', '委託 Customer Ac', 'nan', 'nan', 'nan', '売残高']",
-  "   ['Month\\nor\\nDay', '売残高  Shares So', 'nan', '買残高  Shares Bo', 'nan', '売残高  Shares So', 'nan', '買残高  Shares Bo', 'nan', '売残高  Shares So', 'nan', '買残高  Shares Bo', 'nan', 'Shares Sold Sh']",
-  "   ['nan', '株数', '金額', '株数', '金額', '株数', '金額', '株数', '金額', '株数', '金額', '株数', '金額', '株数(A)']",
-  "   ['nan', 'Shares', 'Value', 'Shares', 'Value', 'Shares', 'Value', 'Shares', 'Value', 'Shares', 'Value', 'Shares', 'Value', 'Shares']",
-  "   ['nan', '千株 thous.shs.', '百万円 \\\\mil.', '千株 thous.shs.', '百万円 \\\\mil.', '千株 thous.shs.', '百万円 \\\\mil.', '千株 thous.shs.', '百万円 \\\\mil.', '千株 thous.shs.', '百万円 \\\\mil.', '千株 thous.shs.', '百万円 \\\\mil.', '千株 thous.shs.']",
-  "   ['[東京・名古屋 Tokyo ', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']",
-  "   ['2026-09-25 00:', '79560', '108176', '1788', '2136', '228944', '462841', '1644350', '3556056', '236636', '476220', '1857331', '2905644', '545141']",
-  "   ['2026-10-02 00:', '79917', '106528', '1095', '1752', '197080', '451229', '1782940', '3555327', '77387', '192967', '1981537', '2966471', '354386']",
-  "[미수집] JP margin 수집 실패: sequence item 2: expected str instance, float found",
+  "[미수집] JP margin JPX 파일이 최근 10주치뿐 — 매주 누적 중, 1년이 차면 자동 채점(현재 5.32조엔, 2026-11-27)",
   "[미수집] JP ipo 일본 IPO 첫날 수익률의 무료 정형 원천 미확보 — 정성 점검"
  ]
 }
