@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T12:21:59.406494Z",
+ "at": "2026-12-25T22:07:56.227663Z",
  "log": [
   "HTTP 403 https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
   "FINRA 실패 → FRED 대체 'NoneType' object has no attribute 'text'",
@@ -7,7 +7,10 @@
   "ERR https://api.nasdaq.com/api/ipo/calendar?date=2026-11 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
   "ERR https://api.nasdaq.com/api/ipo/calendar?date=2026-10 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
   "Nasdaq 실패 → stockanalysis 연도별 목록",
+  "금투협 API 예탁금 실패 HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/service/GetKofiaStatisticsInfoService/getSecuritiesMarketTotalCapitalInfo?serviceKey=9a400483f2c45a1738a2d5719bcd5e2b314c5045904704bfdb8e507b653884b9&resultType=json&numOfRows=1000&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f4e287d8980>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
   "VKOSPI 대신 코스피 21일 실현변동성 사용: KRX_API_KEY 없음",
+  "금투협 API 신용 실패 HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/service/GetKofiaStatisticsInfoService/getGrantingOfCreditBalanceInfo?serviceKey=9a400483f2c45a1738a2d5719bcd5e2b314c5045904704bfdb8e507b653884b9&resultType=json&numOfRows=1000&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f4e287d95b0>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+  "FreeSIS 신용 실패 → 대시보드 시계열 HTTPSConnectionPool(host='freesis.kofia.or.kr', port=443): Max retries exceeded with url: /meta/getMetaDataList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='freesis.kofia.or.kr', port=443) at 0x7f4e287dbb00>, 'Connection to freesis.kofia.or.kr timed out. (connect timeout=90)'))",
   "[미수집] JP pc 일본 개인 심리 지표의 무료 일별 원천 없음 — 신용 매수잔고(지표 3)가 대신 반영",
   "JPX 신용 페이지 엑셀 링크 ['/markets/statistics-equities/margin/tvdivq0000001rq1-att/20261201_mtcurrent_hist.xlsx', '/markets/statistics-equities/margin/tvdivq0000001rq1-att/20260925_mtgk.xls', '/markets/statistics-equities/margin/tvdivq0000001rq1-att/20260925_mtsk.xls']",
   "JPX 시트 信用取引現在高 (23, 26)",
