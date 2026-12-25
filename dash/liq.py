@@ -142,14 +142,16 @@ def _mil(x):
     return x / 1e6 if x.dropna().median() > 1e10 else x
 def naver_deposit():
     """네이버 증시자금동향(키 없음): 고객예탁금·신용잔고, 억원 → 백만원."""
-    rows = []
+    rows = []; diag = ''
     for pg in range(1, 13):
-        t = requests.get(f'https://finance.naver.com/sise/sise_deposit.naver?page={pg}', headers=UA, timeout=30).content.decode('utf-8', 'ignore')
+        r = requests.get(f'https://finance.naver.com/sise/sise_deposit.naver?page={pg}', headers=UA, timeout=30)
+        t = r.content.decode('euc-kr' if b'euc-kr' in r.content[:2000].lower() else 'utf-8', 'ignore')
+        if pg == 1: diag = f'HTTP {r.status_code}, {len(t)}자, {re.sub(chr(92)+"s+", " ", t[:120])}'
         for tr in re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.S):
             cells = [re.sub(r'<[^>]+>|\s+', ' ', x).strip() for x in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', tr, re.S)]
             if cells and re.match(r'\d{2}\.\d{2}\.\d{2}$', cells[0]) and len(cells) >= 4:
                 rows.append((cells[0], cells[1], cells[3]))
-    if not rows: raise RuntimeError('네이버 증시자금동향 파싱 실패')
+    if not rows: raise RuntimeError(f'네이버 증시자금동향 파싱 실패 ({diag})')
     df = pd.DataFrame(rows, columns=['d', 'dep', 'cr'])
     df['date'] = pd.to_datetime('20' + df.d, format='%Y.%m.%d', errors='coerce')
     df = df.dropna(subset=['date']).drop_duplicates('date').set_index('date').sort_index()
