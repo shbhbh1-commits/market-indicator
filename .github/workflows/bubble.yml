@@ -1,0 +1,24 @@
+name: 버블 점수
+on:
+  schedule:
+    - cron: '12 22 * * *'    # 매일 07:12 KST (52주 신고가 수집 06:40 뒤, 화면 갱신 07:30 전)
+  workflow_dispatch:
+  push:
+    paths: ['bubble/collect.py','bubble/qual.json','.github/workflows/bubble.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q requests pandas numpy lxml openpyxl html5lib
+      - run: python bubble/collect.py
+        env:
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
+      - name: 커밋
+        if: always()
+        run: bash dash/push.sh "버블 점수 $(date -u +%F)" dash/bubble_sum.json dash/bubble_ind.json dash/bubble_hist.json bubble/hist.json bubble/log.json

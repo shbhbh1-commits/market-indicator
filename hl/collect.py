@@ -166,11 +166,34 @@ W = 250  # 52주 ≈ 250거래일
 def events(d):
     ph = d['h'].rolling(W).max().shift(1); pl = d['l'].rolling(W).min().shift(1)
     return (d['h'] > ph), (d['l'] < pl)
+def breadth(P, U):
+    """버블 점수용 시장 폭: 50일선·200일선 위 종목 비율(일별, 최근 3년) + 한국 상위 2종목 시총 비중. → hl/raw_breadth.json"""
+    out = {'generated': dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ'), 'mkts': {}}
+    for m in P:
+        if not P[m]: continue
+        C = pd.DataFrame({k: d['c'] for k, d in P[m].items()}).sort_index()
+        C = C[~C.index.duplicated(keep='last')].ffill(limit=3)
+        a50 = (C > C.rolling(50, min_periods=45).mean()).where(C.notna()); a200 = (C > C.rolling(200, min_periods=180).mean()).where(C.notna())
+        n50 = C.rolling(50, min_periods=45).mean().notna().sum(axis=1)
+        s50 = (a50.sum(axis=1) / n50.replace(0, np.nan) * 100); s200 = (a200.sum(axis=1) / C.rolling(200, min_periods=180).mean().notna().sum(axis=1).replace(0, np.nan) * 100)
+        df = pd.DataFrame({'a50': s50, 'a200': s200, 'n': n50}).dropna().iloc[-760:]
+        out['mkts'][m] = [{'d': i.strftime('%Y-%m-%d'), 'a50': round(float(r.a50), 1), 'a200': round(float(r.a200), 1), 'n': int(r.n)} for i, r in df.iterrows()]
+    try:
+        caps = sorted(((u.get('mcap') or 0), k) for k, u in U['KR'].items())
+        tot = sum(c for c, _ in caps); top = caps[-2:]
+        out['kr_top2'] = {'share': round(sum(c for c, _ in top) / tot * 100, 1) if tot else None, 'names': [U['KR'][k]['name'] for _, k in top],
+                          'base': f'시총 {KR_MIN}억 이상 {len(caps)}종목 합계 대비'}
+    except Exception as e: log('[주의] 상위 2종목 비중 실패', str(e)[:100])
+    json.dump(out, open('hl/raw_breadth.json', 'w'), ensure_ascii=False)
+    log('시장 폭', {m: v[-1] for m, v in out['mkts'].items() if v})
+
 def main():
     U = {'US': us_universe(), 'JP': jp_universe(), 'KR': kr_universe()}
     for m in U: log(m, '구성종목', len(U[m]))
     P = {'US': fetch(U['US'], yahoo), 'JP': fetch(U['JP'], yahoo, '.T'), 'KR': fetch(U['KR'], naver)}
     for m in P: log(m, '일봉', len(P[m]))
+    try: breadth(P, U)
+    except Exception as e: log('[주의] 시장 폭(버블 점수용) 계산 실패', str(e)[:150])
     ev_rows, weekly, sect, movers = [], [], [], []
     bidx = {}  # (mkt,bucket) -> 일별 동일가중 지수
     for m in P:
