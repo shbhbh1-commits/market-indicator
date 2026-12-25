@@ -24,11 +24,11 @@ def get(url, tries=3, timeout=30, **kw):
 
 IND = []   # 지표 행
 def add(mkt, iid, title, value, unit, pts, rule, src, asof=None, note='', status='정상'):
-    IND.append({'mkt': mkt, 'id': iid, 'title': title, 'value': value, 'unit': unit, 'points': pts, 'max': 2,
+    IND.append({'key': f'{mkt}-{iid}', 'mkt': mkt, 'id': iid, 'title': title, 'value': value, 'unit': unit, 'points': pts, 'max': 2,
                 'rule': rule, 'src': src, 'asof': asof, 'note': note, 'status': status})
 def miss(mkt, iid, title, rule, src, why):
     log('[미수집]', mkt, iid, why)
-    IND.append({'mkt': mkt, 'id': iid, 'title': title, 'value': None, 'unit': '', 'points': None, 'max': 2,
+    IND.append({'key': f'{mkt}-{iid}', 'mkt': mkt, 'id': iid, 'title': title, 'value': None, 'unit': '', 'points': None, 'max': 2,
                 'rule': rule, 'src': src, 'asof': None, 'note': why, 'status': '미수집'})
 def safe(fn, mkt, iid, title, rule, src):
     try: fn()
@@ -79,7 +79,7 @@ def breadth(mkt, name):  # 지표 5: 좁은 주도(신고가인데 50일선 위 
     pts = 2 if (newhi and a < 45) else 1 if a <= 60 else 0
     add(mkt, 'breadth', f'시장 폭({name} 50일선 위 종목 비율)', a, '%', pts,
         '지수 52주 고점 5% 이내인데 50일선 위 <45% 2점 / 45~60% 1점 / 60%↑ 0점', f'{name} 구성종목 일봉(n={last["n"]})', last['d'],
-        f'지수 52주 고점 대비 {off:.1f}% · 200일선 위 {last["a200"]}%')
+        f'지수 52주 고점 대비 {off:.1f}% · 200일선 위 {last["a200"]}%' + (f' · 상위 2종목({"·".join(BR["kr_top2"]["names"])}) 시총 비중 {BR["kr_top2"]["share"]}%' if mkt == 'KR' and BR.get('kr_top2') else ''))
 
 # ── 미국 ──────────────────────────────────────────────
 def us_pc():
@@ -87,8 +87,19 @@ def us_pc():
     v = float(j[-1]['y']); d = dt.datetime.utcfromtimestamp(j[-1]['x'] / 1000).strftime('%Y-%m-%d')
     pts = 2 if v < 0.70 else 1 if v <= 0.85 else 0
     add('US', 'pc', '풋/콜 비율(5일 평균)', round(v, 3), '', pts, 'P/C<0.70 2점 / 0.70~0.85 1점 / >0.85 0점', 'CNN 공포·탐욕(CBOE 풋/콜 5일 평균)', d)
+BH = {'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language': 'en-US,en;q=0.9', 'Upgrade-Insecure-Requests': '1'}
 def us_margin():
-    page = get('https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics').text
+    try: return us_margin_finra()
+    except Exception as e: log('FINRA 실패 → FRED 대체', str(e)[:100])
+    key = os.environ.get('FRED_API_KEY', '').strip(); sid = 'BOGZ1FL663067003Q'
+    j = get(f'https://api.stlouisfed.org/fred/series/observations?series_id={sid}&api_key={key}&file_type=json', tries=2).json()['observations']
+    s = pd.Series({pd.Timestamp(o['date']): float(o['value']) for o in j if o['value'] not in ('.', '')}).sort_index()
+    v = float(s.iloc[-1]); yoy = (v / float(s.iloc[-5]) - 1) * 100; ath = v >= s.max()
+    pts = 2 if (yoy >= 20 and ath) else 1 if yoy >= 10 else 0
+    add('US', 'margin', '신용융자(증권사 고객 신용) 전년비', round(yoy, 1), '%', pts, '전년비 +20%↑ & 사상 최고 2점 / +10~20% 1점 / +10% 이하 0점',
+        'FRED Z.1 증권사 고객 마진 대출(FINRA 월간 자료 차단 시 대체, 분기)', s.index[-1].strftime('%Y-%m'), f'잔고 ${v/1000:,.0f}B' + (' · 사상 최고' if ath else f' · 최고치 대비 {(v/s.max()-1)*100:.1f}%') + ' · FINRA 대신 분기 자료')
+def us_margin_finra():
+    page = get('https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics', tries=1, headers=BH).text
     links = re.findall(r'href="([^"]+?\.xlsx)"', page)
     link = next(l for l in links if 'margin' in l.lower()); link = link if link.startswith('http') else 'https://www.finra.org' + link
     x = pd.read_excel(io.BytesIO(get(link).content))
@@ -98,14 +109,26 @@ def us_margin():
     pts = 2 if (yoy >= 20 and ath) else 1 if yoy >= 10 else 0
     add('US', 'margin', '신용융자(FINRA 마진 부채) 전년비', round(yoy, 1), '%', pts, '전년비 +20%↑ & 사상 최고 2점 / +10~20% 1점 / +10% 이하 0점',
         'FINRA Margin Statistics', s.index[-1].strftime('%Y-%m'), f'잔고 ${v/1000:,.0f}B' + (' · 사상 최고' if ath else f' · 최고치 대비 {(v/s.max()-1)*100:.1f}%'))
+def sa_ipos():   # Nasdaq API가 막히면 stockanalysis 연도별 IPO 목록
+    log('Nasdaq 실패 → stockanalysis 연도별 목록'); out = []
+    for y in range(TODAY.year - 5, TODAY.year + 1):
+        r = get(f'https://stockanalysis.com/ipos/{y}/', tries=2, headers=BH)
+        if not r: continue
+        t = pd.read_html(io.StringIO(r.text))[0]; t.columns = [str(c).lower() for c in t.columns]
+        dc = next(c for c in t.columns if 'date' in c); sc = next(c for c in t.columns if 'symbol' in c); nc = next(c for c in t.columns if 'name' in c); pc = next(c for c in t.columns if 'price' in c and 'ipo' in c)
+        for _, x in t.iterrows():
+            nm = str(x[nc]); px = pd.to_numeric(str(x[pc]).replace('$', ''), errors='coerce')
+            if re.search(r'acquisition|capital corp\b|spac|merger', nm, re.I) or px == 10.0: continue
+            out.append({'sym': x[sc], 'name': nm, 'price': px, 'date': pd.to_datetime(x[dc], errors='coerce')})
+    return out
 def us_ipo():
     rows = []; fails = 0
     for k in range(62):
         m = (pd.Timestamp(TODAY).to_period('M') - k).strftime('%Y-%m')
-        r = get(f'https://api.nasdaq.com/api/ipo/calendar?date={m}', tries=1, timeout=15, headers={'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'})
+        r = get(f'https://api.nasdaq.com/api/ipo/calendar?date={m}', tries=1, timeout=15, headers={'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/', 'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'en-US,en;q=0.9'})
         if not r:
             fails += 1
-            if fails >= 3 and not rows: raise RuntimeError('Nasdaq IPO API 응답 없음(연속 3회)')
+            if fails >= 3 and not rows: rows = sa_ipos(); break
             continue
         for x in ((r.json().get('data') or {}).get('priced') or {}).get('rows') or []:
             nm = x.get('companyName', ''); px = float(str(x.get('proposedSharePrice') or 'nan').replace('$', '') or 'nan')
@@ -140,6 +163,13 @@ def freesis(obj, start='20170101'):
     s = pd.to_numeric(df['TMPV2'].astype(str).str.replace(',', ''), errors='coerce').dropna().sort_index() / 1e6   # 백만원 → 조원
     if len(s) < 500: raise RuntimeError(f'FreeSIS {obj} {len(s)}일뿐')
     return s
+def kofia_long(op, field):
+    import importlib.util, sys
+    sp = importlib.util.spec_from_file_location('liq', 'dash/liq.py'); liq = importlib.util.module_from_spec(sp); sp.loader.exec_module(liq)
+    liq.START_D = dt.date(2015, 1, 1)
+    a = liq.kofia_api(op); x = liq._mil(a[field]).dropna() / 1e6   # 백만원 → 조원
+    if len(x) < 400: raise RuntimeError(f'금투협 API {op} {len(x)}일뿐')
+    return x
 def liq_series(iid):
     d = pd.DataFrame([x for x in json.load(open('dash/liq_series.json')) if x['id'] == iid])
     return pd.Series(d['value'].values, index=pd.to_datetime(d['date'])).sort_index()
@@ -147,15 +177,21 @@ def yoy(s):
     v = float(s.iloc[-1]); prev = s[s.index <= s.index[-1] - pd.Timedelta(days=365)]
     return v, (v / float(prev.iloc[-1]) - 1) * 100
 def kr_deposit():   # 원 스킬의 풋/콜(심리) 자리를 한국은 '개인 자금 유입 속도'로 대체
-    try: s = freesis('STATSCU0100000060BO'); src = '금융투자협회 FreeSIS 증시자금추이'
-    except Exception as e: log('FreeSIS 예탁금 실패 → 대시보드 시계열', e); s = liq_series('kr_deposit'); src = '금융투자협회(대시보드 유동성 탭 시계열)'
+    try: s = kofia_long('getSecuritiesMarketTotalCapitalInfo', 'invrDpsgAmt'); src = '금융투자협회 종합통계(공공데이터포털)'
+    except Exception as e:
+        log('금투협 API 예탁금 실패', e)
+        try: s = freesis('STATSCU0100000060BO'); src = '금융투자협회 FreeSIS 증시자금추이'
+        except Exception as e: log('FreeSIS 예탁금 실패 → 대시보드 시계열', e); s = liq_series('kr_deposit'); src = '금융투자협회(대시보드 유동성 탭 시계열)'
     v, y = yoy(s); pts = 2 if y >= 50 else 1 if y >= 25 else 0
     add('KR', 'pc', '개인 자금 유입(투자자예탁금 전년비)', round(y, 1), '%', pts, '전년비 +50%↑ 2점 / +25~50% 1점 / 그 아래 0점 (풋/콜 대체)', src,
         s.index[-1].strftime('%Y-%m-%d'), f'예탁금 {v:,.1f}조원')
 def kr_credit():
     full = True
-    try: s = freesis('STATSCU0100000070BO'); src = '금융투자협회 FreeSIS 신용공여 잔고추이'
-    except Exception as e: log('FreeSIS 신용 실패 → 대시보드 시계열', e); s = liq_series('kr_credit'); src = '금융투자협회(대시보드 유동성 탭 시계열)'; full = False
+    try: s = kofia_long('getGrantingOfCreditBalanceInfo', 'crdTrFingWhl'); src = '금융투자협회 종합통계(공공데이터포털)'; full = s.index[0] <= pd.Timestamp('2021-01-01')
+    except Exception as e:
+        log('금투협 API 신용 실패', e)
+        try: s = freesis('STATSCU0100000070BO'); src = '금융투자협회 FreeSIS 신용공여 잔고추이'
+        except Exception as e: log('FreeSIS 신용 실패 → 대시보드 시계열', e); s = liq_series('kr_credit'); src = '금융투자협회(대시보드 유동성 탭 시계열)'; full = False
     v, y = yoy(s); ath = v >= s.max() * 0.999 if full else None
     pts = 2 if (y >= 20 and ath) else 1 if y >= 10 else 0
     add('KR', 'margin', '신용거래융자 잔고 전년비', round(y, 1), '%', pts, '전년비 +20%↑ & 사상 최고 2점 / +10~20% 1점 / +10% 이하 0점', src,
@@ -163,7 +199,7 @@ def kr_credit():
 def kr_ipo():
     rows = []
     for p in range(1, 31):
-        r = get(f'https://www.38.co.kr/html/fund/index.htm?o=nw&page={p}', tries=2, timeout=20)
+        r = get(f'http://www.38.co.kr/html/fund/index.htm?o=nw&page={p}', tries=2, timeout=20)
         if not r: break
         r.encoding = 'euc-kr'
         t = next((x for x in pd.read_html(io.StringIO(r.text)) if any('신규상장일' in str(c) for c in x.columns) or x.astype(str).apply(lambda c: c.str.contains('신규상장일')).any().any()), None)
@@ -180,6 +216,7 @@ def kr_ipo():
             rows.append({'name': nm, 'date': pd.to_datetime(str(x[dc]).replace('/', '-'), errors='coerce'), 'ipo': num(x[pc]), 'first': num(x[fc]) if fc else np.nan})
         if rows and rows[-1]['date'] is not pd.NaT and rows[-1]['date'] < pd.Timestamp(TODAY) - pd.Timedelta(days=365 * 5 + 120): break
         time.sleep(0.5)
+    if not rows: raise RuntimeError('38커뮤니케이션 신규상장 표를 받지 못함')
     df = pd.DataFrame(rows).dropna(subset=['date'])
     if len(df) < 60: raise RuntimeError(f'공모주 표본 부족 {len(df)}건')
     df['ret'] = (df['first'] / df['ipo'] - 1) * 100
@@ -227,7 +264,22 @@ def jp_margin():
     links = re.findall(r'href="([^"]+\.(?:xls|xlsx))"', page.text if page else '')
     log('JPX 신용 페이지 엑셀 링크', links[:5])
     if not links: raise RuntimeError('JPX 신용거래 잔고 엑셀 링크를 찾지 못함')
-    raise RuntimeError('JPX 엑셀 형식 확인 필요(다음 실행에서 열 정의 반영)')
+    link = next((l for l in links if 'hist' in l), links[0]); link = link if link.startswith('http') else 'https://www.jpx.co.jp' + link
+    raw = pd.read_excel(io.BytesIO(get(link, tries=2).content), sheet_name=None, header=None)
+    for nm, t in raw.items():
+        log('JPX 시트', nm, t.shape); [log('  ', [str(v)[:14] for v in t.iloc[i, :14].tolist()]) for i in range(min(12, len(t)))]
+    t = next(iter(raw.values()))
+    dates = pd.to_datetime(t.iloc[:, 0].astype(str).str.replace(r'[年月]', '-', regex=True).str.replace('日', ''), errors='coerce')
+    body = t[dates.notna()].copy(); body.index = dates[dates.notna()]
+    # 買残 금액 열: 수치 열 중 값이 가장 큰 열을 쓰지 않고, 머리글에 '買' 와 '金額' 이 함께 있는 첫 열을 찾는다
+    head = t[dates.isna()].astype(str).apply(lambda c: ' '.join(c.values))
+    col = next((i for i, h in enumerate(head) if '買' in h and ('金額' in h or '億' in h or '百万' in h)), None)
+    if col is None: raise RuntimeError('JPX 엑셀에서 買残 금액 열을 못 찾음(log.json 시트 구조 참고)')
+    s = pd.to_numeric(body.iloc[:, col].astype(str).str.replace(',', ''), errors='coerce').dropna().sort_index()
+    v, y = yoy(s); ath = v >= s.max() * 0.999
+    pts = 2 if (y >= 20 and ath) else 1 if y >= 10 else 0
+    add('JP', 'margin', '신용 매수잔고(금액) 전년비', round(y, 1), '%', pts, '전년비 +20%↑ & 사상 최고 2점 / +10~20% 1점 / +10% 이하 0점', 'JPX 信用取引現在高(주간)',
+        s.index[-1].strftime('%Y-%m-%d'), f'열: {str(head.iloc[col])[:40]}' + (' · 사상 최고' if ath else f' · 최고치 대비 {(v/s.max()-1)*100:.1f}%'))
 
 def main():
     # 미국
