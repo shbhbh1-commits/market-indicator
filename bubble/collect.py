@@ -11,10 +11,11 @@ TODAY = dt.date.today()
 LOG = []
 def log(*a):
     s = ' '.join(str(x) for x in a); LOG.append(s); print(s, flush=True)
-def get(url, tries=3, **kw):
+def get(url, tries=3, timeout=30, **kw):
+    hd = {**H, **kw.pop('headers', {})}
     for i in range(tries):
         try:
-            r = requests.get(url, headers={**H, **kw.pop('headers', {})}, timeout=40, **kw)
+            r = requests.get(url, headers=hd, timeout=timeout, **kw)
             if r.status_code == 200: return r
             log('HTTP', r.status_code, url[:90])
         except Exception as e: log('ERR', url[:90], str(e)[:80])
@@ -98,11 +99,14 @@ def us_margin():
     add('US', 'margin', '신용융자(FINRA 마진 부채) 전년비', round(yoy, 1), '%', pts, '전년비 +20%↑ & 사상 최고 2점 / +10~20% 1점 / +10% 이하 0점',
         'FINRA Margin Statistics', s.index[-1].strftime('%Y-%m'), f'잔고 ${v/1000:,.0f}B' + (' · 사상 최고' if ath else f' · 최고치 대비 {(v/s.max()-1)*100:.1f}%'))
 def us_ipo():
-    rows = []
+    rows = []; fails = 0
     for k in range(62):
         m = (pd.Timestamp(TODAY).to_period('M') - k).strftime('%Y-%m')
-        r = get(f'https://api.nasdaq.com/api/ipo/calendar?date={m}', headers={'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'})
-        if not r: continue
+        r = get(f'https://api.nasdaq.com/api/ipo/calendar?date={m}', tries=1, timeout=15, headers={'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'})
+        if not r:
+            fails += 1
+            if fails >= 3 and not rows: raise RuntimeError('Nasdaq IPO API 응답 없음(연속 3회)')
+            continue
         for x in ((r.json().get('data') or {}).get('priced') or {}).get('rows') or []:
             nm = x.get('companyName', ''); px = float(str(x.get('proposedSharePrice') or 'nan').replace('$', '') or 'nan')
             if re.search(r'acquisition|capital corp\b|spac|merger', nm, re.I) or px == 10.0: continue   # 스팩 제외
@@ -116,7 +120,7 @@ def us_ipo():
     rets = []
     for _, x in last90.iterrows():
         try:
-            r = get(f'https://query2.finance.yahoo.com/v8/finance/chart/{x.sym}?range=6mo&interval=1d', tries=1)
+            r = get(f'https://query2.finance.yahoo.com/v8/finance/chart/{x.sym}?range=6mo&interval=1d', tries=1, timeout=15)
             c = r.json()['chart']['result'][0]['indicators']['quote'][0]['close']; c = [v for v in c if v]
             if c and x.price > 0: rets.append((c[0] / x.price - 1) * 100)
         except Exception: pass
@@ -159,7 +163,7 @@ def kr_credit():
 def kr_ipo():
     rows = []
     for p in range(1, 31):
-        r = get(f'https://www.38.co.kr/html/fund/index.htm?o=nw&page={p}')
+        r = get(f'https://www.38.co.kr/html/fund/index.htm?o=nw&page={p}', tries=2, timeout=20)
         if not r: break
         r.encoding = 'euc-kr'
         t = next((x for x in pd.read_html(io.StringIO(r.text)) if any('신규상장일' in str(c) for c in x.columns) or x.astype(str).apply(lambda c: c.str.contains('신규상장일')).any().any()), None)
@@ -206,7 +210,7 @@ def jp_vol():
     vi = None
     for u in ('https://indexes.nikkei.co.jp/en/nkave/historical/nikkei_stock_average_vi_daily_en.csv',
               'https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_vi_daily_jp.csv'):
-        r = get(u, tries=1)
+        r = get(u, tries=1, timeout=20)
         if r and len(r.content) > 5000:
             try:
                 t = r.content.decode('utf-8', 'ignore') if b'Date' in r.content[:200] else r.content.decode('shift_jis', 'ignore')
@@ -219,7 +223,7 @@ def jp_vol():
         vol_high('JP', n, rv, '닛케이225', '닛케이 실현변동성(21일)'); IND[-1]['note'] += ' · 닛케이 VI 자료를 받지 못해 실현변동성 사용'
     return n
 def jp_margin():
-    page = get('https://www.jpx.co.jp/markets/statistics-equities/margin/05.html')
+    page = get('https://www.jpx.co.jp/markets/statistics-equities/margin/05.html', tries=1, timeout=20)
     links = re.findall(r'href="([^"]+\.(?:xls|xlsx))"', page.text if page else '')
     log('JPX 신용 페이지 엑셀 링크', links[:5])
     if not links: raise RuntimeError('JPX 신용거래 잔고 엑셀 링크를 찾지 못함')
