@@ -30,8 +30,10 @@ for r in hist.values():
     x = dt.date.fromisoformat(r['date']); r['week'] = str(x - dt.timedelta(days=x.weekday()))
     rows.append(r)
 rows.sort(key=lambda r: (r['date'], r['rcept_no']), reverse=True)
+RS = json.load(open(os.path.join(H, 'reasons.json')))
 MAIN = ('국민연금', '연기금·공제회', '국내 운용사', '외국계', '증권·보험·은행')
 def keep(r):
+    if (RS.get(r['rcept_no']) or {}).get('event'): return False  # reasons.json에서 이벤트성으로 확인된 보고(유상증자 배정 등)
     if r['kind'] != '시장 매매' or r['ftype'] not in MAIN: return False
     if r.get('sector') == '스팩': return False
     if r['action'] == '신규 5%': return True
@@ -59,10 +61,14 @@ def ctx(r):
     return round((now / past[-21] - 1) * 100, 1), round((now / hi - 1) * 100, 1)
 rs = json.load(open(os.path.join(H, 'reasons.json')))
 nt0 = json.load(open(os.path.join(H, 'notes_text.json')))
+try: OLD = {x['rcept_no']: x for x in json.load(open(os.path.join(D, 'inst_moves.json')))}
+except Exception: OLD = {}
 out = []
 for r in [x for x in rows if keep(x)]:
     z = rs.get(r['rcept_no'], {})
     r['ret_1m'], r['off_high'] = ctx(r) if r['date'] >= nt0.get('ctx_from', '2026-10-01') else (None, None)
+    if r['ret_1m'] is None and OLD.get(r['rcept_no'], {}).get('ret_1m') is not None:  # 시세 조회 실패(429 등) 시 직전 값 유지
+        r['ret_1m'], r['off_high'] = OLD[r['rcept_no']]['ret_1m'], OLD[r['rcept_no']]['off_high']
     out.append({k: r.get(k) for k in ['rcept_no', 'date', 'week', 'corp', 'code', 'mkt', 'sector', 'filer', 'ftype', 'kind', 'action', 'pct_before', 'pct_after', 'pct_chg', 'shares_chg', 'price', 'flow_eok', 'hold_eok', 'reason_filed', 'url', 'ret_1m', 'off_high']} |
                {'why': z.get('reason'), 'why_basis': z.get('basis'), 'why_src': z.get('src'), 'why_url': z.get('url')})
 json.dump(out, open(os.path.join(D, 'inst_moves.json'), 'w'), ensure_ascii=False)
