@@ -1,653 +1,383 @@
 {
- "week": "2026-12-14~2026-12-18",
- "written": "2026-12-19",
+ "week": "2026-12-18~2026-12-25",
+ "written": "2026-12-26",
  "verdict": [
-  "[사실] 3개 시장 52주 신고가·신저가 종목은 100개(신고가 34·신저가 66)로 지난주(95개, 55·40)보다 신저가 쪽으로 기울었다. 일별 누적 기준 미국은 신고가 11·신저가 87(지난주 47·45)로 순신고가가 +2→−76으로 급락했고, 일본은 8·10(16·12), 한국은 36·34(31·13)로 순신고가가 +18→+2로 줄었다. 미국 신저가 39종목 중 16개가 은행·카드·결제 금융주였다.",
-  "[판단] 연준(12/9)·일본은행(12/18) 인상 뒤 금리에 민감한 은행·주택·리츠·소비주가 3개 시장에서 동시에 신저가로 밀린 한 주다. 12/17 AI 반도체 급반등(SOX +8.65%)에도 반도체 섹터 신고가는 한국 소부장 2종목뿐이라 '저점 반등'이지 추세 복귀로 보기는 이르고, 신고가는 보안·네트워크·항공(유가 하락)처럼 좁은 테마에 몰렸다."
+  "[사실] 3개 시장 52주 신고가·신저가 종목은 55개(신고가 41·신저가 14)로 지난주(100개, 34·66)보다 줄고 신고가 쪽으로 돌아섰다. 일별 누적 기준 미국 신고가 22·신저가 6(지난주 11·87), 일본 16·0(8·10), 한국 25·9(34·34)로 세 시장 모두 순신고가가 +16이다.",
+  "[판단] 지난주 금리 인상발 신저가 쏠림이 진정되고, 신저가는 실적이 나쁜 미국 주택(LEN·DHI·NVR)·소비(NKE·GIS)와 한국 카지노·패션·2차전지로 좁혀졌다. 신고가는 보안·네트워크·결제·엔터(미국), 통신·IT서비스·엔저 수혜(일본), 보안·지주사(한국)처럼 반도체 밖에 몰렸고, 12/23 미 의회 반도체 수출규제 법안으로 반도체는 신고가가 한국 소부장 2종목뿐이라 주도권이 반도체에서 비반도체로 넘어간 한 주로 본다."
  ],
  "themes": [
   {
-   "title": "연준 인상 뒤 은행주 베어마켓 — 미국·한국 동시 신저가",
-   "mkts": "US·KR",
-   "d": "미국 KBE·KRE 은행 ETF가 사상 최장인 12거래일 연속 하락해 고점 대비 20% 넘게 빠졌고, 2·10년 금리차는 약 0.18%p로 좁혀졌다. BAC·PNC·TFC·KEY 등 은행과 AXP·COF·SYF 카드사가 신저가였다. 한국도 외국인 매도·신용리스크 우려로 KRX 은행지수가 1주간 12.2% 급락해 기업은행·JB금융이 신저가를 냈다.",
-   "src": "StockAnalysis(CNBC 인용)",
-   "url": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
+   "title": "해킹·AI 보안 → 한·미 보안·네트워크 신고가",
+   "mkts": "KR·US",
+   "d": "12/17 우리은행·LG CNS 해킹 소식 뒤 한국 보안주에 매수세가 몰려 안랩이 12/21 장중 39만원으로 사상 최고가(연저점 대비 약 8배)를 썼고, 지니언스·윈스테크넷·라온시큐어·슈프리마가 신고가였다. 미국은 12/18 Wells Fargo가 사이버보안을 2027년 가장 유망한 소프트웨어 하위섹터로 꼽아 PANW가 장중 사상 최고가($500.52)를 냈고, ANET은 주간 +19.3%로 2023년 이후 최고의 한 주, CSCO도 사상 최고 종가였다.",
+   "src": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261221_0003917538"
   },
   {
-   "title": "레나 쇼크·금리 인상 → 주택·건설·리츠 신저가",
-   "mkts": "US·JP·KR",
-   "d": "레나는 4분기 순이익이 97% 줄고 신규수주가 20% 감소했으며 주택건설 심리지수는 2012년 4월 이후 최저였다. DHI·NVR·LEN이 동반 신저가였고, 12/18 일본은행이 정책금리를 1.5%로 올린 날 세키스이하우스·하세코도 신저가였다. 한국은 공정위의 정비사업 담합 조사(12/14)로 태영건설·서희건설, 금리 부담으로 롯데리츠·ESR켄달스퀘어리츠가 신저가였다.",
-   "src": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/"
-  },
-  {
-   "title": "AI 반도체 급반등과 네트워크·보안 신고가",
-   "mkts": "US·KR",
-   "d": "12/17 필라델피아 반도체지수가 8.65%, 엔비디아가 11.75% 올라 S&P500이 3.19% 뛰었다. 12/18에는 BofA가 사이버보안 10종목을 Buy로 재개해 팔로알토가 신고가였고, 시스코·아리스타·CDW도 종가 신고가를 냈다. 다만 엔비디아·알파벳은 주 초(12/15) 신저가를 먼저 찍고 반등한 것이다.",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
-  },
-  {
-   "title": "한국 보안주 상한가 랠리",
+   "title": "'주가 누르기 방지법' → 한국 지주사 신고가",
    "mkts": "KR",
-   "d": "AI 해킹 우려와 양자내성암호(PQC) 전환 기대로 코스닥 보안 7종목이 한 달 평균 95.6% 올랐다. 12/17 윈스테크넷(앤트로픽 사이버보안 검증 프로그램 통과)·안랩이 시간외 상한가를 쳤고, 슈프리마 등 물리보안으로도 번졌다. 지니언스는 과열 우려로 주간 −4.7%였다.",
-   "src": "뉴스핌",
-   "url": "https://www.newspim.com/news/view/20261214001375"
+   "d": "2028년부터 PBR 0.8배 미만 상장사 최대주주 지분을 순자산 기준으로 평가하게 되면서 지주사 주가 부양 압박이 커졌다. 비즈워치가 수혜 후보로 꼽은 BGF(주간 +31.0%)·농심홀딩스·SK디스커버리가 신고가였고, DB는 김주원 부회장의 지분 3.68% 블록딜 매입으로 남매 지분 차가 0.05%p로 좁혀지며 신고가였다.",
+   "src": "비즈워치",
+   "url": "https://news.bizwatch.co.kr/article/market/2026/12/21/0002"
   },
   {
-   "title": "유가 4개월 최저: 항공 신고가, 에너지 신저가",
-   "mkts": "KR·JP·US",
-   "d": "12/15 WTI는 $76.08, 브렌트는 $83.17로 8월 초 이후 최저였다. 대한항공·제주항공·진에어·에어부산과 일본 JAL·ANA가 연료비 개선 기대로 신고가를 낸 반면, 미국 HAL·BKR·EQT·EXE와 일본 이데미쓰코산은 신저가였다.",
-   "src": "WTBX(Reuters)",
-   "url": "https://wtbx.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/"
+   "title": "미국 주택·소비 실적 부진주만 신저가",
+   "mkts": "US",
+   "d": "레나의 4분기 순이익 −97%·신규수주 −20% 이후 DHI(12/18 신저가 종가 $130.60, 취소율 23%)·NVR(12/23 장중 1년 최저)이 뒤따랐고, 10년물 금리는 약 5.02~5.03%로 올랐다. 나이키는 중화권 매출 −29%로 2013년 8월 이후 최저 종가, 제너럴밀스는 매출 −4.1%로 신저가였다.",
+   "src": "Journal Arta",
+   "url": "https://journalarta.com/en/2026/12/19/d-r-hortons-11-dividend-increase-meets-falling-orders-and-a-new-low/"
   },
   {
-   "title": "소비 둔화: 나이키·룰루레몬·카지노·패션 신저가",
-   "mkts": "US·KR·JP",
-   "d": "나이키는 분기 매출이 11% 줄고 중화권이 29% 급감해 12/18 신저가였고, 룰루레몬·데커스·LVS도 신저가였다. 한국은 중국 원정도박 규제(내년 1월 시행)로 파라다이스·롯데관광개발·강원랜드, 따뜻한 겨울·고금리로 영원무역·F&F·미스토홀딩스가 신저가였다. 일본은 이온이 신저가였다.",
-   "src": "The Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/"
+   "title": "일본: 수출규제 법안에 반도체 매도, 엔저·내수로 순환매",
+   "mkts": "JP",
+   "d": "12/23 미 의회의 첨단 반도체 수출규제 강화 법안 통과로 닛케이가 이틀 연속(12/22 −0.69%, 12/23 −1.34%) 내렸지만 비AI주는 강했다. 달러당 161엔을 넘은 엔저에 혼다(12/22 +4.63%)·제이텍트, 방어주인 NTT·소프트뱅크·테르모가 신고가였고 후지필름은 미즈호의 Buy 상향(목표가 4,500엔)으로 올랐다. 일본 신저가는 0개였다.",
+   "src": "카부탄(株探)",
+   "url": "https://s.kabutan.jp/news/n202612231091/"
+  },
+  {
+   "title": "미국 엔터·결제·헬스 리츠 대형주 신고가",
+   "mkts": "US",
+   "d": "Morgan Stanley가 12/22 라이브 이벤트·스포츠를 2027년 미디어 테마로 제시했고, 디즈니는 목표가 상향(Needham $160 등)에 12/23 4년여 만의 최고가였다. TKO·LYV가 함께 올랐고, 비자는 5거래일 연속 상승, 웰타워는 2거래일 연속 사상 최고 종가였다.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dis-stock-surges-to-over-four-year-highs-why-these-three-analysts-have-hiked-price-targets-on-disney/cNdK6eBRa7T"
+  },
+  {
+   "title": "한국 카지노·패션·2차전지 신저가",
+   "mkts": "KR",
+   "d": "중국의 크로스보더 도박 방지 조례(내년 1월 시행) 이후 파라다이스 11월 카지노 매출이 6% 줄고 VIP 드롭액이 29% 감소해 신저가였다. F&F는 12/18 테일러메이드 우선매수권을 포기했고 미스토홀딩스도 같은 날 신저가, 천보는 4개 분기 연속 적자로 흑자전환이 내년 하반기로 밀렸다.",
+   "src": "머니투데이방송(MTN)",
+   "url": "https://news.mtn.co.kr/article/2026120716060049238"
   }
  ],
  "events": {
-  "KR:136540": {
-   "reason": "자회사 딥포인트와 함께 앤트로픽의 사이버보안 검증 프로그램(CVP) 심사를 통과했다는 소식에 12/17 장중 22% 급등, 시간외 상한가(2만4300원)에 이어 12/18에도 강세. AI 해킹 우려에 따른 보안주 랠리도 작용.",
-   "src": "와이드경제",
-   "url": "https://www.widedaily.com/news/articleView.html?idxno=306568",
+  "US:AMT": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/11 Jefferies(목표가 $217)·Morgan Stanley($225)의 목표가 상향과 금리 진정 속 통신 인프라 리츠 강세가 이어진 것으로 보임.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "US:ANET": {
+   "reason": "12/18 사상 최고 종가 $226.20, 주간 +19.3%로 2023년 이후 최고의 한 주. 저사양 AI칩 대중 판매 허용 보도·대형 은행 포커스리스트 편입(목표가 $270) 등 AI 네트워킹 랠리.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/21/arista-networks-stock-just-had-its-best-week-since-2023-time-to-take-profits/",
    "basis": "보도"
   },
-  "KR:053800": {
-   "reason": "AI 해킹·잇단 해킹 사고로 보안 투자 확대 기대. 12/17 장중 13.67% 오른 뒤 시간외 상한가(31만8500원), 12/18 장 초반 2.4% 추가 상승.",
-   "src": "이투데이",
-   "url": "https://www.etoday.co.kr/news/view/2662465",
+  "US:CSCO": {
+   "reason": "12/18 종가 $130.97(+4.59%)로 사상 최고 종가, 거래량 평소의 약 2.7배. 회사 발표 없이 Fortinet 등 네트워크·보안주와 동반 상승, 연초 대비 +70%.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/20/cisco-stock-is-up-70-in-2026-and-just-passed-its-average-price-target/",
    "basis": "보도"
   },
-  "KR:042510": {
-   "reason": "양자내성암호(PQC) 대표주. 앤트로픽의 PQC 관련 발표(11/30)·미 NSA의 PQC 전환 권고(12/2)로 양자보안주 랠리, 11/13~12/14 +89.1%.",
-   "src": "뉴스핌",
-   "url": "https://www.newspim.com/news/view/20261214001375",
+  "US:CDW": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/18 +5.36% 상승은 확인되나 사유 기사 없음. 같은 날 CSCO·ANET·FTNT 등 IT 인프라·보안주 동반 랠리 영향으로 추정.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "US:DRI": {
+   "reason": "12/18 FY27 2분기 실적: 매출 $32.9억(+6%)이 예상을 넘었고 FY27 매출 가이던스 약 $137.5억이 컨센서스($137억)를 웃돔. EPS $2.21은 예상($2.26) 하회.",
+   "src": "Finviz",
+   "url": "https://finviz.com/news/435151/darden-restaurants-shares-rise-more-than-2-as-fy2027-sales-forecast-exceeds-wall-street-estimates",
+   "basis": "보도"
+  },
+  "US:FTNT": {
+   "reason": "12/18 Wells Fargo가 사이버보안을 2027년 성장 잠재력이 가장 큰 소프트웨어 하위섹터로 꼽고 목표가를 올려 장중 +8.76%($195.20).",
+   "src": "Journal Arta",
+   "url": "https://journalarta.com/en/2026/12/19/fortinet-shares-jump-8-76-as-wells-fargos-outlook-lifts-cybersecurity-stocks/",
+   "basis": "보도"
+  },
+  "US:PANW": {
+   "reason": "12/18 Wells Fargo 목표가 상향(Overweight 유지)에 장중 +7.41%, 사상 최고가 $500.52.",
+   "src": "Journal Arta",
+   "url": "https://journalarta.com/en/2026/12/19/palo-alto-networks-jumps-7-41-after-wells-fargo-raises-its-outlook/",
+   "basis": "보도"
+  },
+  "US:LYV": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/22 Morgan Stanley가 라이브 이벤트·스포츠를 2027년 미디어 테마로 제시한 뒤 엔터·라이브 이벤트주 동반 강세.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "US:TKO": {
+   "reason": "12/22 Morgan Stanley가 2027년 미디어 테마로 IP·라이브 이벤트·스포츠를 제시하며 UFC·WWE 보유 TKO를 수혜주로 지목.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dis-nflx-tko-cmcsa-skyd-stocks-morgan-stanley-lists-ip-power-live-events-streaming-consolidation-as-themes-to-watch-in-2027/cNdh3HaRa45",
+   "basis": "보도"
+  },
+  "US:DIS": {
+   "reason": "12/23 +2%로 4년여 만의 최고가. Goldman($155)·Guggenheim($145)·Needham($160, 2027 탑픽)이 목표가 상향, 연 $30억 비용 절감 계획도 언급.",
+   "src": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dis-stock-surges-to-over-four-year-highs-why-these-three-analysts-have-hiked-price-targets-on-disney/cNdK6eBRa7T",
+   "basis": "보도"
+  },
+  "US:MA": {
+   "reason": "개별 뉴스 미확인 — 추정: Visa가 5거래일 연속 오르는 등 결제 네트워크주 동반 강세의 일부로 추정.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "US:V": {
+   "reason": "12/22 종가 $438.72로 5거래일 연속 상승해 1년 최고가에 근접. AI 기반 커머스 전략·BioCatch 인수 등 사기방지 강화가 배경으로 거론.",
+   "src": "Journal Arta",
+   "url": "https://journalarta.com/en/2026/12/24/visa-climbs-5-2-in-five-sessions-as-ai-commerce-push-meets-a-full-valuation/",
+   "basis": "보도"
+  },
+  "US:TRGP": {
+   "reason": "개별 뉴스 미확인 — 추정: 미드스트림(가스 수송·처리) 업종 강세와 에너지주 반등(미국 정유·에너지 주간 +6.2%) 영향.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "US:TMO": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/18 52주 고가 근처 거래는 확인되나 직접 사유 기사 없음. 헬스케어 대형주로의 방어적 순환매로 추정.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "US:WELL": {
+   "reason": "12/22 종가 $258.65로 2거래일 연속 사상 최고 종가. 새 발표 없이 3분기 실적(시니어하우징 동일점포 NOI +21.0%, 가이던스 상향)이 배경.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/23/forget-nvidia-welltower-the-stock-that-rents-to-grandma-just-closed-at-another-record/",
+   "basis": "보도"
+  },
+  "US:DHI": {
+   "reason": "12/18 52주 신저가 종가 $130.60. 수주 감소, 인센티브 확대에 따른 마진 압박(1분기 GM 가이던스 18~18.5%), 취소율 23%, 높은 모기지 금리.",
+   "src": "Journal Arta",
+   "url": "https://journalarta.com/en/2026/12/19/d-r-hortons-11-dividend-increase-meets-falling-orders-and-a-new-low/",
+   "basis": "보도"
+  },
+  "US:LEN": {
+   "reason": "12/16 4분기 실적 부진(순이익 −97%, 신규수주 −20%, 주택 GM 12.2%)과 1분기 GM 가이던스 11% 이후 주택주 전반 약세가 이어짐.",
+   "src": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
+   "basis": "보도"
+  },
+  "US:NVR": {
+   "reason": "12/23 장중 $4,783.11로 1년 신저가. Zacks가 GM 18.3%(전년 21.1%), 수주 −7%, 모기지 금리 부담을 들어 약세주로 선정.",
+   "src": "Zacks(Finviz)",
+   "url": "https://finviz.com/news/435421/bear-of-the-day-nvr-nvr",
+   "basis": "보도"
+  },
+  "US:GIS": {
+   "reason": "12/17 FY27 2분기 매출 $46.6억(−4.1%)이 예상 하회, 원가 인플레이션으로 연간 이익 가이던스를 하단 쪽으로 제시.",
+   "src": "Finviz",
+   "url": "https://finviz.com/news/434876/general-mills-beats-on-a-tax-aided-quarter-as-margin-pressure-pushes-guidance-toward-the-low-end",
+   "basis": "보도"
+  },
+  "US:NKE": {
+   "reason": "12/17 FY27 2분기 매출 −11%, 중화권 −29%, 순이익 −31%. 12/18 종가 $31.75(−6.65%)로 2013년 8월 이후 최저.",
+   "src": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/20/nike-stock-is-at-a-13-year-low-is-it-a-buying-opportunity/",
+   "basis": "보도"
+  },
+  "JP:7267": {
+   "reason": "12/22 +4.63%(1,933.5엔). 일본은행 인상에도 달러당 161엔을 넘은 엔저가 북미 이익 환산액을 키우고, 미국 GM 강세도 호재.",
+   "src": "Aktiencheck",
+   "url": "https://aktiencheck.de/en/artikel/warum-steigt-honda-aktie-heute-22-dezember-2026",
+   "basis": "보도"
+  },
+  "JP:4543": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/23 닛케이가 816엔 급락한 날에도 +73.5엔으로 상승 기여 1위. 반도체 수출규제 우려를 피한 비AI·방어주 자금 이동으로 추정.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "JP:3697": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/21 기관 보유비율 상승(5.47%→6.56%) 공시 외 개별 재료 미확인. 내수 IT서비스 순환매로 추정.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "JP:9432": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/22~23 미국 수출규제 법안으로 AI·반도체주가 매도되는 동안 통신 등 내수 방어주로 자금 이동.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "JP:9434": {
+   "reason": "개별 뉴스 미확인 — 추정: NTT와 같이 반도체 약세 국면의 통신 방어주 매수.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "JP:6532": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/21 닛케이 +1.58% 상승 기여 상위 5종목. 개별 재료 없이 내수 IT컨설팅 순환매로 추정.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "JP:4901": {
+   "reason": "12/22 미즈호증권이 투자의견 Buy 상향, 목표가 3,200엔→4,500엔(바이오 CDMO 개선). 주가 +201엔(4,213엔).",
+   "src": "다이아몬드 자이(Fisco)",
+   "url": "https://diamond.jp/zai/articles/-/1077297",
+   "basis": "보도"
+  },
+  "JP:6473": {
+   "reason": "개별 뉴스 미확인 — 추정: 11/25 발표한 약 190억엔 자사주 매입·소각(토요타 응모)과 12/22 엔저 속 자동차 부품주 강세 영향.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "JP:9202": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/22 비AI·내수주 순환매(33개 업종 중 23개 상승)와 유가 하락 수혜 흐름의 연장.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "KR:012030": {
+   "reason": "김주원 DB 부회장이 12/21 DB 주식 740만주(3.68%)를 블록딜로 사들여 지분율 16.78%로 김남호 명예회장(16.83%)과 0.05%p 차. 경영권 경쟁 기대에 12/23 외국인·기관 순매수.",
+   "src": "비즈니스워치",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/12/23/0003",
    "basis": "보도"
   },
   "KR:263860": {
-   "reason": "AI 사이버공격 위협·PQC 전환 기대로 11/13~12/14 +116.3% 올라 12/14 신고가. 이후 단기 과열(내년 예상 PER 43배) 우려로 주간 −4.7%.",
+   "reason": "12/17 우리은행·LG CNS 해킹 소식 뒤 보안주 매수세. 12/18 기준 한 달 +68.79%, 3분기 영업이익 +253%. 12/21 장중 +8.63%(7만500원).",
+   "src": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261221_0003917538",
+   "basis": "보도"
+  },
+  "KR:136540": {
+   "reason": "금융권 해킹 이후 보안주 강세 속 12/21 장중 +16.30%(2만9250원), 외국인 5일 연속 순매수. 3분기 영업이익 43.1억원(+25.7%).",
    "src": "뉴스핌",
-   "url": "https://www.newspim.com/news/view/20261214001375",
+   "url": "https://newspim.com/news/view/20261221000373",
    "basis": "보도"
   },
-  "KR:028050": {
-   "reason": "삼성전자 등 그룹 설비투자 확대에 따른 수주 기대. 하나증권 목표가 7.3만→8.1만원 상향, 12/18 오전 +3.8%(7만1000원). 3분기 누적 신규수주 17.1조원.",
-   "src": "글로벌이코노믹",
-   "url": "https://www.g-enews.com/article/Economy/2026/12/20261218094615507944093b5d4e_1",
+  "KR:053800": {
+   "reason": "12/21 장중 39만원을 넘어 사상 최고가, 연저점 대비 약 8배. 해킹 사고·AI 에이전트 보안·PQC 수요에 1~9월 영업이익 +47.3%.",
+   "src": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261221_0003917538",
    "basis": "보도"
   },
-  "KR:437730": {
-   "reason": "북미 휴머노이드 고객사에 관절 액추에이터 '액슬론' 초도 양산 공급, 양산 시점이 4분기로 당겨짐. 10/30~12/15 +105.75%, 기관 785억원 순매수.",
+  "KR:042510": {
+   "reason": "12/21 외국인·기관 동시 순매수에 장중 +6.65%(2만9650원). 금융권 해킹·PQC 수요로 보안주 동반 강세.",
    "src": "뉴스핌",
-   "url": "https://www.newspim.com/news/view/20261216000441",
+   "url": "https://newspim.com/news/view/20261221000491",
    "basis": "보도"
-  },
-  "KR:000700": {
-   "reason": "스틱인베스트먼트가 오너 일가 지분 37.16%를 인수하고 잔여 47.5%를 주당 1만3000원(전일 종가 대비 +106%)에 공개매수한다고 12/14 발표, 이틀 연속 상한가.",
-   "src": "MTN",
-   "url": "https://news.mtn.co.kr/article/2026121410100715683",
-   "basis": "보도"
-  },
-  "KR:003490": {
-   "reason": "[항공] 브렌트유가 넉 달 만의 최저(84.77달러)로 떨어지고 엔저로 일본 여행 수요가 늘며 12/14 장중 33,900원 신고가(+5.75%). 주간으로는 −7.6%로 되밀림.",
-   "src": "머니투데이",
-   "url": "https://www.mt.co.kr/article/2026121411201586235",
-   "basis": "보도"
-  },
-  "KR:089590": {
-   "reason": "[항공] 유가 급락·엔저·연말 성수기 기대로 12/14 +14.40%, 장중 11,650원으로 1년 내 최고가.",
-   "src": "머니투데이",
-   "url": "https://www.mt.co.kr/article/2026121411201586235",
-   "basis": "보도"
-  },
-  "KR:272450": {
-   "reason": "[항공] 유가 급락·엔저 수혜 기대로 12/14 +12.00%, 장중 10,190원 신고가. 주간으로는 −7.7%.",
-   "src": "머니투데이",
-   "url": "https://www.mt.co.kr/article/2026121411201586235",
-   "basis": "보도"
-  },
-  "KR:298690": {
-   "reason": "[항공] 같은 항공주 랠리(유가 급락·엔저)로 12/14 장중 17%대 상승, 이후 12/17 다시 고가권.",
-   "src": "머니투데이",
-   "url": "https://www.mt.co.kr/article/2026121411201586235",
-   "basis": "보도"
-  },
-  "KR:236200": {
-   "reason": "보안 투자 기대가 물리보안으로 번지며 바이오인식 출입통제 업체로 부각, 12/17 +6.80%(6만6000원).",
-   "src": "핀포인트뉴스",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515255",
-   "basis": "보도"
-  },
-  "KR:069510": {
-   "reason": "개별 뉴스 미확인 — 추정: 최대주주 측의 자진상폐 목적 공개매수(주당 2만4000원, 11/11~12/11) 이후 잔여 지분 매입·상폐 절차 기대가 주가를 받친 것으로 보임.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "KR:030190": {
-   "reason": "개별 뉴스 미확인 — 추정: 금융권 해킹·정보유출이 잇따르며 명의보호 서비스 수요 기대, 보안주 강세와 동행한 것으로 보임.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
   },
   "KR:093520": {
-   "reason": "개별 뉴스 미확인 — 추정: 미국 반도체 반등에 따른 국내 반도체주 강세와 자사주 40만주 매입·소각(11/6~2/4)의 수급 효과로 보임.",
+   "reason": "개별 뉴스 미확인 — 추정: AI 서버·HBM 수요 기대 속 반도체 유통주 강세. 12/23 약 +5.8%, 12/24 장중 3만6825원.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
   "KR:029460": {
-   "reason": "개별 뉴스 미확인 — 추정: 12/17~18 미국 반도체 급반등과 삼성전자·SK하이닉스 반등에 따른 반도체 장비·부품 매수세로 보임.",
+   "reason": "개별 뉴스 미확인 — 추정: 반도체 장비주 수급성 급등. 12/18 장중 7만1300원 고가 후 종가 5만6800원으로 밀려 주간 −6.1%.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
-  "KR:192820": {
-   "reason": "NH투자증권이 12/14 목표가를 38.5만→41만원으로 상향. 12/1~10 화장품 수출 4.4억달러(+53%) 등 K뷰티 수출 호조와 4분기 역대 최대 수출 전망이 근거.",
-   "src": "머니투데이(서플 게재)",
-   "url": "https://supple.kr/news/cmxmiaik60haavrxhrvuknhlb",
-   "basis": "보도"
-  },
-  "KR:006120": {
-   "reason": "오너 일가가 12/14~16 11만3551주(75.9억원) 장내 매수, 12/11→12/16 +21.45%. 미국 달튼의 지분 확대(6.46%)와 주주환원 요구도 거론.",
-   "src": "리드경제",
-   "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=12013",
-   "basis": "보도"
-  },
-  "KR:009240": {
-   "reason": "주택거래 부진·소비 침체로 KB증권이 목표가를 3.3만원(HOLD)으로 26.7% 낮춘 뒤 12/16 신저가. 12/18 300억원 자사주 매입 공시로 장중 20%대 급등해 주간 +15.5%.",
-   "src": "아시아경제",
-   "url": "https://core.asiae.co.kr/article/2026121417263635129",
-   "basis": "보도"
-  },
-  "KR:035890": {
-   "reason": "2027년 만기 채무보증 9,896억원(잔액의 53.1%), 3분기 순손실 1,213억원 등 지역주택조합 보증 부담이 부각(12/14 보도). 주가 하락을 직접 다룬 기사는 미확인.",
-   "src": "폴리뉴스",
-   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750717",
-   "basis": "보도"
-  },
-  "KR:009410": {
-   "reason": "공정위가 12/14 대형 건설사 9곳의 서울 정비사업 입찰 담합 현장조사에 나서 건설주 동반 하락, 12/16 장중 −3.95%.",
-   "src": "글로벌이코노믹",
-   "url": "https://www.g-enews.com/article/Economy/2026/12/20261216095711410644093b5d4e_1",
-   "basis": "보도"
-  },
-  "KR:241560": {
-   "reason": "개별 뉴스 미확인 — 추정: 미국 연준 인상·레나 쇼크로 북미 주택·건설 수요 우려가 커지고 굴삭기 수출 둔화(전년비 −11.8%)가 이어진 흐름에 동조한 것으로 보임.",
+  "KR:236200": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/17 금융권 해킹 이후 보안 테마 강세에 출입통제·AI 영상보안 업체로 동반 매수.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
-  "KR:175330": {
-   "reason": "[은행] 외국인 매도·신용리스크 우려·글로벌 은행주 비중 축소로 KRX 은행지수가 1주간 12.2% 급락하며 업종 전체가 신저가권.",
-   "src": "머니투데이",
-   "url": "https://www.mt.co.kr/article/2026121615463643378",
-   "basis": "보도"
+  "KR:089860": {
+   "reason": "개별 뉴스 미확인 — 추정: TPG가 잔여 지분 공개매수(주당 5만9000원, 12/7 결제) 후 완전자회사화·자진 상장폐지를 추진해 잔여주 처리 기대가 반영.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
   },
-  "KR:024110": {
-   "reason": "[은행] 외국인 매도, AI 해킹 우려, 장단기 금리차 축소, 글로벌 금융주 약세로 은행지수 1주 −12.2%. 12/15 하루 −4.32%. 개별 악재는 미확인.",
-   "src": "머니투데이",
-   "url": "https://www.mt.co.kr/article/2026121615463643378",
-   "basis": "보도"
-  },
-  "KR:031210": {
-   "reason": "최대주주 예금보험공사가 12/11 시간외매매로 50만주(0.72%p) 처분해 오버행 부담, 금융주 약세 속 12/15 장중 −3.57%.",
-   "src": "디지털투데이",
-   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722671",
-   "basis": "보도"
-  },
-  "KR:111770": {
-   "reason": "[패션] 고금리와 따뜻한 겨울로 의류 내수주의 4분기 실적 우려, 12/16 −3.00%.",
-   "src": "한국경제",
-   "url": "https://www.hankyung.com/article/202612163635i",
-   "basis": "보도"
-  },
-  "KR:081660": {
-   "reason": "최대주주 피에몬테가 12/15 시간외매매로 23만주를 매각, 같은 날 −4.98%. 의류 소비 부진도 겹침.",
-   "src": "디지털투데이",
-   "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722804",
-   "basis": "보도"
-  },
-  "KR:031430": {
-   "reason": "개별 뉴스 미확인 — 추정: 따뜻한 겨울로 아우터 판매가 부진하고 백화점 매출이 줄어든 패션·백화점 업종 약세에 동조.",
+  "KR:365550": {
+   "reason": "개별 뉴스 미확인 — 추정: 금리 상승에 따른 리츠 밸류에이션 부담. 12/8 자리츠 유상증자 345억원 인수 공시 외 직접 기사 없음.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
   "KR:383220": {
-   "reason": "[패션] 고금리·이상 고온에 따른 의류 내수 부진 우려로 업종 약세, 12/16 −1.30%.",
-   "src": "한국경제",
-   "url": "https://www.hankyung.com/article/202612163635i",
+   "reason": "12/18 이사회에서 테일러메이드 우선매수권을 행사하지 않고 출자금 5537억원 회수를 택함. 3분기 영업이익 1084억원(−15.3%) 부진도 겹침.",
+   "src": "머니투데이방송(MTN)",
+   "url": "https://news.mtn.co.kr/article/2026121814433351155",
    "basis": "보도"
   },
-  "KR:032350": {
-   "reason": "[카지노] 중국의 '크로스보더 도박 방지 조례'(11/30 공포, 내년 1월 시행) 이후 25.7% 급락, 11월 카지노 매출도 26% 감소.",
-   "src": "MTN",
-   "url": "https://news.mtn.co.kr/article/2026120716060049238",
-   "basis": "보도"
-  },
-  "KR:035250": {
-   "reason": "개별 뉴스 미확인 — 추정: 중국 원정도박 규제 이후 카지노 업종 약세와 관광진흥개발기금 부담률 인상 추진이 부담으로 보임.",
+  "KR:081660": {
+   "reason": "개별 뉴스 미확인 — 추정: 3분기 영업이익(1280억원, −3%) 부진 이후 약세 지속, 아쿠쉬네트 의존과 휠라 매출 감소 부담. 12/18 F&F 테일러메이드 이슈와 같은 날 골프·패션주 동반 신저가.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
-  "KR:034230": {
-   "reason": "[카지노] 중국 원정도박 규제 조례 공포 이후 18.4% 하락, 11월 매출 755억원(−6%)으로 중국 VIP 방문·드롭액 감소.",
-   "src": "MTN",
-   "url": "https://news.mtn.co.kr/article/2026120716060049238",
+  "KR:294870": {
+   "reason": "12/20 숙대입구역세권 재개발(공사비 5596억원) 시공사 선정, 올해 도시정비 누적 수주 6조7208억원. 기관 순매수 연속.",
+   "src": "머니투데이",
+   "url": "https://www.mt.co.kr/article/2026122116171593106",
    "basis": "보도"
   },
-  "KR:140860": {
-   "reason": "3분기 실적이 원화 강세·장비 출고 이연으로 컨센서스 대비 매출 −9%, 영업이익 −33%로 부진해 메리츠증권이 적정주가를 28만원으로 낮춤(11월 기사). 이번 주 개별 기사는 미확인.",
-   "src": "매일일보",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2020692",
+  "KR:028050": {
+   "reason": "하나증권이 12/18 계열사 수주 확대(내년 9조원 추정)를 근거로 목표가 7.3만→8.1만원 상향. 12/24 유안타도 연간 수주 19조원 달성 무난으로 평가.",
+   "src": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2662473?trc=view_joinnews",
    "basis": "보도"
   },
-  "KR:069260": {
-   "reason": "개별 뉴스 미확인 — 추정: 질산 등 단일 제품 의존에 따른 수익성 둔화 우려 속 12/15 외국인 대량 매도장에 화학주와 함께 약세.",
+  "KR:009410": {
+   "reason": "개별 뉴스 미확인 — 추정: 12/24 장중 1,181원으로 52주 저점. 같은 날 그룹 공시 위반 16건·과태료 약 6.2억원 보도와 외국인 순매도, 지난주 정비사업 담합 조사 여파가 겹친 것으로 추정.",
+   "src": "",
+   "url": "",
+   "basis": "추정"
+  },
+  "KR:005430": {
+   "reason": "개별 뉴스 미확인 — 추정: 통합 대한항공 출범(12/17)에 따른 지상조업 물량 확대 기대와 외국인 10일 연속 순매수. 12/18 +12.5%, 12/23 +6.4%.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
   "KR:344820": {
-   "reason": "개별 뉴스 미확인 — 추정: 건설 경기 침체와 공정위 담합 조사(12/14)로 건설·건자재 투자심리가 나빠진 흐름에 동조.",
+   "reason": "개별 뉴스 미확인 — 추정: 건설·건자재 업황 부진 속 12/18 장중 2만원 52주 저점, 외국인 순매도.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
-  "KR:003280": {
-   "reason": "개별 뉴스 미확인 — 추정: 케미컬탱커 업황 둔화와 신조선 투자에 따른 재무 부담 우려 속 시장 약세에 동조.",
+  "KR:241560": {
+   "reason": "개별 뉴스 미확인 — 추정: 12월 초 영업이익 눈높이 하향과 북미 건설장비 수요 둔화(굴삭기 수출 전년비 −11.8%)가 배경.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
-  "KR:330590": {
-   "reason": "[리츠] 미 연준 12/9 인상 이후 리츠 일제히 약세(12/10 −2.02%). 2027년 만기 차입 비중 44%로 차환 금리 부담.",
-   "src": "핀포인트뉴스",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513045",
+  "KR:034230": {
+   "reason": "중국 국무원의 크로스보더 도박 방지 조례(11/30 공포, 내년 1월 시행) 이후 카지노주 약세. 11월 카지노 매출 755억원(−6%), 중국인 VIP 드롭액 −29%.",
+   "src": "머니투데이방송(MTN)",
+   "url": "https://news.mtn.co.kr/article/2026120716060049238",
    "basis": "보도"
   },
-  "KR:365550": {
-   "reason": "[리츠] 고금리 장기화에 지수 정기변경에 따른 ETF 편출 매물까지 겹침(12/10 −2.43%).",
-   "src": "한국경제",
-   "url": "https://www.hankyung.com/article/202612102187i",
+  "KR:006120": {
+   "reason": "2028년부터 PBR 0.8배 미만 상장사 최대주주 지분을 순자산으로 평가하는 '주가 누르기 방지법'으로 지주사 부양 압박. SK디스커버리는 지분 시가 대비 예상 상속세 155%인 6곳 중 하나로 거론.",
+   "src": "비즈워치",
+   "url": "https://news.bizwatch.co.kr/article/market/2026/12/21/0002",
    "basis": "보도"
   },
-  "KR:018670": {
-   "reason": "개별 뉴스 미확인 — 추정: 금리 상승기 배당·유틸리티주 매력 저하와 12/15 외국인 대량 매도장에 동조.",
+  "KR:027410": {
+   "reason": "'주가 누르기 방지법' 수혜 지주사로 거론. 투자부동산 장부가가 시총의 40%를 넘어 부동산 매각·배당 확대 유인이 있다는 분석. 12/21 장중 +6.48%.",
+   "src": "비즈워치",
+   "url": "https://news.bizwatch.co.kr/article/market/2026/12/21/0002",
+   "basis": "보도"
+  },
+  "KR:017890": {
+   "reason": "연말 송년 모임에 따른 주류 수요 기대로 12/23 장중 +6.44%(1만7180원), 외국인 5일 연속 순매수.",
+   "src": "핀포인트뉴스(알파스퀘어 경유)",
+   "url": "https://alphasquare.co.kr/home/stock-summary?code=017890",
+   "basis": "보도"
+  },
+  "KR:072710": {
+   "reason": "'주가 누르기 방지법' 이후 저평가 지주사 동반 강세. 승계 지분이 커 증여 부담이 큰 6곳 중 하나로 거론(예상 상속세 지분 시가 대비 155%).",
+   "src": "비즈워치",
+   "url": "https://news.bizwatch.co.kr/article/market/2026/12/21/0002",
+   "basis": "보도"
+  },
+  "KR:290650": {
+   "reason": "개별 뉴스 미확인 — 추정: 연말 의료기기 업종 차익실현 매물. 12/24 종가 1만7740원(−2.37%), 고점 대비 −70%로 ECM 경쟁 심화 우려가 이어진 것으로 추정.",
    "src": "",
    "url": "",
    "basis": "추정"
   },
-  "US:GOOGL": {
-   "reason": "[AI주 매도·반등] 12/15 52주 종가 신저가 목록($258.92, −1.6%). 16일 FTC와 10억달러 벌금 합의, 17일 AI주 랠리로 약 5% 올라 주간은 상승.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/financials-lead-52-week-closing-lows-wells-fargo-citigroup-american-express-2026-12-15",
+  "KR:340450": {
+   "reason": "12/21 유전체주 동반 급등 속 상한가(+29.96%). 비대면 진료 상시 제도화(12/24)와 G-NIPT 일본 허가 임박 보고서가 배경. 12/22 +4.10%로 신고가.",
+   "src": "알파스퀘어(시황)",
+   "url": "https://alphasquare.co.kr/home/insight/posts/cc88c939-906b-4016-8cc6-7e6d2120037c",
    "basis": "보도"
   },
-  "US:GOOG": {
-   "reason": "[AI주 매도·반등] GOOGL과 같은 흐름. 12/14 S&P500 신저가 15종목에 포함, 17일 AI주 급반등으로 주간 +5%대.",
-   "src": "Trefis",
-   "url": "https://www.trefis.com/stock/spy/articles/634842/15-sp-500-stocks-hit-52-week-lows-on-monday/2026-12-15",
-   "basis": "보도"
-  },
-  "US:AXP": {
-   "reason": "[카드주 약세] 12/15 −3.5%로 신저가. 추가 금리인상 우려, 수익률곡선 평탄화, 연체·상각률 정상화가 배경.",
-   "src": "Kalkine",
-   "url": "https://kalkine.com.au/news/financial/why-did-capital-one-nysecof-and-card-peers-retreat-25-on-december-15",
-   "basis": "보도"
-  },
-  "US:AWK": {
-   "reason": "2026년 EPS 가이던스를 약 $6.10으로 상향하고 합병의 주(州) 승인이 이어지며 52주 신고가($159.68). UBS는 밸류에이션 부담으로 Neutral 하향.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/company-news/american-water-works-stock-hits-52week-high-at-15968-usd-93CH-5082252",
-   "basis": "보도"
-  },
-  "US:APTV": {
-   "reason": "골드만삭스가 목표가를 $54→$47로 낮춘 뒤 장중 $35.10까지 밀려 신저가.",
-   "src": "DefenseWorld",
-   "url": "https://www.defenseworld.net/2026/12/18/aptiv-nyseaptv-reaches-new-12-month-low-following-analyst-downgrade.html",
-   "basis": "보도"
-  },
-  "US:ANET": {
-   "reason": "[AI 네트워크] 12/14 JP모건 포커스 리스트 편입(목표가 $270)으로 약 4% 상승, 16~17일 AI주 반등, 18일 $226.20 종가 신고가.",
-   "src": "Trefis",
-   "url": "https://www.trefis.com/stock/anet/articles/635921/why-did-arista-stock-jump/2026-12-17",
-   "basis": "보도"
-  },
-  "US:BKR": {
-   "reason": "[유가 급락] WTI가 10월 말 $107.56에서 12/15 $77.73으로 약 25% 하락해 유전서비스주 약세. Chart 인수로 늘어난 부채도 부담.",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/17/slb-halliburton-and-baker-hughes-face-the-same-oil-cycle-but-have-different-dividend-risks/",
-   "basis": "보도"
-  },
-  "US:BAC": {
-   "reason": "[은행주 베어마켓] KBE·KRE가 사상 최장 12거래일 연속 하락해 고점 대비 −20% 이상. 연준 12/9 인상·추가 인상 전망 속 2·10년 금리차 약 0.18%p로 축소.",
-   "src": "StockAnalysis(CNBC 인용)",
-   "url": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/",
-   "basis": "보도"
-  },
-  "US:BA": {
-   "reason": "12/14 777X 엔진 실 보완책 검증 실패로 −5.44%, 15일 '중국 250대 주문' 발언에도 확인 내용이 없어 장중 $149.62 신저가.",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/16/trump-says-china-ordered-250-boeing-jets-boeing-stock-hit-a-52-week-low-anyway/",
-   "basis": "보도"
-  },
-  "US:COF": {
-   "reason": "[카드주 약세] 12/15 −2.5%. 회사 고유 뉴스는 없고 금리인상 우려·마진 압박·연체 우려가 업종 전반을 누름.",
-   "src": "Kalkine",
-   "url": "https://kalkine.com.au/news/financial/why-did-capital-one-nysecof-and-card-peers-retreat-25-on-december-15",
-   "basis": "보도"
-  },
-  "US:CARR": {
-   "reason": "BofA가 Underperform으로 두 단계 하향(목표가 $88→$50). 아시아 OEM 경쟁·마진 개선 제한·데이터센터 리스크가 이유, 신저가 $49.73.",
-   "src": "Investing.com",
-   "url": "https://www.investing.com/news/company-news/carrier-global-stock-hits-52week-low-at-4973-93CH-5087888",
-   "basis": "보도"
-  },
-  "US:CDW": {
-   "reason": "[AI·네트워크 랠리] 12/18 $186.10(+3.2%) 종가 신고가, 같은 날 시스코·아리스타·팔로알토도 신고가. 개별 사유는 기사에 없음.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/cisco-52-week-closing-high-technology-leads-highs-2026-12-18",
-   "basis": "보도"
-  },
-  "US:CI": {
-   "reason": "개별 뉴스 미확인 — 추정: 12/11 2026년 EPS 가이던스를 상향 없이 재확인한 데다 15일 시장 급락에 동반 하락.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "US:CSCO": {
-   "reason": "[AI 네트워크] 12/18 +4.6%($130.97)로 6월 이후 첫 52주 종가 신고가. 11월 실적 매출 +24%·연간 가이던스 상향·하이퍼스케일러 AI 매출 기대.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/cisco-52-week-closing-high-technology-leads-highs-2026-12-18",
-   "basis": "보도"
-  },
-  "US:CFG": {
-   "reason": "[은행주 베어마켓] KRE 12거래일 연속 하락·베어마켓 진입, 금리차 축소와 추가 인상 전망이 지역은행 마진 우려를 키움.",
-   "src": "StockAnalysis(CNBC 인용)",
-   "url": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/",
-   "basis": "보도"
-  },
-  "US:COIN": {
-   "reason": "12/15 장중 $88.85 신저가(−4.7%), 16일 비트코인이 일시 $43,000 아래로 밀리며 −4.1% 추가 하락.",
-   "src": "ADN(AP)",
-   "url": "https://adn.com/business-economy/2026/12/16/wall-street-wobbles-in-mixed-trading-a-day-after-the-dow-lost-all-of-its-gain-for-2026",
-   "basis": "보도"
-  },
-  "US:DRI": {
-   "reason": "회계 2분기 매출 32.9억달러(+6.0%), 연간 이익 가이던스 하단 상향으로 12/18 +6.0%($245.37) 신고가.",
-   "src": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
-   "basis": "보도"
-  },
-  "US:DECK": {
-   "reason": "12/10 버켄스탁이 미국 수요 정체를 들어 성장 둔화를 전망하자 신발주 동반 급락, 15일 −4%로 신저가($72.88) 재경신.",
-   "src": "Finexus",
-   "url": "https://api.finexus.net/api/news/earnings/135880/html",
-   "basis": "보도"
-  },
-  "US:DHI": {
-   "reason": "[주택건설] 레나 4분기 쇼크(순이익 −97%, 신규수주 −20%)에 동조. 주택건설 심리지수 2012년 4월 이후 최저, 10년물 약 4.97%.",
-   "src": "Kalkine",
-   "url": "https://kalkine.com/news/real-estate/why-dr-horton-nysedhi-is-on-watch-after-sliding-in-sympathy-with-lennar",
-   "basis": "보도"
-  },
-  "US:EQT": {
-   "reason": "[천연가스 약세] 12/15 온화한 겨울 예보로 헨리허브 선물 −3.29%($3.81), EQT −4.77% 신저가.",
-   "src": "Finexus",
-   "url": "https://api.finexus.net/api/news/earnings/138372/html",
-   "basis": "보도"
-  },
-  "US:EXE": {
-   "reason": "[천연가스 약세] 12/15 온화한 날씨 예보로 헨리허브 $3.81, 가스 생산주 전반 약세. EXE 개별 기사는 미확인.",
-   "src": "Finexus",
-   "url": "https://api.finexus.net/api/news/earnings/138372/html",
-   "basis": "보도"
-  },
-  "US:FIS": {
-   "reason": "AI 네이티브 경쟁사 위협과 은행 IT 지출 둔화 우려로 코어뱅킹 SW주 압박, 고점 대비 약 −64%. 이번 주 개별 뉴스는 미확인.",
-   "src": "Kalkine",
-   "url": "https://kalkine.com/news/technology/why-did-fidelity-national-information-services-nysefis-dip-near-52-week-lows",
-   "basis": "보도"
-  },
-  "US:FSLR": {
-   "reason": "개별 뉴스 미확인 — 추정: 12/15 −3.6%(1개월 −19.4%). 고금리에 따른 유틸리티급 태양광 프로젝트 자금조달 부담으로 보임.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "US:GIS": {
-   "reason": "12/17 실적에서 매출 −4%로 예상 하회, 연간 EPS는 가이던스 하단 가능성·4분기 원가 인플레 약 6% 경고.",
-   "src": "Benzinga",
-   "url": "https://www.benzinga.com/markets/earnings/26/12/64253508/cheerios-maker-general-mills-warns-of-mounting-cost-pressure",
-   "basis": "보도"
-  },
-  "US:GS": {
-   "reason": "[은행주 베어마켓] 대형은행 10곳 모두 고점 대비 −20% 이상, 12/15 종가 신저가($773.76). 16일 2.5% 반등.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/financials-lead-52-week-closing-lows-wells-fargo-citigroup-american-express-2026-12-15",
-   "basis": "보도"
-  },
-  "US:HAL": {
-   "reason": "[유가 급락] 10월 이후 유가 약 −25%, 가격 압박·활동 둔화로 현금흐름 악화. 3분기 영업이익 −16.58%.",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/17/slb-halliburton-and-baker-hughes-face-the-same-oil-cycle-but-have-different-dividend-risks/",
-   "basis": "보도"
-  },
-  "US:HRL": {
-   "reason": "12/3 FY2027 EPS 가이던스($1.32~1.42)가 컨센서스를 밑돌아 약 12% 폭락한 뒤 약세 지속. 이번 주 개별 뉴스는 미확인.",
-   "src": "The Motley Fool",
-   "url": "https://fool.com/investing/2026/12/03/why-hormel-stock-tanked-by-almost-12-today",
-   "basis": "보도"
-  },
-  "US:HBAN": {
-   "reason": "[은행주 베어마켓] 지역은행 ETF 12거래일 연속 하락·베어마켓 진입, 금리차 축소와 추가 인상 전망.",
-   "src": "StockAnalysis(CNBC 인용)",
-   "url": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/",
-   "basis": "보도"
-  },
-  "US:KEY": {
-   "reason": "[은행주 베어마켓] 12/14 S&P500 신저가 15종목 중 9개가 금융주, KEY 포함. 금리차 축소·인상 우려.",
-   "src": "Trefis",
-   "url": "https://www.trefis.com/stock/spy/articles/634842/15-sp-500-stocks-hit-52-week-lows-on-monday/2026-12-15",
-   "basis": "보도"
-  },
-  "US:LVS": {
-   "reason": "모건스탠리(목표가 $49→$37)·씨티($60→$45.40) 하향, 마카오 GGR 11월 −11%·12월 중순까지 −7%로 17일 −6.09%.",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/17/las-vegas-sands-stock-sinks-to-its-lowest-since-april-2025-after-a-citi-cut/",
-   "basis": "보도"
-  },
-  "US:LEN": {
-   "reason": "12/16 4분기 조정 EPS $0.79(예상 $1.43), 순이익 −97%, 신규수주 −20%, 총이익률 12.2%. 1분기 마진 가이던스 약 11%로 급락.",
-   "src": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
-   "basis": "보도"
-  },
-  "US:LULU": {
-   "reason": "북미 동일매장매출 −13%, 4분기 매출 가이던스 −14~17%, 2027년 상반기 신발 사업 철수 등 '리셋'을 예고해 신저가권.",
-   "src": "Finexus",
-   "url": "https://api.finexus.net/api/news/earnings/138306/html",
-   "basis": "보도"
-  },
-  "US:MTB": {
-   "reason": "[은행주 베어마켓] 12/14 신저가 목록 포함, 지역은행 ETF 12거래일 연속 하락·금리차 축소.",
-   "src": "StockAnalysis(CNBC 인용)",
-   "url": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/",
-   "basis": "보도"
-  },
-  "US:MRNA": {
-   "reason": "12/17 머크와 개발한 개인맞춤 mRNA 암백신이 방광암 2상 중간분석에서 무병생존 기준 충족, 장중 최대 +27.9%로 신고가.",
-   "src": "The Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/",
-   "basis": "보도"
-  },
-  "US:NKE": {
-   "reason": "회계 2분기 매출 −11%(110.2억달러)·EPS $0.37로 예상 하회, 중화권 −29%. 12/18 −6.6%($31.75) 신저가.",
-   "src": "The Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/",
-   "basis": "보도"
-  },
-  "US:NVDA": {
-   "reason": "12/15 수출통제 조사 속 일부 AI칩 중국 출하 중단으로 사상 최고가 대비 −50.2%. 16일 +3.4%, 17일 +11.8%로 반등.",
-   "src": "News Tribune(AP)",
-   "url": "https://www.newstribune.com/news/2026/dec/16/oracle-jumps-but-us-stocks-close-down-as-energy/",
-   "basis": "보도"
-  },
-  "US:NVR": {
-   "reason": "[주택건설] 레나 쇼크(신규수주 −20%, 2027년 인도 약 7만채로 축소)와 주택건설 심리 2012년 이후 최저. NVR 개별 뉴스는 미확인.",
-   "src": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
-   "basis": "보도"
-  },
-  "US:PANW": {
-   "reason": "[사이버보안] 12/18 BofA가 사이버보안 10종목을 Buy로 커버리지 재개(목표가 $560), 웰스파고도 목표가 상향 → 장중 +7% 이상, 신고가.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html",
-   "basis": "보도"
-  },
-  "US:PNC": {
-   "reason": "[은행주 베어마켓] 12/15 종가 신저가 목록 포함, 10·2년 금리차가 12월 초 22bp→14bp로 축소.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/financials-lead-52-week-closing-lows-wells-fargo-citigroup-american-express-2026-12-15",
-   "basis": "보도"
-  },
-  "US:RF": {
-   "reason": "[은행주 베어마켓] 지역은행 ETF 12거래일 연속 하락, 금리차 축소·추가 인상 전망에 순이자이익 우려.",
-   "src": "StockAnalysis(CNBC 인용)",
-   "url": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/",
-   "basis": "보도"
-  },
-  "US:NOW": {
-   "reason": "[소프트웨어 약세] 12/10~11 이틀간 −4.8%·−5.5%로 12개월 최저(연초 대비 −48%). SW 전반 매도와 성장 둔화, 17일 AI 랠리로 주간은 반등.",
-   "src": "Trefis",
-   "url": "https://www.trefis.com/stock/now/articles/634666/what-just-happened-to-now-stock/2026-12-14",
-   "basis": "보도"
-  },
-  "US:SYF": {
-   "reason": "[카드주 약세] 12/15 금리인상 우려·연체 정상화 우려로 카드사 전반 하락. 개별 기사는 미확인.",
-   "src": "Kalkine",
-   "url": "https://kalkine.com.au/news/financial/why-did-capital-one-nysecof-and-card-peers-retreat-25-on-december-15",
-   "basis": "보도"
-  },
-  "US:TFC": {
-   "reason": "[은행주 베어마켓] 12/14 신저가 목록 포함, 은행 ETF 12일 연속 하락·금리차 축소.",
-   "src": "Trefis",
-   "url": "https://www.trefis.com/stock/spy/articles/634842/15-sp-500-stocks-hit-52-week-lows-on-monday/2026-12-15",
-   "basis": "보도"
-  },
-  "US:USB": {
-   "reason": "[은행주 베어마켓] 12/15 종가 신저가 목록 포함, 은행지수 베어마켓·금리차 축소.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/financials-lead-52-week-closing-lows-wells-fargo-citigroup-american-express-2026-12-15",
-   "basis": "보도"
-  },
-  "US:UBER": {
-   "reason": "웰스파고가 Equal Weight로 하향(목표가 $87→$64), 로보택시 점유율 확대를 경고 → 15일 −4.35%, 2024년 1월 이후 최저 종가.",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/16/uber-stock-is-down-42-from-its-record-is-it-time-to-buy-the-dip/",
-   "basis": "보도"
-  },
-  "US:DIS": {
-   "reason": "12/15 BofA가 목표가를 $135→월가 최고 $195로 올리고 US 1 List에 편입, 장중 2022년 4월 이후 최고가.",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/",
-   "basis": "보도"
-  },
-  "US:WFC": {
-   "reason": "[은행주 베어마켓] 12/15 종가 신저가($73.23), 은행지수 베어마켓 진입과 투자의견 하향 보도.",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/financials-lead-52-week-closing-lows-wells-fargo-citigroup-american-express-2026-12-15",
-   "basis": "보도"
-  },
-  "US:WELL": {
-   "reason": "개별 뉴스 미확인 — 추정: 시니어주택 수요 견조로 리츠 중 차별적 강세(12/15 $259.95 신고가).",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "US:YUM": {
-   "reason": "개별 뉴스 미확인 — 추정: 피자헛 매각 뒤 타코벨·KFC 중심 재편과 경기방어 외식주 선호.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "JP:7211": {
-   "reason": "10월 세계 생산 −17.9%로 8개사 중 최하위, 주력 태국 거점은 홍수로 가동 중단. 이번 주 직접 사유 기사는 미확인.",
-   "src": "MONOist",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news018_3.html",
-   "basis": "보도"
-  },
-  "JP:7261": {
-   "reason": "개별 뉴스 미확인 — 추정: 태국 홍수에 따른 생산 차질, 미국 관세 부담, 일본은행 인상 속 자동차주 약세.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "JP:9602": {
-   "reason": "개별 뉴스 미확인 — 추정: 11월 개봉 고질라 신작의 흥행 호조 기대가 이어진 것으로 보임.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "JP:2269": {
-   "reason": "개별 뉴스 미확인 — 추정: 11월 미국 제약사 출자 합의 이후 약 8년 만의 고가권, 레이팅 상향 기대.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "JP:8267": {
-   "reason": "GMS·슈퍼마켓 부문이 상반기 128억엔 영업적자, 인플레에 따른 소비 위축과 금리 상승에 따른 금융사업 부담. 이번 주 개별 뉴스는 미확인(일본은행 인상 연관 추정).",
-   "src": "현대비즈니스",
-   "url": "https://gendai.media/articles/-/172080",
-   "basis": "보도"
-  },
-  "JP:4901": {
-   "reason": "개별 뉴스 미확인 — 추정: 반도체 소재·바이오 CDMO 호조로 최고 실적이 이어지는 가운데 미국 반도체 반등에 소재주로 매수.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "JP:5019": {
-   "reason": "[유가 하락] 12/9 미즈호증권 목표가 하향(1,500→1,450엔), 이후 WTI 4개월 저점으로 하락 지속.",
-   "src": "aktiencheck",
-   "url": "https://aktiencheck.de/artikel/idemitsu-kosan-aktie-nikkei-225-verlierer-10-dezember",
-   "basis": "보도"
-  },
-  "JP:1808": {
-   "reason": "개별 뉴스 미확인 — 추정: 12/18 일본은행 1.5% 인상으로 주택담보대출 금리 상승 우려, 맨션·건설주 약세.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "JP:1928": {
-   "reason": "12/10 3분기 누적 영업이익 +19%로 최고치지만 통기 계획 유지·미국 주택을 리스크로 언급. 이후 시장 급락과 18일 일본은행 인상이 부담.",
-   "src": "tagu-blog(개인 블로그)",
-   "url": "https://kabu.tagu-blog.com/sekisui-house-1928-q3-dividend-145-2026-12/",
-   "basis": "보도"
-  },
-  "JP:9064": {
-   "reason": "개별 뉴스 미확인 — 추정: 국내 증권사 목표가 상향과 운임 인상 효과 기대로 연중 고가권 유지.",
-   "src": "",
-   "url": "",
-   "basis": "추정"
-  },
-  "JP:9201": {
-   "reason": "[유가 하락] WTI 약 4개월 저점(약 $77)으로 연료비 부담 완화 기대에 12/14 연초 이후 최고가.",
-   "src": "Money Forward",
-   "url": "https://media.moneyforward.com/articles/11177",
-   "basis": "보도"
-  },
-  "JP:9202": {
-   "reason": "[유가 하락] 원유 가격 하락에 따른 연료비 개선 기대로 JAL과 함께 12/14 연초 이후 최고가.",
-   "src": "Money Forward",
-   "url": "https://media.moneyforward.com/articles/11177",
+  "KR:278280": {
+   "reason": "3분기 영업손실 125억원으로 4개 분기 연속 적자, 키움증권이 흑자전환 시점을 내년 하반기로 미룸(4분기 영업손실 68억원 전망).",
+   "src": "머니투데이방송(MTN)",
+   "url": "https://news.mtn.co.kr/article/2026122116065271830",
    "basis": "보도"
   }
  },
@@ -935,14 +665,14 @@
  },
  "movers_line": "전일(12/24·25) 강세: 美 GNRC(DOE 전력망 규제 온건)·COIN(비트코인 반등); 日 노무라총연·SHIFT(내수 IT 순환매 추정); 韓 현대오토에버(CES 로봇·자율주행)·미래에셋벤처(스페이스X). 약세: 美 TER·MRVL(수출통제 법안 서명 예고); 日 미네베아·KOKUSAI(수출통제 우려 반도체 매도); 韓 루닛(경영진 312억 매도)·LS에코(휴전 연장 되돌림).",
  "lead_note": [
-  "[사실] 반도체는 주가 전년비가 2026년 5월(장비·부품 4~6월)에 정점을 찍었지만 메모리 수출 전년비는 11월 +295%로 아직 정점이 확인되지 않았다. 주가를 2~3개월(장비·부품 3~5개월) 앞당길 때 상관이 가장 높아(한국 r 0.93, 미국 0.87, 장비 0.93~0.96, 22개월), 주가가 이미 7개월째 수출보다 먼저 꺾여 있는 상태다.",
-  "[사실] 2차전지는 주가 정점(2026년 4월)이 수출 정점(5월)보다 1개월 빨랐고 최적 시차 2개월(r 0.89)이다. 기계는 굴삭기 수출이 2025년 11월에 먼저 꺾였고(현재 −11.8%) 한국 주가는 1개월 뒤따르는 동행 둔화(r 0.91)라, 이번 주 두산밥캣 신저가는 수출 방향과 같다. 화장품은 수출(+43.9%)과 주가가 같이 오르는 동행 개선이며 코스맥스 신고가가 이와 맞지만 한국 상관 0.58·시차 6개월(경계)이라 약한 관계다.",
-  "[사실] 전력기기·전선(r 0.40~0.48, 시차 6개월 경계)과 자동차(r 0.57 이하, 시차 −6개월 경계)는 수출과의 관계가 약해 선행 판단에 쓰기 어렵다. 표본은 17~23개월이고 수출은 월 1회 발표라 시차 추정은 ±1개월 정도 흔들릴 수 있다.",
-  "[판단] 이번 주 신저가가 몰린 금융·주택·리츠·소비와 신고가가 몰린 보안·항공은 우리가 추적하는 수출 지표와 관계없는 금리·유가·국내 테마 요인이다. 수출과 맞물린 섹터 중에서는 기계(두산밥캣)만 수출 둔화와 같은 방향으로 신저가가 나왔고, 반도체는 '주가가 먼저 꺾이고 수출은 아직 좋음' 국면에서 반등 시도 중이라 수출 정점 확인(2~3개월 시차 기준 2027년 1분기 전후)이 다음 관건이다."
+  "[사실] 반도체는 주가 전년비가 2026년 5월(장비·부품 4~6월)에 정점을 찍었고 메모리 수출 전년비는 11월 +295.2%로 아직 정점이 확인되지 않았다. 주가를 2~3개월(장비 3~5개월) 앞당길 때 상관이 가장 높아(한국 r 0.93, 미국 0.87, 일본 0.89, 장비 0.93~0.96, 22개월) 주가가 수출보다 약 7개월째 먼저 꺾여 있는 상태다.",
+  "[사실] 2차전지는 주가 정점(2026년 4월)이 수출 정점(5월)보다 1개월 빨랐고 최적 시차 2개월(r 0.89)이며, 수출은 11월 +9.1%로 아직 플러스지만 주가는 고점 대비 −45.2%다. 기계는 굴삭기 수출이 2025년 11월에 먼저 꺾였고(11월 −11.8%) 한국 주가가 1개월 뒤따르는 동행 둔화(r 0.91)다. 화학은 한국 주가가 수출물량보다 1개월 늦게 움직인다(r 0.76).",
+  "[사실] 화장품(한국 r 0.57, 시차 6개월 경계)·전력기기·전선(r 0.41~0.48, 시차 6개월 경계)·자동차(시차 −6개월 경계)는 관계가 약해 선행 판단에 쓰기 어렵다. 표본은 17~23개월이고 수출은 월 1회 발표라 시차 추정은 ±1개월 흔들릴 수 있다.",
+  "[판단] 이번 주 신고가·신저가 대부분(보안·지주사·미국 주택·소비)은 우리가 추적하는 수출 지표와 관계없는 국내 제도·실적·금리 요인이다. 수출과 연결된 섹터 중에서는 두산밥캣 신저가가 굴삭기 수출 둔화와 같은 방향이고, 천보 신저가는 '주가 먼저 꺾임 — 수출은 아직 플러스'인 2차전지 국면과 맞아, 2개월 시차로 보면 2027년 초 배터리 수출 둔화 가능성을 주가가 먼저 반영 중이다. 반도체는 수출 +295%에도 수출규제 법안으로 한국 장비 1주 −5.4%로 주가 선행 하락이 이어져, 2~3개월 시차상 2027년 1분기 수출 정점 확인이 관건이다."
  ],
  "couple_note": [
-  "[사실] 반도체·장비·IT하드웨어·전력기기는 미국과 주간 수익률 상관 0.52~0.67(13주 0.75~0.95), 일본과 0.53~0.68로 같이 움직였고, 이번 주도 12/17 미국 AI 반도체 급반등을 한·일이 그대로 따라갔다.",
-  "[사실] 한국만 따로 간 섹터는 소프트웨어·인터넷(한국 4주 +41.5%, 미국 +7.0%, 일본 +9.0%, 미국 상관 0.34)과 운송·물류(한국 13주 +22.9%, 미국 −1.8%·일본 −0.4%, 상관 0.04)다. 금융은 통계상 디커플링(미국 상관 0.08)이지만 이번 주는 한·미 은행주가 같은 방향으로 신저가였다.",
-  "[판단] 한국 보안주는 국내 해킹 사고·PQC 테마·앤트로픽 CVP 통과 같은 국내 재료로 미국 사이버보안(12/18 BofA 재개)보다 훨씬 먼저·크게 올라 과열 성격이 강하고, 항공은 유가 하락 수혜는 일본과 같지만 엔저에 따른 일본 여행 수요가 더해져 한국만 13주 내내 강했다."
+  "[사실] 반도체·장비·IT하드웨어·전력기기는 13주 상관이 미국 0.71~0.91, 일본 0.86~0.96으로 같이 움직였고, 이번 주도 12/23 미 반도체 수출규제 법안에 미국 장비(1주 −9.7%)·한국 장비(−5.4%)가 함께 빠졌다.",
+  "[사실] 한국만 따로 간 섹터는 소프트웨어·인터넷(한국 13주 +39.6%, 미국 +2.6%, 일본 +19.6%, 미국 상관 0.34)과 운송·물류(한국 +22.7%, 미국 +3.6%, 일본 +6.9%, 상관 0.04)이고, 반대로 미디어·엔터는 미국 +18.0%·일본 +22.9%인데 한국은 +4.8%(미국 상관 0.20)로 한국만 뒤처졌다.",
+  "[판단] 한국 보안주는 국내 금융권 해킹이라는 자체 재료라 애널리스트 상향 위주의 미국 보안 랠리보다 폭이 훨씬 크고, 이번 주 한국 지주사 신고가도 '주가 누르기 방지법'이라는 국내 제도 요인이라 미·일과 무관한 디커플링이다."
  ]
 }
