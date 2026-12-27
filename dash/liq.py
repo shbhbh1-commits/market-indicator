@@ -150,18 +150,30 @@ def naver_deposit():
     """네이버페이 증권 증시자금동향(키 없음): 고객예탁금·신용잔고, 억원 → 백만원.
     2026-12 finance.naver.com/sise/sise_deposit 이 stock.naver.com(Next.js)로 옮겨져 표가 브라우저에서 채워진다 → JSON API 사용."""
     rows, diag = [], ''
-    for base in ('https://stock.naver.com', 'https://m.stock.naver.com/front-api'):
-        try:
-            r = requests.get(f'{base}/api/domestic/market/trendDeposit' if 'front-api' not in base else f'{base}/domestic/market/trendDeposit',
-                             params={'startIdx': 0, 'pageSize': 300}, headers={**UA, 'Referer': 'https://stock.naver.com/market/stock/kr/deposit'}, timeout=30)
-            diag += f'{base} HTTP {r.status_code} {r.text[:100]} / '
-            j = r.json()
-        except Exception as e: diag += f'{base} {str(e)[:80]} / '; continue
-        if isinstance(j, dict):
-            j = next((v for v in j.values() if isinstance(v, list)), j.get('result') or [])
-            if isinstance(j, dict): j = next((v for v in j.values() if isinstance(v, list)), [])
-        rows = [(str(x.get('bizdate', '')), x.get('customerDeposit'), x.get('creditLoan')) for x in j if isinstance(x, dict)]
-        if rows: break
+    H = {**UA, 'Referer': 'https://stock.naver.com/market/stock/kr/deposit'}
+    def get(idx, size):
+        r = requests.get('https://stock.naver.com/api/domestic/market/trendDeposit', params={'startIdx': idx, 'pageSize': size}, headers=H, timeout=30)
+        if r.status_code != 200: raise RuntimeError(f'HTTP {r.status_code} {r.text[:120]}')
+        j = r.json()
+        for _ in range(2):
+            if isinstance(j, dict): j = next((v for v in j.values() if isinstance(v, (list, dict))), [])
+        return [(str(x.get('bizdate', '')), x.get('customerDeposit'), x.get('creditLoan')) for x in (j if isinstance(j, list) else []) if isinstance(x, dict)]
+    for size in (100, 50, 20, 10):
+        try: first = get(0, size)
+        except Exception as e: diag += f'size {size}: {str(e)[:150]} / '; continue
+        rows = list(first); seen = {x[0] for x in rows}; idx = 0
+        # startIdx 가 페이지 번호인지 행 위치인지 확인되지 않아 둘 다 대비: 새 날짜가 안 나오면 멈춘다
+        while len(seen) < 260 and idx < 40:
+            idx += 1
+            try: nxt = get(idx, size)
+            except Exception: break
+            new = [x for x in nxt if x[0] not in seen]
+            if not new:
+                try: nxt = get(len(seen), size); new = [x for x in nxt if x[0] not in seen]
+                except Exception: new = []
+                if not new: break
+            rows += new; seen |= {x[0] for x in new}
+        break
     if not rows: raise RuntimeError(f'네이버 증시자금동향 파싱 실패 ({diag[:300]})')
     df = pd.DataFrame(rows, columns=['d', 'dep', 'cr'])
     df['date'] = pd.to_datetime(df.d.str.replace(r'\D', '', regex=True), format='%Y%m%d', errors='coerce')
