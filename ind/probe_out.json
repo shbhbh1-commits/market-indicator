@@ -1,1 +1,136 @@
-{"note":"cleared"}
+{
+ "naver_deposit": {
+  "status": 200,
+  "final": "https://stock.naver.com/market/stock/kr/deposit",
+  "hist": [
+   302
+  ],
+  "len": 102772,
+  "head": "<!DOCTYPE html><html lang=\"ko\" class=\"\" data-theme=\"light\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta name=\"viewport\" content=\"width=1366, initial-scale=1.0, user-scalable=yes\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/14dmm4c2osiaq.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0tm643ohwhphg.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3qb49yeawsrcw.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/34-9vipv5lew5.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3_27rmojjo1w4.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0c--1yaozf19g.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0pidu4_ljqm-j.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/14qp5zfkmehca.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-p",
+  "apis": [
+   "https://fin.land.naver.com/home",
+   "https://help.pay.naver.com/faq/alias/finance.help",
+   "https://help.pay.naver.com/faq/alias/finance_form.help",
+   "https://help.pay.naver.com/faq/content.help",
+   "https://help.pay.naver.com/mail/form.help",
+   "https://home.pay.naver.com/pc",
+   "https://pay.naver.com/member/terms-policy",
+   "https://pay.naver.com/member/terms-policy/privacy",
+   "https://pay.naver.com/pc/history",
+   "https://point.pay.naver.com/pc/main",
+   "https://stock.naver.com/market/stock/kr/deposit",
+   "https://www.naver.com/more.html"
+  ],
+  "paths": [],
+  "kw": [
+   "idth:120px\"><div class=\"MPSc8G_thead-cell-inner\" style=\"width:120px\">날짜</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">고객예탁금 금액</div></th><th scope=\"col\" class=\"MPSc8G_align-right MPSc8G_has-divider\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">신용잔고 금액</div></th><",
+   "yle=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">신용잔고 금액</div></th><th scope=\"col\" class=\"MPSc8G_align-right MPSc8G_has-divider\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">주식형펀드 금액</div></th"
+  ]
+ },
+ "naver_deposit_euc": {
+  "status": 200,
+  "final": "https://stock.naver.com/market/stock/kr/deposit",
+  "hist": [
+   302
+  ],
+  "len": 102772,
+  "head": "<!DOCTYPE html><html lang=\"ko\" class=\"\" data-theme=\"light\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta name=\"viewport\" content=\"width=1366, initial-scale=1.0, user-scalable=yes\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/14dmm4c2osiaq.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0tm643ohwhphg.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3qb49yeawsrcw.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/34-9vipv5lew5.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3_27rmojjo1w4.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0c--1yaozf19g.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0pidu4_ljqm-j.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/14qp5zfkmehca.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-p",
+  "apis": [
+   "https://fin.land.naver.com/home",
+   "https://help.pay.naver.com/faq/alias/finance.help",
+   "https://help.pay.naver.com/faq/alias/finance_form.help",
+   "https://help.pay.naver.com/faq/content.help",
+   "https://help.pay.naver.com/mail/form.help",
+   "https://home.pay.naver.com/pc",
+   "https://pay.naver.com/member/terms-policy",
+   "https://pay.naver.com/member/terms-policy/privacy",
+   "https://pay.naver.com/pc/history",
+   "https://point.pay.naver.com/pc/main",
+   "https://stock.naver.com/market/stock/kr/deposit",
+   "https://www.naver.com/more.html"
+  ],
+  "paths": [],
+  "kw": [
+   "idth:120px\"><div class=\"MPSc8G_thead-cell-inner\" style=\"width:120px\">날짜</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">고객예탁금 금액</div></th><th scope=\"col\" class=\"MPSc8G_align-right MPSc8G_has-divider\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">신용잔고 금액</div></th><",
+   "yle=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">신용잔고 금액</div></th><th scope=\"col\" class=\"MPSc8G_align-right MPSc8G_has-divider\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">주식형펀드 금액</div></th"
+  ]
+ },
+ "mstock_deposit": {
+  "status": 404,
+  "final": "https://m.stock.naver.com/marketindex/deposit",
+  "hist": [],
+  "len": 11948,
+  "head": "<!DOCTYPE html><html lang=\"ko\" translate=\"no\"><head><meta charSet=\"utf-8\"/><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no,interactive-widget=resizes-content\"/><script async=\"\" src=\"https://ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js\"></script><meta name=\"description\" content=\"실시간 시세부터 차트·뉴스·토론까지, 네이버페이 증권에서 한눈에\"/><meta property=\"og:url\" content=\"https://m.stock.naver.com/marketindex/deposit\"/><meta property=\"og:title\" content=\"Npay 증권\"/><meta property=\"og:image\" content=\"https://ssl.pstatic.net/static/m/stock/im/2016/08/og_stock-200.png\"/><meta property=\"og:type\" content=\"website\"/><meta property=\"og:description\" content=\"실시간 시세부터 차트·뉴스·토론까지, 네이버페이 증권에서 한눈에\"/><meta name=\"twitter:card\" cont",
+  "apis": [
+   "https://apis.naver.com/commentBox/cbox12",
+   "https://apis.naver.com/commentBox/cbox5",
+   "https://loan.pay.naver.com/n/credit",
+   "https://m.stock.naver.com/marketindex/deposit",
+   "https://new-m.pay.naver.com/authentication/pw/check",
+   "https://ntalk.naver.com/ch"
+  ],
+  "paths": [],
+  "next": "{\"props\":{\"pageProps\":{\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36\",\"_sentryTraceData\":\"d49bd0092d3e46999484e7d4ba593499-9a846735cc76ef6b\",\"_sentryBaggage\":\"sentry-environment=real,sentry-release=stock-web%402026.12.23,sentry-public_key=470bdc83f341950b9dc087aa40f5db39,sentry-trace_id=d49bd0092d3e46999484e7d4ba593499\"}},\"page\":\"/404\",\"query\":{\"params\":[\"deposit\"]},\"buildId\":\"a7becd8c0c327ba9eeb29e9d3cbac5d4c4ef9cf6\",\"assetPrefix\":\"https://ssl.pstatic.net/imgstock/fn/real\",\"runtimeConfig\":{\"URL\":{\"DTHUMB\":\"https://phinf.pstatic.net/dthumb/\",\"SEC_DISCUSS_DTHUMB\":\"https://sec-discuss-dthumb.pstatic.net\",\"STOCK\":\"https://m.stock.naver.com\",\"DESKTOP_STOCK\":\"https://stock.naver.com\",\"NEW_PAY\":\"https://new-m.pay.naver.com\",\"PAY_HOME\":\"https://home.pay.naver.com\",\"SRP\":\"https://srp2.naver.com\",\"COMMON_COMMENT\":{\"RESOURCE\":\"https://ssl.pstatic.net/static.cbox\",\"DISCUSSION\":\"https://apis.naver.com/commentBox/cbox12\",\"NEWS\":\"https://apis.naver.com/commentBox/cbox5\"},\"NAVER_ECONOMIC\":\"https://m.naver.com\",\"MY_ASSET\":\"https://pay.naver.com\",\"KEYPAD\":\"https://new-m.pay.naver.com/authentication/pw/check\",\"REAL_ESTATE\":\"https://fin.land.naver.com\",\"OPENTALK\":\"https://ntalk.naver.com/ch\",\"LOAN_CREDIT\":\"https://loan.pay.naver.com/n/credit\",\"GLAD_SDK\":\"https://ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js\",\"MONEYSTORY\":\"https://story.pay.naver.com\",\"YORKIE_RPC_ADDR\":\"https://yorkie-api.naver.com\",\"EARNING_CALL_ORIGINS\":[\"https://naver-ec.srkudos.com\"]},\"ASSETS_PREFIX\":\"https://ssl.pstatic.net/imgstock/fn/real\",\"YORKIE_API_KEY\":\"XDMj44LwFeCvzppXoEKYYm\",\"PROFILE\":\"real\"},\"isFallback\":false,\"isExperimentalCompile\":false,\"appGip\":true,\"scriptLoader\":[]}",
+  "kw": []
+ },
+ "try:https://m.stock.naver.com/front-api/marketIndex/deposit?page=1&pageSize=20": {
+  "status": 404,
+  "final": "https://m.stock.naver.com/front-api/marketIndex/deposit?page=1&pageSize=20",
+  "hist": [],
+  "len": 120,
+  "head": "{\"message\":\"Route GET:/front-api/marketIndex/deposit?page=1&pageSize=20 not found\",\"error\":\"Not Found\",\"statusCode\":404}",
+  "apis": [],
+  "paths": [],
+  "kw": []
+ },
+ "try:https://m.stock.naver.com/api/stocks/deposit?page=1&pageSize=20": {
+  "status": 404,
+  "final": "https://m.stock.naver.com/api/stocks/deposit?page=1&pageSize=20",
+  "hist": [],
+  "len": 0,
+  "head": "",
+  "apis": [],
+  "paths": [],
+  "kw": []
+ },
+ "try:https://api.stock.naver.com/marketindex/deposit?page=1&pageSize=20": {
+  "status": 404,
+  "final": "https://api.stock.naver.com/marketindex/deposit?page=1&pageSize=20",
+  "hist": [],
+  "len": 140,
+  "head": "{\"timestamp\":\"2026-12-27T23:11:36.191+0000\",\"status\":404,\"error\":\"Not Found\",\"message\":\"No message available\",\"path\":\"/marketindex/deposit\"}",
+  "apis": [],
+  "paths": [],
+  "kw": []
+ },
+ "try:https://m.stock.naver.com/front-api/sise/deposit?page=1&pageSize=20": {
+  "status": 404,
+  "final": "https://m.stock.naver.com/front-api/sise/deposit?page=1&pageSize=20",
+  "hist": [],
+  "len": 113,
+  "head": "{\"message\":\"Route GET:/front-api/sise/deposit?page=1&pageSize=20 not found\",\"error\":\"Not Found\",\"statusCode\":404}",
+  "apis": [],
+  "paths": [],
+  "kw": []
+ },
+ "freesis": {
+  "status": 200,
+  "final": "https://freesis.kofia.or.kr/",
+  "hist": [],
+  "len": 990,
+  "head": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Frameset//EN\" \"http://www.w3.org/TR/html4/frameset.dtd\"> \r\n<html>\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\r\n<!--  BEGIN Browser History required section -->\r\n<link rel=\"icon\" type=\"image/ico\" href=\"/stat/img/icon/favi",
+  "apis": [],
+  "paths": [],
+  "kw": []
+ },
+ "datagokr": {
+  "status": 400,
+  "final": "https://apis.data.go.kr/",
+  "hist": [],
+  "len": 264,
+  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>NO_OPENAPI_SERVICE_ERROR</errMsg>\n  <returnAuthMsg>해당 오픈API 서비스가 없거나 폐기됨</returnAuthMsg>\n  <returnReasonCode>12</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n",
+  "apis": [],
+  "paths": [],
+  "kw": []
+ }
+}
