@@ -1,3 +1,4 @@
+import time
 # 유동성·신용·거시 모니터: FRED·일본 재무성·금융투자협회(KOFIA)·KRX에서 지표를 받아
 # liq_series.json(시계열)·liq_summary.json(지표별 현재값·경보)·liq_keys.json(인증키 상태)·liq_log.json 생성
 # GitHub Actions에서 매일 실행(FRED·재무성·KOFIA·KRX는 클라우드 샌드박스에서 막혀 있어 여기서 받음).
@@ -121,7 +122,12 @@ def kofia_api(op):
     if not key: raise RuntimeError('DATA_GO_KR_KEY 없음')
     rows, page = [], 1
     while page <= 10:
-        r = requests.get(KOFIA_API + op, params={'serviceKey': key, 'resultType': 'json', 'numOfRows': 1000, 'pageNo': page}, timeout=60)
+        for _try in range(4):  # 새벽(06~07시 KST) 공공데이터포털 접속이 간헐적으로 끊겨 재시도
+            try:
+                r = requests.get(KOFIA_API + op, params={'serviceKey': key, 'resultType': 'json', 'numOfRows': 1000, 'pageNo': page}, timeout=(20, 60)); break
+            except requests.exceptions.RequestException:
+                if _try == 3: raise
+                time.sleep(30 * (_try + 1))
         try: j = r.json()
         except Exception: raise RuntimeError(f'금투협 API 응답 오류 {r.status_code}: {r.text[:150]}')
         b = j.get('response', {}).get('body', {}); it = (b.get('items') or {}).get('item') or []
