@@ -147,21 +147,26 @@ def _mil(x):
     """원 단위면 백만원으로 맞춘다(예탁금 수십조 기준으로 판별)."""
     return x / 1e6 if x.dropna().median() > 1e10 else x
 def naver_deposit():
-    """네이버 증시자금동향(키 없음): 고객예탁금·신용잔고, 억원 → 백만원."""
-    rows = []; diag = ''
-    for pg in range(1, 13):
-        r = requests.get(f'https://finance.naver.com/sise/sise_deposit.naver?page={pg}', headers=UA, timeout=30)
-        t = r.content.decode('euc-kr' if b'euc-kr' in r.content[:2000].lower() else 'utf-8', 'ignore')
-        if pg == 1: diag = f'HTTP {r.status_code}, {len(t)}자, {re.sub(chr(92)+"s+", " ", t[:120])}'
-        for tr in re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.S):
-            cells = [re.sub(r'<[^>]+>|\s+', ' ', x).strip() for x in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', tr, re.S)]
-            if cells and re.match(r'\d{2}\.\d{2}\.\d{2}$', cells[0]) and len(cells) >= 4:
-                rows.append((cells[0], cells[1], cells[3]))
-    if not rows: raise RuntimeError(f'네이버 증시자금동향 파싱 실패 ({diag})')
+    """네이버페이 증권 증시자금동향(키 없음): 고객예탁금·신용잔고, 억원 → 백만원.
+    2026-12 finance.naver.com/sise/sise_deposit 이 stock.naver.com(Next.js)로 옮겨져 표가 브라우저에서 채워진다 → JSON API 사용."""
+    rows, diag = [], ''
+    for base in ('https://stock.naver.com', 'https://m.stock.naver.com/front-api'):
+        try:
+            r = requests.get(f'{base}/api/domestic/market/trendDeposit' if 'front-api' not in base else f'{base}/domestic/market/trendDeposit',
+                             params={'startIdx': 0, 'pageSize': 300}, headers={**UA, 'Referer': 'https://stock.naver.com/market/stock/kr/deposit'}, timeout=30)
+            diag += f'{base} HTTP {r.status_code} {r.text[:100]} / '
+            j = r.json()
+        except Exception as e: diag += f'{base} {str(e)[:80]} / '; continue
+        if isinstance(j, dict):
+            j = next((v for v in j.values() if isinstance(v, list)), j.get('result') or [])
+            if isinstance(j, dict): j = next((v for v in j.values() if isinstance(v, list)), [])
+        rows = [(str(x.get('bizdate', '')), x.get('customerDeposit'), x.get('creditLoan')) for x in j if isinstance(x, dict)]
+        if rows: break
+    if not rows: raise RuntimeError(f'네이버 증시자금동향 파싱 실패 ({diag[:300]})')
     df = pd.DataFrame(rows, columns=['d', 'dep', 'cr'])
-    df['date'] = pd.to_datetime('20' + df.d, format='%Y.%m.%d', errors='coerce')
+    df['date'] = pd.to_datetime(df.d.str.replace(r'\D', '', regex=True), format='%Y%m%d', errors='coerce')
     df = df.dropna(subset=['date']).drop_duplicates('date').set_index('date').sort_index()
-    for c in ('dep', 'cr'): df[c] = pd.to_numeric(df[c].str.replace(',', ''), errors='coerce') * 100
+    for c in ('dep', 'cr'): df[c] = pd.to_numeric(df[c].astype(str).str.replace(',', ''), errors='coerce') * 100
     return df
 
 _KOFIA = None

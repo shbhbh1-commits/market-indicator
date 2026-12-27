@@ -8,7 +8,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests
+      - run: pip install -q requests pandas numpy
       - run: timeout 400 python ind/probe.py || true
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
