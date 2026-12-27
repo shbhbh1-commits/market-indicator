@@ -709,12 +709,12 @@
 "release": "매일",
 "transform": "yoy",
 "why": "전선 원가이자 경기 선행. 전선업체는 판가 전가로 금액 성장.",
-"value": 5.5135,
+"value": 5.5125,
 "unit": "USD",
 "asof": "2026-12-24",
 "main": "구리 가격",
 "basis": "전년비(%)",
-"signal_value": -2.24,
+"signal_value": -2.26,
 "avg3": 10.94,
 "trend": "둔화",
 "sign_flip": true,
@@ -1966,12 +1966,10 @@
 "avg3": 12.39,
 "trend": "가속",
 "sign_flip": false,
-"status": "일부 실패",
+"status": "정상 수집",
 "series": [
 "전체",
-"미국"
-],
-"kept_prev": [
+"미국",
 "중국"
 ]
 },
@@ -2546,13 +2544,13 @@
 "release": "매일",
 "transform": "level",
 "why": "엔저 강도. 150엔 이상이면 방일 수요 강세 구간.",
-"value": 161.8,
+"value": 161.845,
 "unit": "JPY",
-"asof": "2026-12-25",
+"asof": "2026-12-27",
 "main": "엔/달러",
 "basis": "수준 (전년비 참고)",
 "trend": "상승",
-"signal_value": 3.2,
+"signal_value": 3.22,
 "status": "정상 수집",
 "series": [
 "엔/달러"
