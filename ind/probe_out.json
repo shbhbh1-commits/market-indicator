@@ -1,136 +1,182 @@
 {
- "naver_deposit": {
-  "status": 200,
+ "https://stock.naver.com/market/stock/kr/deposit": {
   "final": "https://stock.naver.com/market/stock/kr/deposit",
-  "hist": [
-   302
+  "status": 200,
+  "tbody": "<tbody class=\"MPSc8G_tbody\" style=\"position:absolute;top:0;width:100%\"><tr><td colSpan=\"11\"><div class=\"gsNpFG_wrap\" style=\"--loader-height:160px;--loader-padding:0\"><div class=\"qJc-wW_lottie-container\" style=\"width:38px;height:10px\" role=\"img\" aria-hidden=\"true\"></div></div></td></tr></tbody></table></div></div></div></div><div class=\"AVHvnG_pagination-container\"><div class=\"N7J6vq_wrap N7J6vq_type-medium\"><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M11.292 3.29397C11.682 2.90295 12.315 2.90205 12.7061 3.29202C13.0971 3.68201 13.098 4.31504 12.708 4.70608L5.41406 12.0196L12.7061 19.292L12.7754 19.3682C13.0959 19.7605 13.0735 20.3396 12.708 20.7061C12.3424 21.0727 11.7633 21.0962 11.3701 20.7764L11.2939 20.708L3.29395 12.7295C3.10618 12.5422 3.00037 12.2877 3 12.0225C2.99965 11.7573 3.1047 11.5023 3.29199 11.3145L11.292 3.29397Z\" fill=\"currentColor\"></path><path d=\"M19.292 3.29397C19.682 2.90295 20.315 2.90205 20.7061 3.29202C21.0971 3.68201 21.098 4.31504 20.708 4.70608L13.4141 12.0196L20.7061 19.292L20.7754 19.3682C21.0959 19.7605 21.0735 20.3396 20.708 20.7061C20.3424 21.0727 19.7633 21.0962 19.3701 20.7764L19.2939 20.708L11.2939 12.7295C11.1062 12.5422 11.0004 12.2877 11 12.0225C10.9997 11.7573 11.1047 11.5023 11.292 11.3145L19.292 3.29397Z\" fill=\"currentColor\"></path></svg></span></a><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.292 3.29397C14.682 2.90295 15.315 2.90205 15.7061 3.29202C16.0971 3.68201 16.098 4.31504 15.708 4.70608L8.41406 12.0196L15.7061 19.292L15.7754 19.3682C16.0959 19.7605 16.0735 20.3396 15.708 20.7061C15.3424 21.0727 14.7633 21.0962 14.3701 20.7764L14.2939 20.708L6.29395 12.7295C6.10618 12.5422 6.00037 12.2877 6 12.0225C5.99965 11.7573 6.1047 11.5023 6.29199 11.3145L14.292 3.29397Z\" fill=\"currentColor\"></path></svg></span></a></div><div class=\"N7J6vq_pagination\"></div><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium next-button _4xGYdq_default\" href=\"/market/stock/kr/deposit?page=0\"><span class=\"a11y\">다음 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M8.29394 3.29202C8.66041 2.92657 9.2395 2.90415 9.63183 3.22464L9.708 3.29397L17.708 11.3145C17.8953 11.5023 18.0003 11.7573 18 12.0225C17.9996 12.2877 17.8938 ",
+  "rows": [
+   "||날짜||||고객예탁금 금액||||증감||||신용잔고 금액||||증감||||주식형펀드 금액||||증감||||혼합형펀드 금액||||증감||||채권형펀드 금액||||증감||",
+   "||||||"
   ],
-  "len": 102772,
-  "head": "<!DOCTYPE html><html lang=\"ko\" class=\"\" data-theme=\"light\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta name=\"viewport\" content=\"width=1366, initial-scale=1.0, user-scalable=yes\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/14dmm4c2osiaq.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0tm643ohwhphg.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3qb49yeawsrcw.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/34-9vipv5lew5.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3_27rmojjo1w4.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0c--1yaozf19g.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0pidu4_ljqm-j.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/14qp5zfkmehca.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-p",
-  "apis": [
-   "https://fin.land.naver.com/home",
-   "https://help.pay.naver.com/faq/alias/finance.help",
-   "https://help.pay.naver.com/faq/alias/finance_form.help",
-   "https://help.pay.naver.com/faq/content.help",
-   "https://help.pay.naver.com/mail/form.help",
-   "https://home.pay.naver.com/pc",
-   "https://pay.naver.com/member/terms-policy",
-   "https://pay.naver.com/member/terms-policy/privacy",
-   "https://pay.naver.com/pc/history",
-   "https://point.pay.naver.com/pc/main",
-   "https://stock.naver.com/market/stock/kr/deposit",
-   "https://www.naver.com/more.html"
+  "ntr": 2,
+  "pag": [
+   ";--loader-padding:0\"><div class=\"qJc-wW_lottie-container\" style=\"width:38px;height:10px\" role=\"img\" aria-hidden=\"true\"></div></div></td></tr></tbody></table></div></div></div></div><div class=\"AVHvnG_pagination-container\"><div class=\"N7J6vq_wrap N7J6vq_type-medium\"><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" ari",
+   "J6vq_wrap N7J6vq_type-medium\"><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M11.292 3.29397C11.682 2.90295 12.315 2.90205 12.7061 3.29202C13.0971 3.68201 13.098 4.31504 12.708 4.70608L5.41406 12.0196L12.7061 19.292L12.7754 19.3682C13.0959 19.7605 13.0735 20.3396 12.708",
+   "9.292 3.29397Z\" fill=\"currentColor\"></path></svg></span></a><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.292 3.29397C14.682 2.90295 15.315 2.90205 15.7061 3.29202C16.0971 3.68201 16.098 4.31504 15.708 4.70608L8.41406 12.0196L15.7061 19.292L15.7754 19.3682C16.0959 19.7605 16.0735 20.3396 15.708"
   ],
-  "paths": [],
-  "kw": [
-   "idth:120px\"><div class=\"MPSc8G_thead-cell-inner\" style=\"width:120px\">날짜</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">고객예탁금 금액</div></th><th scope=\"col\" class=\"MPSc8G_align-right MPSc8G_has-divider\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">신용잔고 금액</div></th><",
-   "yle=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">신용잔고 금액</div></th><th scope=\"col\" class=\"MPSc8G_align-right MPSc8G_has-divider\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">주식형펀드 금액</div></th"
+  "scripts": [
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/001ahomr-zhu-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/01j9aep1uf_yl.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/02ckltio3lf63.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/09vv505tvqvp-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cax-s8ovzenu.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cr16xyxw41bh.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cz1d0mv5g_q7.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0dphvy3y55xk3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0edk2dywhl0_1.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0hf7pix6-dxh6.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0k7v6n45zhs7_.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0kaeuwswipak5.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0n1_updybug5g.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0y5kdvihagjbk.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1-0pc6nij8s5n.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/117kx4dzkqzge.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1948ad67i81ys.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/19xcx4rijxa_q.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1bl_58yy7nmst.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1ebh4-q7-afl3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1gaz76q35td_2.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1hqkvpm0v7-1j.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1mhalhdh1ut7d.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1qirnuxvl_8y3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1tzxtfky5iu57.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1zicbnfashcw-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1zkdfg4aiaco9.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2c0wa6vijmgzl.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2hkh0efdeu_k3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2iec8bd8tg7lm.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2jipz161_yawb.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2llc_nhi9zkx2.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2ozdl77aov0bw.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2vpj297wwtbsq.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/31ybc8h5ib_59.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/346w_sgjhv94w.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/354wej9moo50x.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3_8eqa4qox5ii.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3au59iokf4f8o.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3bvwlpni0kr4t.js"
+  ],
+  "fetchapi": [
+   "https://stock.naver.com/market/stock/kr/deposit"
   ]
  },
- "naver_deposit_euc": {
+ "https://stock.naver.com/market/stock/kr/deposit?page=2": {
+  "final": "https://stock.naver.com/market/stock/kr/deposit?page=2",
   "status": 200,
-  "final": "https://stock.naver.com/market/stock/kr/deposit",
-  "hist": [
-   302
+  "tbody": "<tbody class=\"MPSc8G_tbody\" style=\"position:absolute;top:0;width:100%\"><tr><td colSpan=\"11\"><div class=\"gsNpFG_wrap\" style=\"--loader-height:160px;--loader-padding:0\"><div class=\"qJc-wW_lottie-container\" style=\"width:38px;height:10px\" role=\"img\" aria-hidden=\"true\"></div></div></td></tr></tbody></table></div></div></div></div><div class=\"AVHvnG_pagination-container\"><div class=\"N7J6vq_wrap N7J6vq_type-medium\"><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M11.292 3.29397C11.682 2.90295 12.315 2.90205 12.7061 3.29202C13.0971 3.68201 13.098 4.31504 12.708 4.70608L5.41406 12.0196L12.7061 19.292L12.7754 19.3682C13.0959 19.7605 13.0735 20.3396 12.708 20.7061C12.3424 21.0727 11.7633 21.0962 11.3701 20.7764L11.2939 20.708L3.29395 12.7295C3.10618 12.5422 3.00037 12.2877 3 12.0225C2.99965 11.7573 3.1047 11.5023 3.29199 11.3145L11.292 3.29397Z\" fill=\"currentColor\"></path><path d=\"M19.292 3.29397C19.682 2.90295 20.315 2.90205 20.7061 3.29202C21.0971 3.68201 21.098 4.31504 20.708 4.70608L13.4141 12.0196L20.7061 19.292L20.7754 19.3682C21.0959 19.7605 21.0735 20.3396 20.708 20.7061C20.3424 21.0727 19.7633 21.0962 19.3701 20.7764L19.2939 20.708L11.2939 12.7295C11.1062 12.5422 11.0004 12.2877 11 12.0225C10.9997 11.7573 11.1047 11.5023 11.292 11.3145L19.292 3.29397Z\" fill=\"currentColor\"></path></svg></span></a><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.292 3.29397C14.682 2.90295 15.315 2.90205 15.7061 3.29202C16.0971 3.68201 16.098 4.31504 15.708 4.70608L8.41406 12.0196L15.7061 19.292L15.7754 19.3682C16.0959 19.7605 16.0735 20.3396 15.708 20.7061C15.3424 21.0727 14.7633 21.0962 14.3701 20.7764L14.2939 20.708L6.29395 12.7295C6.10618 12.5422 6.00037 12.2877 6 12.0225C5.99965 11.7573 6.1047 11.5023 6.29199 11.3145L14.292 3.29397Z\" fill=\"currentColor\"></path></svg></span></a></div><div class=\"N7J6vq_pagination\"></div><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium next-button _4xGYdq_default\" href=\"/market/stock/kr/deposit?page=0\"><span class=\"a11y\">다음 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M8.29394 3.29202C8.66041 2.92657 9.2395 2.90415 9.63183 3.22464L9.708 3.29397L17.708 11.3145C17.8953 11.5023 18.0003 11.7573 18 12.0225C17.9996 12.2877 17.8938 ",
+  "rows": [
+   "||날짜||||고객예탁금 금액||||증감||||신용잔고 금액||||증감||||주식형펀드 금액||||증감||||혼합형펀드 금액||||증감||||채권형펀드 금액||||증감||",
+   "||||||"
   ],
-  "len": 102772,
-  "head": "<!DOCTYPE html><html lang=\"ko\" class=\"\" data-theme=\"light\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta name=\"viewport\" content=\"width=1366, initial-scale=1.0, user-scalable=yes\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/14dmm4c2osiaq.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0tm643ohwhphg.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3qb49yeawsrcw.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/34-9vipv5lew5.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3_27rmojjo1w4.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0c--1yaozf19g.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0pidu4_ljqm-j.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/14qp5zfkmehca.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"https://financial-vn.pstatic.net/stock-p",
-  "apis": [
-   "https://fin.land.naver.com/home",
-   "https://help.pay.naver.com/faq/alias/finance.help",
-   "https://help.pay.naver.com/faq/alias/finance_form.help",
-   "https://help.pay.naver.com/faq/content.help",
-   "https://help.pay.naver.com/mail/form.help",
-   "https://home.pay.naver.com/pc",
-   "https://pay.naver.com/member/terms-policy",
-   "https://pay.naver.com/member/terms-policy/privacy",
-   "https://pay.naver.com/pc/history",
-   "https://point.pay.naver.com/pc/main",
-   "https://stock.naver.com/market/stock/kr/deposit",
-   "https://www.naver.com/more.html"
+  "ntr": 2,
+  "pag": [
+   "=\"style\"/><title>국내 : 증시자금동향 - Npay 증권</title><meta name=\"description\" content=\"실시간 시세부터 투자 뉴스·토론까지, 네이버페이 증권에서 한눈에\"/><meta name=\"twitter:url\" content=\"https://stock.naver.com/market/stock/kr/deposit?page=2\"/><meta property=\"og:title\" content=\"국내 : 증시자금동향 - Npay 증권\"/><meta property=\"og:description\" content=\"실시간 시세부터 투자 뉴스·토론까지, 네이버페이 증권에서 한눈에\"/><meta property=\"og:url\" content=\"https://stock.naver.com/market/stock/kr/deposit?page=2\"/><meta property=\"og:image\" content=\"https://ssl.pstatic.net/static/m/stock/im/2016/08/og_stock-200.png\"/><meta property=\"og:type\" content=\"website\"/><meta name=\"twi",
+   "title\" content=\"국내 : 증시자금동향 - Npay 증권\"/><meta property=\"og:description\" content=\"실시간 시세부터 투자 뉴스·토론까지, 네이버페이 증권에서 한눈에\"/><meta property=\"og:url\" content=\"https://stock.naver.com/market/stock/kr/deposit?page=2\"/><meta property=\"og:image\" content=\"https://ssl.pstatic.net/static/m/stock/im/2016/08/og_stock-200.png\"/><meta property=\"og:type\" content=\"website\"/><meta name=\"twitter:card\" content=\"summary\"/><meta name=\"twitter:title\" content=\"국내 : 증시자금동향 - Npay 증권\"/><meta name=\"twitter:description\" content=\"실시간 시세부터 투자 뉴스·토론까지, 네이버페이 증권에서 한눈에\"/><meta name=\"twitter:image\" content=\"https://ssl.pstatic.ne",
+   ";--loader-padding:0\"><div class=\"qJc-wW_lottie-container\" style=\"width:38px;height:10px\" role=\"img\" aria-hidden=\"true\"></div></div></td></tr></tbody></table></div></div></div></div><div class=\"AVHvnG_pagination-container\"><div class=\"N7J6vq_wrap N7J6vq_type-medium\"><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" ari"
   ],
-  "paths": [],
-  "kw": [
-   "idth:120px\"><div class=\"MPSc8G_thead-cell-inner\" style=\"width:120px\">날짜</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">고객예탁금 금액</div></th><th scope=\"col\" class=\"MPSc8G_align-right MPSc8G_has-divider\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">신용잔고 금액</div></th><",
-   "yle=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">신용잔고 금액</div></th><th scope=\"col\" class=\"MPSc8G_align-right MPSc8G_has-divider\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">증감</div></th><th scope=\"col\" class=\"MPSc8G_align-right\" style=\"width:120px;min-width:120px\"><div class=\"MPSc8G_thead-cell-inner\">주식형펀드 금액</div></th"
+  "scripts": [
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/001ahomr-zhu-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/01j9aep1uf_yl.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/02ckltio3lf63.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/09vv505tvqvp-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cax-s8ovzenu.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cr16xyxw41bh.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cz1d0mv5g_q7.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0dphvy3y55xk3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0edk2dywhl0_1.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0hf7pix6-dxh6.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0k7v6n45zhs7_.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0kaeuwswipak5.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0n1_updybug5g.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0y5kdvihagjbk.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1-0pc6nij8s5n.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/117kx4dzkqzge.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1948ad67i81ys.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/19xcx4rijxa_q.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1bl_58yy7nmst.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1ebh4-q7-afl3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1gaz76q35td_2.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1hqkvpm0v7-1j.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1mhalhdh1ut7d.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1qirnuxvl_8y3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1tzxtfky5iu57.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1zicbnfashcw-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1zkdfg4aiaco9.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2c0wa6vijmgzl.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2hkh0efdeu_k3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2iec8bd8tg7lm.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2jipz161_yawb.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2llc_nhi9zkx2.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2ozdl77aov0bw.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2vpj297wwtbsq.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/31ybc8h5ib_59.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/346w_sgjhv94w.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/354wej9moo50x.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3_8eqa4qox5ii.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3au59iokf4f8o.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3bvwlpni0kr4t.js"
+  ],
+  "fetchapi": [
+   "https://stock.naver.com/market/stock/kr/deposit"
   ]
  },
- "mstock_deposit": {
-  "status": 404,
-  "final": "https://m.stock.naver.com/marketindex/deposit",
-  "hist": [],
-  "len": 11948,
-  "head": "<!DOCTYPE html><html lang=\"ko\" translate=\"no\"><head><meta charSet=\"utf-8\"/><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no,interactive-widget=resizes-content\"/><script async=\"\" src=\"https://ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js\"></script><meta name=\"description\" content=\"실시간 시세부터 차트·뉴스·토론까지, 네이버페이 증권에서 한눈에\"/><meta property=\"og:url\" content=\"https://m.stock.naver.com/marketindex/deposit\"/><meta property=\"og:title\" content=\"Npay 증권\"/><meta property=\"og:image\" content=\"https://ssl.pstatic.net/static/m/stock/im/2016/08/og_stock-200.png\"/><meta property=\"og:type\" content=\"website\"/><meta property=\"og:description\" content=\"실시간 시세부터 차트·뉴스·토론까지, 네이버페이 증권에서 한눈에\"/><meta name=\"twitter:card\" cont",
-  "apis": [
-   "https://apis.naver.com/commentBox/cbox12",
-   "https://apis.naver.com/commentBox/cbox5",
-   "https://loan.pay.naver.com/n/credit",
-   "https://m.stock.naver.com/marketindex/deposit",
-   "https://new-m.pay.naver.com/authentication/pw/check",
-   "https://ntalk.naver.com/ch"
-  ],
-  "paths": [],
-  "next": "{\"props\":{\"pageProps\":{\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36\",\"_sentryTraceData\":\"d49bd0092d3e46999484e7d4ba593499-9a846735cc76ef6b\",\"_sentryBaggage\":\"sentry-environment=real,sentry-release=stock-web%402026.12.23,sentry-public_key=470bdc83f341950b9dc087aa40f5db39,sentry-trace_id=d49bd0092d3e46999484e7d4ba593499\"}},\"page\":\"/404\",\"query\":{\"params\":[\"deposit\"]},\"buildId\":\"a7becd8c0c327ba9eeb29e9d3cbac5d4c4ef9cf6\",\"assetPrefix\":\"https://ssl.pstatic.net/imgstock/fn/real\",\"runtimeConfig\":{\"URL\":{\"DTHUMB\":\"https://phinf.pstatic.net/dthumb/\",\"SEC_DISCUSS_DTHUMB\":\"https://sec-discuss-dthumb.pstatic.net\",\"STOCK\":\"https://m.stock.naver.com\",\"DESKTOP_STOCK\":\"https://stock.naver.com\",\"NEW_PAY\":\"https://new-m.pay.naver.com\",\"PAY_HOME\":\"https://home.pay.naver.com\",\"SRP\":\"https://srp2.naver.com\",\"COMMON_COMMENT\":{\"RESOURCE\":\"https://ssl.pstatic.net/static.cbox\",\"DISCUSSION\":\"https://apis.naver.com/commentBox/cbox12\",\"NEWS\":\"https://apis.naver.com/commentBox/cbox5\"},\"NAVER_ECONOMIC\":\"https://m.naver.com\",\"MY_ASSET\":\"https://pay.naver.com\",\"KEYPAD\":\"https://new-m.pay.naver.com/authentication/pw/check\",\"REAL_ESTATE\":\"https://fin.land.naver.com\",\"OPENTALK\":\"https://ntalk.naver.com/ch\",\"LOAN_CREDIT\":\"https://loan.pay.naver.com/n/credit\",\"GLAD_SDK\":\"https://ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js\",\"MONEYSTORY\":\"https://story.pay.naver.com\",\"YORKIE_RPC_ADDR\":\"https://yorkie-api.naver.com\",\"EARNING_CALL_ORIGINS\":[\"https://naver-ec.srkudos.com\"]},\"ASSETS_PREFIX\":\"https://ssl.pstatic.net/imgstock/fn/real\",\"YORKIE_API_KEY\":\"XDMj44LwFeCvzppXoEKYYm\",\"PROFILE\":\"real\"},\"isFallback\":false,\"isExperimentalCompile\":false,\"appGip\":true,\"scriptLoader\":[]}",
-  "kw": []
- },
- "try:https://m.stock.naver.com/front-api/marketIndex/deposit?page=1&pageSize=20": {
-  "status": 404,
-  "final": "https://m.stock.naver.com/front-api/marketIndex/deposit?page=1&pageSize=20",
-  "hist": [],
-  "len": 120,
-  "head": "{\"message\":\"Route GET:/front-api/marketIndex/deposit?page=1&pageSize=20 not found\",\"error\":\"Not Found\",\"statusCode\":404}",
-  "apis": [],
-  "paths": [],
-  "kw": []
- },
- "try:https://m.stock.naver.com/api/stocks/deposit?page=1&pageSize=20": {
-  "status": 404,
-  "final": "https://m.stock.naver.com/api/stocks/deposit?page=1&pageSize=20",
-  "hist": [],
-  "len": 0,
-  "head": "",
-  "apis": [],
-  "paths": [],
-  "kw": []
- },
- "try:https://api.stock.naver.com/marketindex/deposit?page=1&pageSize=20": {
-  "status": 404,
-  "final": "https://api.stock.naver.com/marketindex/deposit?page=1&pageSize=20",
-  "hist": [],
-  "len": 140,
-  "head": "{\"timestamp\":\"2026-12-27T23:11:36.191+0000\",\"status\":404,\"error\":\"Not Found\",\"message\":\"No message available\",\"path\":\"/marketindex/deposit\"}",
-  "apis": [],
-  "paths": [],
-  "kw": []
- },
- "try:https://m.stock.naver.com/front-api/sise/deposit?page=1&pageSize=20": {
-  "status": 404,
-  "final": "https://m.stock.naver.com/front-api/sise/deposit?page=1&pageSize=20",
-  "hist": [],
-  "len": 113,
-  "head": "{\"message\":\"Route GET:/front-api/sise/deposit?page=1&pageSize=20 not found\",\"error\":\"Not Found\",\"statusCode\":404}",
-  "apis": [],
-  "paths": [],
-  "kw": []
- },
- "freesis": {
+ "https://finance.naver.com/sise/sise_deposit.naver?page=3": {
+  "final": "https://stock.naver.com/market/stock/kr/deposit",
   "status": 200,
-  "final": "https://freesis.kofia.or.kr/",
-  "hist": [],
-  "len": 990,
-  "head": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Frameset//EN\" \"http://www.w3.org/TR/html4/frameset.dtd\"> \r\n<html>\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\r\n<!--  BEGIN Browser History required section -->\r\n<link rel=\"icon\" type=\"image/ico\" href=\"/stat/img/icon/favi",
-  "apis": [],
-  "paths": [],
-  "kw": []
- },
- "datagokr": {
-  "status": 400,
-  "final": "https://apis.data.go.kr/",
-  "hist": [],
-  "len": 264,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OpenAPI_ServiceResponse>\n<cmmMsgHeader>\n  <errMsg>NO_OPENAPI_SERVICE_ERROR</errMsg>\n  <returnAuthMsg>해당 오픈API 서비스가 없거나 폐기됨</returnAuthMsg>\n  <returnReasonCode>12</returnReasonCode>\n</cmmMsgHeader>\n</OpenAPI_ServiceResponse>\n",
-  "apis": [],
-  "paths": [],
-  "kw": []
+  "tbody": "<tbody class=\"MPSc8G_tbody\" style=\"position:absolute;top:0;width:100%\"><tr><td colSpan=\"11\"><div class=\"gsNpFG_wrap\" style=\"--loader-height:160px;--loader-padding:0\"><div class=\"qJc-wW_lottie-container\" style=\"width:38px;height:10px\" role=\"img\" aria-hidden=\"true\"></div></div></td></tr></tbody></table></div></div></div></div><div class=\"AVHvnG_pagination-container\"><div class=\"N7J6vq_wrap N7J6vq_type-medium\"><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M11.292 3.29397C11.682 2.90295 12.315 2.90205 12.7061 3.29202C13.0971 3.68201 13.098 4.31504 12.708 4.70608L5.41406 12.0196L12.7061 19.292L12.7754 19.3682C13.0959 19.7605 13.0735 20.3396 12.708 20.7061C12.3424 21.0727 11.7633 21.0962 11.3701 20.7764L11.2939 20.708L3.29395 12.7295C3.10618 12.5422 3.00037 12.2877 3 12.0225C2.99965 11.7573 3.1047 11.5023 3.29199 11.3145L11.292 3.29397Z\" fill=\"currentColor\"></path><path d=\"M19.292 3.29397C19.682 2.90295 20.315 2.90205 20.7061 3.29202C21.0971 3.68201 21.098 4.31504 20.708 4.70608L13.4141 12.0196L20.7061 19.292L20.7754 19.3682C21.0959 19.7605 21.0735 20.3396 20.708 20.7061C20.3424 21.0727 19.7633 21.0962 19.3701 20.7764L19.2939 20.708L11.2939 12.7295C11.1062 12.5422 11.0004 12.2877 11 12.0225C10.9997 11.7573 11.1047 11.5023 11.292 11.3145L19.292 3.29397Z\" fill=\"currentColor\"></path></svg></span></a><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.292 3.29397C14.682 2.90295 15.315 2.90205 15.7061 3.29202C16.0971 3.68201 16.098 4.31504 15.708 4.70608L8.41406 12.0196L15.7061 19.292L15.7754 19.3682C16.0959 19.7605 16.0735 20.3396 15.708 20.7061C15.3424 21.0727 14.7633 21.0962 14.3701 20.7764L14.2939 20.708L6.29395 12.7295C6.10618 12.5422 6.00037 12.2877 6 12.0225C5.99965 11.7573 6.1047 11.5023 6.29199 11.3145L14.292 3.29397Z\" fill=\"currentColor\"></path></svg></span></a></div><div class=\"N7J6vq_pagination\"></div><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium next-button _4xGYdq_default\" href=\"/market/stock/kr/deposit?page=0\"><span class=\"a11y\">다음 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M8.29394 3.29202C8.66041 2.92657 9.2395 2.90415 9.63183 3.22464L9.708 3.29397L17.708 11.3145C17.8953 11.5023 18.0003 11.7573 18 12.0225C17.9996 12.2877 17.8938 ",
+  "rows": [
+   "||날짜||||고객예탁금 금액||||증감||||신용잔고 금액||||증감||||주식형펀드 금액||||증감||||혼합형펀드 금액||||증감||||채권형펀드 금액||||증감||",
+   "||||||"
+  ],
+  "ntr": 2,
+  "pag": [
+   ";--loader-padding:0\"><div class=\"qJc-wW_lottie-container\" style=\"width:38px;height:10px\" role=\"img\" aria-hidden=\"true\"></div></div></td></tr></tbody></table></div></div></div></div><div class=\"AVHvnG_pagination-container\"><div class=\"N7J6vq_wrap N7J6vq_type-medium\"><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" ari",
+   "J6vq_wrap N7J6vq_type-medium\"><div class=\"N7J6vq_navigator\"><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M11.292 3.29397C11.682 2.90295 12.315 2.90205 12.7061 3.29202C13.0971 3.68201 13.098 4.31504 12.708 4.70608L5.41406 12.0196L12.7061 19.292L12.7754 19.3682C13.0959 19.7605 13.0735 20.3396 12.708",
+   "9.292 3.29397Z\" fill=\"currentColor\"></path></svg></span></a><a class=\"_4xGYdq_icon-button _4xGYdq_circle _4xGYdq_ghost _4xGYdq_size-medium prev-button _4xGYdq_disabled\" href=\"/market/stock/kr/deposit?page=1\"><span class=\"a11y\">이전 페이지</span><span class=\"igsdCG_wrap\"><svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.292 3.29397C14.682 2.90295 15.315 2.90205 15.7061 3.29202C16.0971 3.68201 16.098 4.31504 15.708 4.70608L8.41406 12.0196L15.7061 19.292L15.7754 19.3682C16.0959 19.7605 16.0735 20.3396 15.708"
+  ],
+  "scripts": [
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/001ahomr-zhu-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/01j9aep1uf_yl.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/02ckltio3lf63.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/09vv505tvqvp-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cax-s8ovzenu.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cr16xyxw41bh.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0cz1d0mv5g_q7.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0dphvy3y55xk3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0edk2dywhl0_1.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0hf7pix6-dxh6.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0k7v6n45zhs7_.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0kaeuwswipak5.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0n1_updybug5g.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/0y5kdvihagjbk.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1-0pc6nij8s5n.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/117kx4dzkqzge.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1948ad67i81ys.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/19xcx4rijxa_q.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1bl_58yy7nmst.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1ebh4-q7-afl3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1gaz76q35td_2.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1hqkvpm0v7-1j.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1mhalhdh1ut7d.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1qirnuxvl_8y3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1tzxtfky5iu57.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1zicbnfashcw-.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/1zkdfg4aiaco9.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2c0wa6vijmgzl.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2hkh0efdeu_k3.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2iec8bd8tg7lm.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2jipz161_yawb.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2llc_nhi9zkx2.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2ozdl77aov0bw.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/2vpj297wwtbsq.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/31ybc8h5ib_59.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/346w_sgjhv94w.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/354wej9moo50x.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3_8eqa4qox5ii.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3au59iokf4f8o.js",
+   "https://financial-vn.pstatic.net/stock-pc/261223-7bc71f5/_next/static/chunks/3bvwlpni0kr4t.js"
+  ],
+  "fetchapi": [
+   "https://stock.naver.com/market/stock/kr/deposit"
+  ]
  }
 }
