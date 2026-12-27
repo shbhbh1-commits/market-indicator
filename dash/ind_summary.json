@@ -1966,10 +1966,12 @@
 "avg3": 12.39,
 "trend": "가속",
 "sign_flip": false,
-"status": "정상 수집",
+"status": "일부 실패",
 "series": [
 "전체",
-"미국",
+"미국"
+],
+"kept_prev": [
 "중국"
 ]
 },
