@@ -1,120 +1,110 @@
 {
- "date": "2026-12-25",
- "session": "2026-12-24(목) 미국 반일장(13:00 ET 조기 폐장)",
- "headline": "미·중 무역휴전 6개월 연장에 다우 +0.86%(50,539)·S&P +0.71%(7,430.93) — 반도체는 SOX −0.9%로 소외, 트럼프 ‘칩 법안 서명하겠다’로 12/28 재시험",
- "lead": "크리스마스이브 반일장은 ‘무역은 안도, 반도체는 다시 긴장’으로 요약됩니다. 베선트 재무장관이 1/10 만료 예정이던 미·중 무역휴전을 2027년 7월 10일까지 6개월 연장한다고 발표하고 중국 상무부도 확인하면서 다우(+0.86%)가 나스닥(+0.63%)을 앞섰고, S&P500은 7,430.93으로 주간 +1.78%를 기록했습니다. 반면 필라델피아 반도체지수는 −0.90%(주간 −4.4%)였습니다. 트럼프 대통령은 NBC 인터뷰에서 하루 전 회의론과 달리 칩 수출통제 법안에 ‘곧 서명하겠다, 거부권은 안 쓴다’고 밝혔고, 보도 뒤 엔비디아는 시간외 약 −0.7%였습니다. 거래량은 평소의 절반 수준(104억 주)이었고, 공포탐욕지수는 54.3(중립)으로 올랐습니다.",
+ "date": "2026-12-29",
+ "session": "2026-12-28(월) 미국 정규장",
+ "headline": "칩 수출통제법 ‘서명 없이 1/1 자동 발효’·미군 쿠바 공습에 S&P −0.16%(7,418.97)·나스닥 −0.38% — 그러나 SOX는 장중 −0.7%에서 +0.84%로 뒤집혀 ‘불확실성 해소’ 반응",
+ "lead": "연말 첫 거래일은 ‘정책 충격은 왔지만 시장은 이미 알고 있었다’로 요약됩니다. 트럼프 대통령이 12/27 칩 수출통제법을 서명 없이 1월 1일 자동 발효시키겠다고 밝히고 미군이 쿠바 하바나 군사시설을 공습하면서 나스닥100 선물은 장 전 한때 −1.4%까지 밀렸습니다. 하지만 정규장에서 낙폭이 줄어 S&P500 −0.16%, 다우 −0.11%, 나스닥 −0.38%로 마감했고, 필라델피아 반도체지수는 오히려 +0.84%로 올랐습니다. 하락은 애플·마이크로소프트(각 약 −0.6%) 같은 대형 기술주와 크루즈·코인 관련주에 몰렸고, 동일가중 S&P500은 거의 보합이었습니다. VIX는 15.43(+4.1%)로 여전히 낮습니다.",
  "moves": [
   {
    "name": "S&P500",
-   "chg": "+0.71%",
-   "note": "7,430.93 · 주간 +1.78%"
+   "chg": "−0.16%",
+   "note": "7,418.97"
   },
   {
    "name": "다우",
-   "chg": "+0.86%",
-   "note": "50,539.15"
+   "chg": "−0.11%",
+   "note": "50,481.92"
   },
   {
    "name": "나스닥",
-   "chg": "+0.63%",
-   "note": "25,187.15"
+   "chg": "−0.38%",
+   "note": "25,090.63 · 나스닥100 −0.28%(27,924.64)"
   },
   {
    "name": "러셀2000",
-   "chg": "+0.47%",
-   "note": "2,701.40"
+   "chg": "−0.34%",
+   "note": "2,692.19"
   },
   {
    "name": "필라델피아 반도체(SOX)",
-   "chg": "−0.90%",
-   "note": "주간 −4.4%"
+   "chg": "+0.84%",
+   "note": "정오 무렵 −0.71%에서 반전"
   },
   {
-   "name": "엔비디아",
-   "chg": "+0.72%",
-   "note": "141.83달러 · 시간외 약 −0.7%(트럼프 서명 발언 뒤)"
-  },
-  {
-   "name": "AMD·브로드컴",
-   "chg": "−1.34%·−0.32%",
-   "note": "481.10달러·398.38달러"
+   "name": "엔비디아·브로드컴·AMD",
+   "chg": "보합·+1.4%·+0.6%",
+   "note": "엔비디아 141.85달러, 마이크론 −1.8%"
   },
   {
    "name": "VIX",
-   "chg": "14.82(−5.48%)",
-   "note": "VIX/VIX3M 0.792(정상)"
+   "chg": "15.43(+4.1%)",
+   "note": "VIX/VIX3M 0.845(정상)"
   },
   {
    "name": "미 10년물",
-   "chg": "5.03%",
-   "note": "보합"
+   "chg": "5.04%",
+   "note": "보합 수준"
   },
   {
    "name": "원유·금",
-   "chg": "80.93달러(−0.44%)·3,646.7달러(+0.78%)",
-   "note": "트럼프 ‘이란 즉각 공격 계획 없다’"
+   "chg": "WTI 약 80.1달러(−1.0%)·금 약 3,607달러(−1.1%)",
+   "note": "브렌트 약 90.7달러"
   },
   {
-   "name": "코스피(12/24)",
+   "name": "STOXX600",
    "chg": "+0.44%",
-   "note": "5,246.43 · 기관 1.78조 순매수"
+   "note": "661.52 · 7거래일 연속 상승"
+  },
+  {
+   "name": "코스피(12/28)",
+   "chg": "−2.05%",
+   "note": "5,139.09 · 기관 1.94조 순매수"
   }
  ],
- "movers": "상승: XPLR 인프라스트럭처 +96%(아레스 펀드가 주당 11달러 현금 인수), 스트래티지 +7.3%·코인베이스 +3.6%(비트코인 +5%), 제너락 +6.4%, 엔비디아 +0.72%(스페이스X 칩 구매 보도), 앤트로픽 장중 상승. 하락: AMD −1.34%, 마벨 −2.4%, 셈텍 −3.8%, 화이트파이버 −11.2%. 희토류주(USA Rare Earth·MP)는 휴전 연장에 하락하다 트럼프 서명 발언 보도 뒤 상승 전환. 유럽: 임페리얼 브랜즈 +4.9%(알트리아·JT 인수 제안), 라인메탈 +3.6%.",
+ "movers": "상승: 크리티컬 메탈스 +19.4%·USA 레어어스 +13.1%(중국 희토류 수출 강화 검토 보도), 브로드컴 +1.4%, AMD +0.6%, 유럽 라인메탈 +3.19%. 하락: 로빈후드 −3.7%·코인베이스 −3.6%·스트래티지 −3.5%(비트코인 약 −2%), 노르웨이지안 크루즈 −3.1%·로열캐리비안 −2.3%·카니발 −1.9%(쿠바 공습), 마이크론 −1.8%, 애플·마이크로소프트 약 −0.6%. 유럽 장비주: ASML −2.0%, ST마이크로 −2.4%, ASM인터내셔널 −1.8%.",
  "drivers": [
   {
    "rank": 1,
    "weight": "핵심",
-   "title": "미·중 무역휴전 6개월 연장(2027년 7월 10일까지)",
-   "detail": "베선트 재무장관이 12/23 15:50(ET) X에 새 시한을 발표했고, 중국 상무부가 1/10~7/10 연장을 확인했습니다. 휴전은 양국이 상대 상품에 세 자릿수 관세를 매기는 것을 막아 왔습니다.",
-   "path": "관세 재격화 꼬리위험 반년 연기 → 경기민감·산업재·소비재 할인 축소 → 다우·러셀 강세, 유럽·코스피 동반 상승",
-   "src": "StockTitan·Yahoo Finance",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+   "title": "칩 수출통제법, 서명 없이 1월 1일 자동 발효",
+   "detail": "트럼프 대통령은 12/24 ‘서명하겠다’고 했다가 12/27 서명하지 않고 10일 규칙으로 1/1 발효되게 두겠다고 밝혔습니다. 법은 블랙웰급 칩의 대중 판매를 막고, 장비 판매와 제한 공장에 대한 유지보수(정비·소프트웨어 업그레이드)까지 허가제로 묶습니다. 세부 규정은 발효 후 150일 안에 네덜란드·일본과 협의해 만듭니다.",
+   "path": "거부권 시나리오 소멸 → 장 전 선물 급락 → 정규장에서 ‘불확실성 해소’로 SOX 반등, 다만 중국 매출 비중이 큰 장비주(램 35%·KLA 34.5%)는 유럽에서 먼저 약세",
+   "src": "Archynewsy·TradingKey·Reuters via Yahoo Finance",
+   "url": "https://www.archynewsy.com/european-shares-close-higher-energy-stocks-offset-chip-losses/",
    "check": "보도"
   },
   {
    "rank": 2,
    "weight": "핵심",
-   "title": "트럼프, 칩 수출법 ‘서명하겠다·거부권 없다’ — 하루 만에 선회",
-   "detail": "NBC 전화 인터뷰에서 ‘문제가 많을 수 있는 법안이지만 서명하겠다’고 밝혔습니다. 법안은 블랙웰급 칩의 대중 판매를 막고 장비 통제를 강화하며, 서명·거부 시한은 1/1입니다. 전날(12/23) 마러라고에서는 블랙웰도 ‘15분이면 구식’이라며 최첨단만 지키면 된다고 말했습니다.",
-   "path": "서명 유보 기대 소멸 → 중국 매출 할인 재반영 → 반도체지수 −0.9%로 지수 대비 소외, 엔비디아 시간외 약락 → 12/28 장비·메모리 재시험",
-   "src": "StockTitan·Yahoo Finance(NBC 인용)·24/7 Wall St.",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+   "title": "미군, 쿠바 하바나 군사시설 공습",
+   "detail": "트럼프 대통령은 하바나의 군사시설과 무기를 타격해 파괴했다고 밝혔고, AP는 쿠바 드론·미사일 프로그램을 겨냥했다고 전했습니다. 미국은 앞서 쿠바에 무기를 조달한 혐의로 중국 업체를 제재했습니다.",
+   "path": "지정학 위험 → 여행·크루즈주 매도, 방산·희토류 매수 → 미·중 갈등 축 확대로 중국 맞대응(희토류) 기대가 희토류주 급등으로 연결",
+   "src": "AP via Yahoo Finance·The Company Chronicle",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
    "check": "보도"
   },
   {
    "rank": 3,
    "weight": "배경",
-   "title": "‘스페이스X, 2027년 엔비디아 칩 2,500억 달러 구매 가능’ 보도",
-   "detail": "뉴욕타임스가 익명 소식통을 인용해 보도했고, 두 회사 모두 확인하지 않았습니다. 엔비디아는 +0.72%로 업종 내에서 상대적으로 버텼고, 주간으로는 약 15% 반등(오전 기준)했습니다.",
-   "path": "초대형 고객 수요 기대 → 엔비디아 개별 강세 ↔ 정책 리스크가 큰 AMD·장비주는 약세 → 업종 내 차별화",
-   "src": "Motley Fool·24/7 Wall St.",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
-   "check": "미확인"
+   "title": "대형 기술주 연말 차익 실현과 코인 약세",
+   "detail": "애플·마이크로소프트가 약 −0.6%였고 동일가중 S&P500은 0.1% 미만 하락이었습니다. 비트코인이 약 −2% 내리며 코인 관련주가 3%대 떨어졌습니다.",
+   "path": "연말 리밸런싱·차익 실현 → 시가총액 가중 지수만 하락, 시장 폭은 유지",
+   "src": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+   "check": "보도"
   },
   {
    "rank": 4,
    "weight": "배경",
-   "title": "유가 하락 — 트럼프 ‘이란 즉각 공격 계획 없다’",
-   "detail": "지난주 유조선 공격으로 브렌트가 94달러까지 올랐던 흐름이 진정되며 원유는 80.93달러(−0.44%)였습니다.",
-   "path": "지정학 프리미엄 축소 → 인플레 기대·금리 인상 우려 완화 → 운송·소비재에 우호, 에너지주 약세",
-   "src": "Yahoo Finance(시세표·요약)·OilPrice.com",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
-   "check": "보도"
-  },
-  {
-   "rank": 5,
-   "weight": "배경",
-   "title": "반일장·얇은 거래와 ‘산타 랠리’ 기간 시작",
-   "detail": "거래량 104억 주로 최근 평균 186억 주의 절반 수준이었고, 산타 랠리 기간(12/24~1/5)의 첫날이었습니다.",
-   "path": "낮은 유동성 → 작은 매수에도 지수 상승폭 확대 → 연휴 뒤 정상 거래량에서 재확인 필요",
-   "src": "Unusual Whales·Yahoo Finance",
-   "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24",
+   "title": "금리 5%대와 1월 인상 확률 약 85%, 이번 주 입찰·의사록",
+   "detail": "10년물은 5.04%로 머물렀습니다. 이번 주 2년물 690억 달러·5년물 700억 달러 입찰과 12/30 FOMC 의사록이 예정돼 있고, 선물시장은 1월 말 0.25%p 추가 인상을 약 85%로 봅니다. 또 S&P500의 50일선이 200일선 아래로 내려가는 ‘데드크로스’가 12/29 나올 수 있다는 분석도 있습니다.",
+   "path": "높은 할인율 유지 → 성장주 멀티플 상단 제한, 기술적 신호(데드크로스)가 연말 얇은 거래에서 변동성 키울 수 있음",
+   "src": "aktiencheck",
+   "url": "https://aktiencheck.de/artikel/wall-street-heute-28-12-2026",
    "check": "보도"
   }
  ],
- "rates_note": "금리발 상승이 아닙니다. 10년물은 5.03%로 보합이었고 10년 실질금리는 2.86%(12/22, liq_summary)로 높은 수준이 유지됐습니다. 다우(+0.86%)가 나스닥(+0.63%)을 앞서고 반도체가 빠진 구성이라 ‘금리 하락에 따른 성장주 멀티플 확장’이 아니라 무역휴전 연장이라는 정책발 안도입니다. 하이일드 스프레드 355bp(12/23)·HYG/IEF 1개월 +0.2%로 신용발 위험도 보이지 않습니다. 판정: 정책발(무역) 반등, 반도체는 정책발(칩 법안) 약세 — 금리 5%는 여전히 멀티플 천장. 장단기 금리차: 미국 10−2년 17bp·10년−3개월 57bp(신호 없음), 한국 10−2년 7.9bp(역전까지 8bp, ‘근접’ 유지)·10−3년 18.6bp — 새 신호 없음.",
- "dash_read": "CNN 공포탐욕은 54.3(중립)으로 전일 48.7에서 올랐고, 1주 전 37.4·1개월 전 11.0에서 크게 회복했습니다(12/24 마감 후 기준, 1년 전 58.0). 하위지표는 풋/콜 98.0·안전자산 수요 82.8이 극단적 탐욕, 시장 폭 63.4가 탐욕인 반면 시장 모멘텀 18.4·정크본드 수요 15.2는 여전히 극단적 공포라 ‘옵션 심리는 과열, 추세·신용은 아직 회복 전’입니다. VIX 14.82·VIX/VIX3M 0.792·VIX9D/VIX 0.79로 기간구조 정상, SKEW 152.4로 꼬리위험 헤지 수요는 높습니다. 과매도(RSI<30)는 34개 중 0개로 전일과 같습니다.",
+ "rates_note": "미 10년물 5.04%(1개월 +0.6%)·10년 실질금리 2.87%(1년 백분위 92%)로 할인율 부담은 그대로지만, 이날 금리는 거의 움직이지 않았습니다. 나스닥100 −0.28%가 다우 −0.11%보다 약했고 유럽에선 에너지·헬스케어 같은 방어 업종이 강했지만 폭이 작아, ‘금리발 멀티플 조정’이 아니라 ‘정책·지정학 뉴스발 단기 흔들림’으로 판정합니다. 신용 쪽도 HY 스프레드 353bp(1주 −18bp)로 개선 중이라 신용발도 아닙니다. 장단기 금리차는 한국 10−2년이 6.1bp로 ‘역전까지 6bp 근접’ 상태가 이어지고(새 신호 아님), 미국 10−2년 19bp·10−3개월 58bp, 한국 10−3년 15.7bp는 신호가 없습니다.",
+ "dash_read": "공포탐욕지수는 CNN 데이터 접근이 막혀 12/24 종가 기준 54.3(중립)을 유지했습니다(12/28 값 미확인). VIX 15.43·VIX/VIX3M 0.845·VIX9D/VIX 0.866으로 기간구조는 정상(콘탱고)이고, SKEW 153.7은 꼬리위험 헤지 수요가 여전히 높다는 뜻입니다. HYG/IEF는 1개월 +0.3%로 평온하고, 미국 HY 스프레드 353bp는 1년 백분위 92%로 높지만 1개월 −19bp로 좁혀지는 중입니다. 관심종목 34개 중 RSI 30 아래 과매도는 0개입니다.",
  "lessons": [
   {
    "name": "버크셔 해서웨이",
@@ -166,11 +156,11 @@
   }
  ],
  "habits": [
-  "정책 발언은 ‘누가, 어디서, 하루 사이 몇 번 바뀌었나’로 기록한다 — 칩 법안은 12/23 ‘회의적’ → 12/24 ‘서명하겠다’로 하루 만에 바뀌었다",
-  "지수 상승일에도 업종 구성을 본다 — 다우 +0.86%와 SOX −0.90%가 같은 날 나왔다면 상승 이유는 반도체가 아니다",
-  "반일장·연휴 전 거래량은 평소의 절반이다 — 104억 주 대 평균 186억 주, 확인은 다음 정상 거래일에",
-  "옵션 심리(풋/콜 98)와 추세(모멘텀 18)가 정반대일 때는 단기 과열과 중기 회복 미완을 동시에 인정한다",
-  "대가의 매매는 금액보다 ‘전에 무엇을 결론 냈었나’와 함께 본다 — 버크셔의 델타 재매수는 2020년 전량 매도와 짝을 이룬다"
+  "정책 발언은 최종 형태로 확인한다 — 칩 법은 12/23 ‘회의적’ → 12/24 ‘서명’ → 12/27 ‘서명 없이 자동 발효’로 세 번 바뀌었지만 결과(1/1 발효)는 같았다",
+  "장 전 선물 낙폭과 종가를 비교한다 — 나스닥100 선물 −1.4%가 종가 −0.28%로 줄었다면 뉴스는 이미 가격에 들어가 있었다",
+  "시가총액 지수와 동일가중 지수를 같이 본다 — S&P −0.16%에 RSP 0.1% 미만 하락이면 ‘대형주 매도’지 시장 전체 매도가 아니다",
+  "지정학 뉴스 날엔 ‘누가 사이고 누가 팔렸나’를 본다 — 크루즈 −3%와 희토류 +13~19%가 같은 날 나오면 시장이 상상하는 다음 장면(중국 맞대응)이 보인다",
+  "연말·연초 얇은 거래와 기술적 신호(데드크로스)는 정상 거래량이 돌아오는 1월 둘째 주에 다시 확인한다"
  ],
  "f13": [
   {
@@ -226,91 +216,66 @@
  ],
  "watch": [
   {
-   "when": "12/28(월) 09:30 ET · 한국 12/28 23:30",
-   "what": "미국 증시 연휴 뒤 재개(정상 거래)",
-   "why": "트럼프 ‘서명하겠다’ 발언을 반도체·장비주가 처음 정상 거래량으로 반영"
+   "when": "12/29(화)",
+   "what": "S&P500 50일선·200일선 ‘데드크로스’ 가능성, 미 2년물 입찰(690억 달러)",
+   "why": "기술적 매도 신호가 얇은 연말 거래에서 변동성을 키울 수 있음"
   },
   {
-   "when": "12/28(월) 09:00 KST",
-   "what": "코스피 연휴 뒤 개장",
-   "why": "삼성·하이닉스의 칩 법안 서명 발언 반영, 외국인 수급"
+   "when": "12/30(수) 14:00 ET (12/31 04:00 KST)",
+   "what": "12월 FOMC 의사록",
+   "why": "만장일치 인상 뒤 1월 추가 인상(확률 약 85%) 논의 강도 확인 — 10년물 5% 유지 여부"
   },
   {
-   "when": "12/30(수) · 12/31 휴장",
-   "what": "한국 증시 연내 마지막 거래일(12/31 연말 휴장)",
-   "why": "연말 배당·양도세 관련 수급과 기관 윈도드레싱"
+   "when": "12/30(수)",
+   "what": "코스피·닛케이 올해 마지막 거래일",
+   "why": "칩 법 발효 전 마지막 거래일 반도체 수급(외국인·기관) 확인"
   },
   {
-   "when": "12/30(수) 14:00 ET · 한국 12/31 04:00",
-   "what": "FOMC 12월 회의 의사록",
-   "why": "1월 인상 확률 약 83%의 근거 — ‘추가 인상’ 논의 강도"
+   "when": "12/31(목) 08:30 ET (22:30 KST)",
+   "what": "미국 신규 실업수당 청구",
+   "why": "직전 18.1만 건으로 노동시장이 강해 연준 인상 근거가 되고 있음"
   },
   {
-   "when": "12/31(목)",
-   "what": "삼성·SK하이닉스 중국 공장 장비 반입 허가 만료(갱신 여부)",
-   "why": "칩 법안 서명과 맞물려 메모리 공급·장비주 변수"
+   "when": "1/1(금) (미국·유럽 휴장)",
+   "what": "칩 수출통제법 자동 발효·한국 12월 수출입 동향 발표(09:00 KST)",
+   "why": "중국 맞대응(희토류 등) 여부, 한국 반도체 수출 증가세 유지 여부"
   },
   {
-   "when": "~1/1(금) 시한",
-   "what": "트럼프 ‘수출통제 현대화법’ 서명",
-   "why": "서명 시 중국의 보복 조치(희토류 등)와 ASML 등 장비 매출 영향"
-  },
-  {
-   "when": "1/1(금) 09:00 KST",
-   "what": "산업부 12월 수출입동향",
-   "why": "반도체 수출 증가세가 12월에도 이어졌는지(1~20일 역대 최대)"
+   "when": "1/4(월)",
+   "what": "BDI 등 해운 운임 재개·중국 대응 첫 거래일 반응",
+   "why": "연휴 동안 나온 정책 뉴스가 한 번에 반영되는 날"
   }
  ],
  "sources": [
   {
-   "title": "Stock market today, Dec 24 2026 (live)",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+   "title": "How major US stock indexes fared Monday 12/28/2026",
+   "src": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
   },
   {
-   "title": "Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+   "title": "Stocks close lower on Cuba and China curbs, but the chip index rose 0.8%",
+   "src": "The Company Chronicle(Reuters 인용)",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
   },
   {
-   "title": "Stocks end higher on Christmas Eve after US-China truce extension",
-   "src": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
+   "title": "European Shares Close Higher as Energy Stocks Offset Chip Losses",
+   "src": "Archynewsy",
+   "url": "https://www.archynewsy.com/european-shares-close-higher-energy-stocks-offset-chip-losses/"
   },
   {
-   "title": "Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+   "title": "European shares muted as energy gains offset tech losses",
+   "src": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-energy-gains-082649144.html"
   },
   {
-   "title": "'Obsolete in 15 Minutes,' Says Donald Trump of NVIDIA's Blackwell Chips",
-   "src": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/24/obsolete-in-15-minutes-says-donald-trump-of-nvidias-blackwell-chips-the-stock-has-surged-15-in-a-week-as-he-pushes-back-on-a-chip-export-bill/"
+   "title": "Wall Street heute 28.12.2026",
+   "src": "aktiencheck",
+   "url": "https://aktiencheck.de/artikel/wall-street-heute-28-12-2026"
   },
   {
-   "title": "European shares scale five-week peak in Christmas Eve rally",
-   "src": "Reuters(Devdiscourse)",
-   "url": "https://www.devdiscourse.com/article/international/4025699-european-shares-scale-five-week-peak-in-christmas-eve-rally"
-  },
-  {
-   "title": "KOSPI Pulls Back at 5,300 Threshold on Christmas Eve, Closes at 5,246",
-   "src": "서울경제",
-   "url": "https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes"
-  },
-  {
-   "title": "Markets Price In an 83% Chance of a January Fed Rate Hike",
-   "src": "Coinpaper",
-   "url": "https://coinpaper.com/40925/markets-price-in-an-83-chance-of-a-january-fed-rate-hike-what-s-driving-it"
-  },
-  {
-   "title": "Weekly Siegel Commentary: Stocks Find Their Footing",
-   "src": "WisdomTree",
-   "url": "https://resources.wisdomtree.com/weekly-siegel-commentary/"
-  },
-  {
-   "title": "Berkshire Hathaway becomes 10% owner of Delta Air Lines",
-   "src": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/berkshire-delta-stake-above-10-percent/"
+   "title": "US-China curbs threaten chip equipment revenue",
+   "src": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262361057-us-china-curbs-threaten-chip-equipment-revenue-tradingkey"
   }
  ]
 }
