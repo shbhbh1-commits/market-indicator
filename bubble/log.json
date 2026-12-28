@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T22:04:25.517518Z",
+ "at": "2026-12-28T02:08:00.288256Z",
  "log": [
   "HTTP 403 https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
   "FINRA 실패 → FRED 대체 'NoneType' object has no attribute 'text'",
