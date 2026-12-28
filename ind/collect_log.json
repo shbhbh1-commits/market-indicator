@@ -65,7 +65,7 @@
   "err": [
    "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=854232 (Caused b",
    "중국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=CN&hsSgn=854232 (Caused",
-   "대만: 시간 예산 초과로 건너뜀 (last: None)",
+   "대만: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=TW&hsSgn=854232 (Caused",
    "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=854232 (Caused"
   ],
   "kept_prev": [
@@ -97,7 +97,7 @@
  "xfmr_exp": {
   "ok": [],
   "err": [
-   "미국: 시간 예산 초과로 건너뜀 (last: None)",
+   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8504 (Caused b",
    "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8504 (Caused by "
   ],
   "kept_prev": [
@@ -110,7 +110,7 @@
   "ok": [],
   "err": [
    "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8544 (Caused by ",
-   "미국: 시간 예산 초과로 건너뜀 (last: None)"
+   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8544 (Caused b"
   ],
   "kept_prev": [
    "미국",
@@ -133,7 +133,7 @@
  "ship_exp": {
   "ok": [],
   "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: None)"
+   "전체: 시간 예산 초과로 건너뜀 (last: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with)"
   ],
   "kept_prev": [
    "신호",
@@ -143,8 +143,8 @@
  "car_exp": {
   "ok": [],
   "err": [
-   "전체: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=&hsSgn=8703 (Caused by ",
-   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8703 (Caused b"
+   "전체: 시간 예산 초과로 건너뜀 (last: None)",
+   "미국: 시간 예산 초과로 건너뜀 (last: None)"
   ],
   "kept_prev": [
    "미국",
@@ -156,7 +156,7 @@
   "ok": [],
   "err": [
    "전체: 시간 예산 초과로 건너뜀 (last: None)",
-   "미국: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1220000/nitemtrade/getNitemtradeList?serviceKey=***&strtYymm=202512&endYymm=202611&cntyCd=US&hsSgn=8708 (Caused b"
+   "미국: 시간 예산 초과로 건너뜀 (last: None)"
   ],
   "kept_prev": [
    "미국",
@@ -167,7 +167,7 @@
  "battery_exp": {
   "ok": [],
   "err": [
-   "전체: 시간 예산 초과로 건너뜀 (last: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with)",
+   "전체: 시간 예산 초과로 건너뜀 (last: None)",
    "미국: 시간 예산 초과로 건너뜀 (last: None)"
   ],
   "kept_prev": [
@@ -508,17 +508,12 @@
  "jp_inbound": {
   "ok": [
    "총수",
+   "한국",
+   "중국",
    "대만",
    "미국"
   ],
-  "err": [
-   "한국: partially initialized module 'openpyxl' has no attribute 'Workbook' (most likely due to a circular import)",
-   "중국: partially initialized module 'openpyxl' has no attribute 'Workbook' (most likely due to a circular import)"
-  ],
-  "kept_prev": [
-   "한국",
-   "중국"
-  ]
+  "err": []
  },
  "usdjpy": {
   "ok": [],
@@ -627,6 +622,6 @@
    "폐골판지(8개 권역 평균)"
   ]
  },
- "_run": "2026-12-28T01:27:13Z",
+ "_run": "2026-12-28T22:23:27Z",
  "_hs_leaf": {}
 }
