@@ -2,15 +2,15 @@
  {
   "mkt": "US",
   "name": "미국",
-  "score": 5.0,
-  "quant": 5.0,
+  "score": 4.0,
+  "quant": 4.0,
   "qual": 0,
-  "raw": 5,
+  "raw": 4,
   "raw_max": 12,
   "n_ok": 6,
   "n_all": 6,
-  "phase": "주의",
-  "budget": "70~80%",
+  "phase": "정상",
+  "budget": "100%",
   "asof": "2026-12-28"
  },
  {
