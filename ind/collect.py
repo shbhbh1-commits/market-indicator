@@ -16,16 +16,36 @@ MONTHS = 40
 LOG = {}
 T0 = time.time(); BUDGET = float(os.environ.get('IND_BUDGET_MIN', '30')) * 60   # 작업 제한(40분) 전에 결과를 쓰도록: 예산을 넘기면 남은 요청은 바로 실패 처리
 
+HOSTFAIL = {}; HOST_LOCK = threading.Lock(); HOST_TRIP = 3   # 같은 호스트가 연결 단계에서 연속 3번(재시도 포함) 실패하면 남은 요청은 즉시 실패 → 다른 지표의 시간 예산 보호
+
+def _host(url): return re.sub(r'^https?://([^/]+).*$', r'\1', url)
+
+def _cause(e):  # 연결 오류의 근본 원인을 짧게 (URL·키 제외)
+    m = re.findall(r'(NameResolutionError|ConnectTimeoutError|ReadTimeoutError|ConnectionResetError|RemoteDisconnected|ConnectionRefusedError|SSLError|ProxyError|Connection refused|timed out|Name or service not known|Temporary failure in name resolution|Connection reset by peer)', repr(e))
+    return type(e).__name__ + (f'({m[-1]})' if m else '')
+
 def get(url, params=None, timeout=(15, 90), tries=3):
-    last = None
+    last = None; h = _host(url)
+    with HOST_LOCK: nf = HOSTFAIL.get(h, 0)
+    if nf >= HOST_TRIP: raise RuntimeError(f'{h} 연결 불가로 생략 (연속 {nf}회 연결 실패)')
+    conn = False
     for a in range(tries):
         left = BUDGET - (time.time() - T0)
         if left < 20: raise RuntimeError(f'시간 예산 초과로 건너뜀 (last: {str(last)[:80]})')
         timeout = (timeout[0], min(timeout[1], left)) if isinstance(timeout, tuple) else min(timeout, left)
         try:
-            r = requests.get(url, params=params, headers=UA, timeout=timeout); r.raise_for_status(); return r
+            r = requests.get(url, params=params, headers=UA, timeout=timeout); r.raise_for_status()
+            with HOST_LOCK: HOSTFAIL[h] = 0
+            return r
         except Exception as e:
-            last = e; time.sleep(3 + 5 * a)
+            last = e; conn = isinstance(e, (requests.exceptions.ConnectionError, requests.exceptions.Timeout))
+            if conn:
+                with HOST_LOCK:
+                    if HOSTFAIL.get(h, 0) >= HOST_TRIP: break
+            time.sleep(3 + 5 * a)
+    if conn:
+        with HOST_LOCK: HOSTFAIL[h] = HOSTFAIL.get(h, 0) + 1
+        raise RuntimeError(f'{h} 연결 실패: {_cause(last)}')
     raise RuntimeError(re.sub(r'(apiKey|serviceKey|api_key)=[^&\s]+', r'\1=***', str(last))[:200])
 
 def ym(s):  # 'YYYYMM' / 'YYYY.MM' / 'YYYY-MM' -> 'YYYY-MM'
