@@ -100,7 +100,7 @@ for r in I:
     if not a: issues.append({'level': '정보', 'where': nm, 'what': '수집된 값 없음'}); continue
     age = (TODAY - dt.date.fromisoformat(a if len(a) == 10 else a + '-01')).days
     if nr and (TODAY - dt.date.fromisoformat(nr)).days > 3: issues.append({'level': '경고', 'where': nm, 'what': f'발표 예정일 {nr} 지남(값 {a})'})
-    elif age > (30 if len(a) == 10 else 120): issues.append({'level': '경고', 'where': nm, 'what': f'최근 값 {a} — {age}일 전'})
+    elif age > (30 if len(a) == 10 else 485 if '연간' in (r.get('basis') or '') else 120): issues.append({'level': '경고', 'where': nm, 'what': f'최근 값 {a} — {age}일 전'})
 out = {'checked_at': NOW.strftime('%Y-%m-%d %H:%M KST'), 'n_issues': len([i for i in issues if i['level'] != '정보']), 'issues': issues, 'ok': ok}
 json.dump(out, open('dash/health.json', 'w'), ensure_ascii=False, indent=1)
 print(out['n_issues'], 'issues'); [print(' ', i) for i in issues]
