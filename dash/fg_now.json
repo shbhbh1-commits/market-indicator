@@ -1,12 +1,12 @@
 [
  {
   "indicator": "종합 지수",
-  "score": 54.3,
+  "score": 49.2,
   "rating": "중립"
  },
  {
   "indicator": "시장 모멘텀(S&P500 vs 125일선)",
-  "score": 18.4,
+  "score": 17.6,
   "rating": "극단적 공포"
  },
  {
@@ -16,12 +16,12 @@
  },
  {
   "indicator": "시장 폭(상승-하락 거래량)",
-  "score": 63.4,
+  "score": 73.6,
   "rating": "탐욕"
  },
  {
   "indicator": "풋/콜 옵션",
-  "score": 98,
+  "score": 83.6,
   "rating": "극단적 탐욕"
  },
  {
@@ -31,12 +31,12 @@
  },
  {
   "indicator": "정크본드 수요",
-  "score": 15.2,
+  "score": 16.6,
   "rating": "극단적 공포"
  },
  {
   "indicator": "안전자산 수요(주식 vs 국채)",
-  "score": 82.8,
-  "rating": "극단적 탐욕"
+  "score": 50.6,
+  "rating": "중립"
  }
 ]

@@ -1,5 +1,44 @@
 [
  {
+  "id": "dalio-ai-1228",
+  "date": "2026-12-28",
+  "name": "레이 달리오",
+  "role": "브리지워터 어소시에이츠 창업자",
+  "stance": "경계",
+  "topic": "‘인류가 새로운 종을 발명했다’…AI는 스스로의 마음을 가진 듯, 인류가 어떻게 될지 걱정",
+  "summary": "달리오는 서브스택 글에서 AI가 사람보다 더 똑똑하고 강력해질 ‘새로운 종’이 될 가능성이 크다며, 지구에 살았던 종의 99%가 멸종했다는 점을 상기시켰습니다. 인류가 선악의 감각을 잃어 ‘혹독한 대가’를 치를 수 있다고 썼습니다. 시장 숫자를 제시한 글은 아니며, AI 에이전트의 자율성이 커지는 데 대한 장기적 우려입니다.",
+  "check": "보도",
+  "src": "Fortune",
+  "url": "https://fortune.com/article/ray-dalio-ai-predictions-2027-human-extinction-ai-new-species-agents-openai-anthropic-cybersecurity/",
+  "channel": "본인 서브스택 글(12/28) → Fortune 12/29 보도"
+ },
+ {
+  "id": "eisman-ai-1228",
+  "date": "2026-12-28",
+  "name": "스티브 아이스만",
+  "role": "‘빅쇼트’ 투자자, 팟캐스트 「The Real Eisman Playbook」 진행",
+  "stance": "경계",
+  "topic": "‘AI가 맞아도 큰돈을 잃을 수 있다’…인터넷은 세상을 바꿨지만 나스닥은 80% 가까이 빠졌다",
+  "summary": "아이스만은 12/23 팟캐스트에서 인터넷이 사기가 아니었고 실제로 세상을 장악했지만, 거품이 꺼질 때 나스닥은 80% 가까이 떨어졌다고 상기시켰습니다. 기술의 성공과 투자 수익은 별개라는 경고입니다. 보도는 QQQ·S&P500 ETF·타깃데이트펀드를 함께 가진 은퇴자가 같은 AI 베팅을 세 번 들고 있을 수 있다고 덧붙였습니다(비중 수치는 24/7 Wall St. 집계).",
+  "check": "보도",
+  "src": "24/7 Wall St.(AOL 게재)",
+  "url": "https://www.aol.com/articles/big-short-investor-steve-eisman-000717000.html",
+  "channel": "팟캐스트 「The Real Eisman Playbook」 12/23 회차"
+ },
+ {
+  "id": "burry-burst-1229",
+  "date": "2026-12-29",
+  "name": "마이클 버리",
+  "role": "전 사이언 에셋 매니지먼트 대표",
+  "stance": "비관",
+  "topic": "‘AI 버블은 터졌다’…AI 인프라 투자 정점을 1년 안으로 앞당겨, 엔비디아 일부 숏은 이익 실현",
+  "summary": "구루포커스 보도에 따르면 버리는 AI 인프라 설비투자가 1년 안에 정점을 찍을 것이라며 기존 ‘1~2년’ 전망을 앞당겼고, 엔비디아가 자사 칩을 사는 회사에 투자하는 구조와 젠슨 황 의존도를 비판했습니다. 일부 엔비디아 숏 포지션을 이익을 내고 정리했다고도 전했습니다. 다만 원 출처와 직접 인용이 없는 자동 생성 기사여서, 12/21 ‘엔비디아 포지션 없음’ 발언과의 관계는 확인되지 않습니다.",
+  "check": "미확인",
+  "src": "GuruFocus",
+  "url": "https://www.gurufocus.com/news/9274036/nvda-michael-burry-says-ai-bubble-has-burst",
+  "channel": "구루포커스 자동 기사(원 출처 미기재)"
+ },
+ {
   "id": "kass-2027-1228",
   "date": "2026-12-28",
   "name": "더그 카스",
@@ -765,19 +804,6 @@
   "src": "TheStreet Pro(Doug's Daily Diary)",
   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-01#dell-comments-1796153100",
   "channel": "본인 일지"
- },
- {
-  "id": "ackman-bullrun-1129",
-  "date": "2026-11-29",
-  "name": "빌 애크먼",
-  "role": "퍼싱스퀘어 CEO",
-  "stance": "강세(연말 랠리)",
-  "topic": "‘2026년 마무리는 강세장’…12/9 인상 뒤 헤지펀드가 다시 매수할 것",
-  "summary": "애크먼은 X에 12월 9일 0.25%p 인상은 예상하지만 워시 의장이 공격적이지 않을 것이라며, 디레버리징한 헤지펀드들이 ‘워시가 안심 신호를 주면’ 매수자로 돌아올 것이라고 썼습니다. 기업 이익이 견조하고 밸류에이션이 “pretty cheap”하다며 “positioned for a bull run as we finish 2026”라고 했습니다. 1주일 전엔 연준 인상이 침체를 부를 수 있다고 경고했으나, 이번엔 시장 전망을 강세로 내놨습니다(퍼싱스퀘어의 신규 매수 언급은 없음).",
-  "check": "보도",
-  "src": "CNBC 보도(24/7 Wall St.·Stocktwits 인용)",
-  "url": "https://247wallst.com/investing/2026/11/30/bill-ackman-sees-bull-run-to-end-2026-as-stocks-look-pretty-cheap-his-fund-had-over-6-billion-in-these-3-tech-stocks/",
-  "channel": "SNS(X)"
  },
  {
   "id": "burry-generals-1130",

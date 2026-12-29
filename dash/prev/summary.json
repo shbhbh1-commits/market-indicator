@@ -1,16 +1,16 @@
 [
  {
-  "asof": "2026-12-25 07:31 KST",
+  "asof": "2026-12-29 07:31 KST",
   "n_oversold": 0,
   "n_total": 34,
-  "vix": 14.82,
-  "vix_ratio": 0.792,
+  "vix": 15.43,
+  "vix_ratio": 0.845,
   "vix_state": "정상",
-  "sox_rsi": 50.8,
-  "sox_d1": -0.9,
-  "spx_rsi": 57.1,
-  "kospi_rsi": 50.6,
-  "kospi_d1": 0.4,
+  "sox_rsi": 51.8,
+  "sox_d1": 0.8,
+  "spx_rsi": 56.4,
+  "kospi_rsi": 47.2,
+  "kospi_d1": -2.0,
   "n_events": 20,
   "cnn_fg": 54.3,
   "cnn_fg_prev": 48.7,
@@ -18,6 +18,7 @@
   "cnn_fg_month": 11.0,
   "cnn_fg_year": 58.0,
   "cnn_fg_rating": "중립",
-  "cnn_fg_asof": "2026-12-24T22:13:24+00:00"
+  "cnn_fg_asof": "2026-12-24T22:13:24+00:00",
+  "cnn_note": "12/29 미갱신: CNN API 10회 시도 모두 접근 거부(권한 확인 응답 없음) — 12/24 종가 기준 값 유지"
  }
 ]
