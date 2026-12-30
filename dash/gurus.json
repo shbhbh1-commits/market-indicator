@@ -1,5 +1,31 @@
 [
  {
+  "id": "druck-1230",
+  "date": "2026-12-25",
+  "name": "스탠리 드러켄밀러",
+  "role": "듀케인 패밀리오피스 회장",
+  "stance": "관망",
+  "topic": "‘나는 지금 플레이하지 않는다’…3분기에 AMD·알파벳 등 48종목 전량 매도, 롱·숏은 ‘대략 균형’",
+  "summary": "11월 모건스탠리 인터뷰에서 롱과 숏 베팅이 대략 균형이라며 사실상 시장 방향에 베팅하지 않고 있다고 밝혔습니다. 3분기 13F에서는 AMD·알파벳을 포함해 48개 종목을 전량 정리했고, 24/7 월스트리트는 9월 말 이후 AMD −21%·알파벳 −15%라고 집계했습니다. 2000년 3월 기술주 60억 달러를 샀다가 6주 만에 30억 달러를 잃은 경험이 함께 소개됐습니다.",
+  "check": "보도",
+  "src": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/25/stanley-druckenmiller-bought-6-billion-of-tech-stocks-in-march-2000-and-lost-3-billion-in-6-weeks-in-2026-he-sold-out-of-amd-and-alphabet-before-ai-stocks-fell-and-says-im-not-playing",
+  "channel": "11월 모건스탠리 인터뷰·3분기 13F → 24/7 Wall St. 12/25 보도"
+ },
+ {
+  "id": "druck-loeb-oninvest-1229",
+  "date": "2026-12-29",
+  "name": "스탠리 드러켄밀러 · 대니얼 로브",
+  "role": "듀케인 패밀리오피스 · 서드포인트",
+  "stance": "경계",
+  "topic": "2027년 대가 전망 모음 — 드러켄밀러 ‘하반기 미국 경기 실망 배제 못 해’, 로브 ‘신용시장 조정 가능, 2020년 3월급 기회’",
+  "summary": "온인베스트가 정리한 2027년 대가 전망에서 드러켄밀러는 2027년 하반기 미국 경기 실망 가능성을 배제하지 않았습니다. 로브는 11월 3분기 서한에서 신용시장 조정 가능성을 경고하며 2020년 3월에 견줄 매수 기회가 올 수 있다고 봤습니다. 2차 정리 기사라 개별 발언 날짜는 원문 확인이 필요합니다.",
+  "check": "보도",
+  "src": "Oninvest",
+  "url": "https://en.oninvest.com/article/2027-no-illusions-key-predictions-and-warnings-from-investment-gurus",
+  "channel": "유튜브 인터뷰·3분기 투자자 서한 → Oninvest 12/29 정리"
+ },
+ {
   "id": "dalio-ai-1228",
   "date": "2026-12-28",
   "name": "레이 달리오",
@@ -637,19 +663,6 @@
   "channel": "매매 공시"
  },
  {
-  "id": "burry-tsla-1130",
-  "date": "2026-11-30",
-  "name": "마이클 버리",
-  "role": "사이언 창업자",
-  "stance": "거리두기",
-  "topic": "테슬라·스페이스X 합병에 ‘끼고 싶지 않다’",
-  "summary": "서브스택에서 합병 거래에 관여하지 않겠다고 밝혔습니다. 일주일 뒤 합병 협상이 끝나며 테슬라는 하루 10% 넘게 빠졌습니다.",
-  "check": "보도",
-  "src": "Yahoo Finance(Stocktwits)",
-  "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-wants-no-part-014259154.html",
-  "channel": "서브스택"
- },
- {
   "id": "damodaran-1201",
   "date": "2026-12-01",
   "name": "애스워스 다모다란",
@@ -767,19 +780,6 @@
   "channel": "성명"
  },
  {
-  "id": "eisman-ai60-1130",
-  "date": "2026-11-30",
-  "name": "스티브 아이스먼",
-  "role": "전 뉴버거버먼 운용역('빅쇼트' 실제 인물)",
-  "stance": "경계(AI 집중 리스크)",
-  "topic": "‘S&P500을 사는 건 60%가 AI 베팅’…현금 태우는 AI 연구소 두 곳이 가장 약한 고리",
-  "summary": "아이스먼은 팟캐스트 ‘The Weekly Wrap’에서 데이터센터에 돈을 대는 은행·전력·장비주까지 포함하면 S&P500 시가총액의 최소 60%가 AI 지출에 묶여 있다고 추정했습니다. 오픈AI·앤트로픽의 컴퓨팅 약정이 합쳐 약 2조 달러, 2026년 AI 설비투자가 8,500억 달러로 미국 성장의 절반 이상일 수 있다며 “지출이 완전히 멈추면 즉시 침체”라고 했습니다. 방송일은 기사에 명시되지 않았고 시장 데이터는 11/25 기준입니다.",
-  "check": "보도",
-  "src": "BigGo Finance(팟캐스트 요약)",
-  "url": "https://finance.biggo.com/news/a92f1159-58d5-469e-8ad5-7645004eb4cf",
-  "channel": "팟캐스트"
- },
- {
   "id": "ellerbroek-defensive-1201",
   "date": "2026-12-01",
   "name": "제드 엘러브룩",
@@ -804,19 +804,6 @@
   "src": "TheStreet Pro(Doug's Daily Diary)",
   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-01#dell-comments-1796153100",
   "channel": "본인 일지"
- },
- {
-  "id": "burry-generals-1130",
-  "date": "2026-11-30",
-  "name": "마이클 버리",
-  "role": "전 사이언 애셋 설립자",
-  "stance": "방어주 약세·선별 롱",
-  "topic": "‘시장의 장군들’ 공매도…애플·코스트코·JP모건 등 10종목 숏, 크라우드스트라이크·팔로알토도 예고",
-  "summary": "버리는 서브스택 글 ‘Big, Safe Stocks? Ranking the Stock Market's Generals’에서 하락장에서 버티다 늦게 무너지는 평판 좋은 대형 방어주(‘장군’)가 고평가됐다며 코스트코·애플·JP모건·GE에어로스페이스·코카콜라·신타스·모건스탠리·웨이스트커넥션스·아폴로·아레스 공매도를 공개했습니다. 애플은 2027년 여름 만기, 아폴로·모건스탠리는 2029년 초 만기 풋을 샀고, 크라우드스트라이크·팔로알토는 더 나은 진입 시점에 숏할 계획입니다. 반면 룰루레몬·어도비·조에티스·몰리나·스프라우츠·빌드어베어·메르카도리브레는 추가 매수했고 현금은 10~15% 수준이라고 전해졌습니다.",
-  "check": "원문",
-  "src": "버리 서브스택(본문 일부 유료) · Stocktwits",
-  "url": "https://michaeljburry.substack.com/p/big-safe-stocks-ranking-the-stock",
-  "channel": "기고(서브스택)"
  },
  {
   "id": "qs-2026-11-09-0",
