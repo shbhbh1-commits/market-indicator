@@ -14,7 +14,7 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 TODAY = dt.date.today()
 MONTHS = 40
 LOG = {}
-T0 = time.time(); BUDGET = float(os.environ.get('IND_BUDGET_MIN', '30')) * 60   # 작업 제한(40분) 전에 결과를 쓰도록: 예산을 넘기면 남은 요청은 바로 실패 처리
+T0 = time.time(); BUDGET = float(os.environ.get('IND_BUDGET_MIN', '36')) * 60   # 작업 제한(45분) 전에 결과를 쓰도록: 예산을 넘기면 남은 요청은 바로 실패 처리
 
 HOSTFAIL = {}; HOST_LOCK = threading.Lock(); HOST_TRIP = 3   # 같은 호스트가 연결 단계에서 연속 3번(재시도 포함) 실패하면 남은 요청은 즉시 실패 → 다른 지표의 시간 예산 보호
 
