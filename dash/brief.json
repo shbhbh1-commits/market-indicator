@@ -1,105 +1,115 @@
 {
- "date": "2026-12-31",
- "session": "2026-12-30(수) 미국 정규장",
- "headline": "FOMC 의사록 ‘거의 모두 추가 인상’ 경계 속 기술주 매도 — S&P500 −0.8%·다우 5만 선 이탈, 3거래일 연속 하락",
- "lead": "연말 얇은 거래 속에 기술주가 하락을 이끌어 S&P500(−0.8%)·나스닥(−0.8%)·다우(−1%)·러셀2000(−1.5%)이 모두 사흘째 내렸습니다. 장 마감 2시간 전 나온 12월 FOMC 의사록은 ‘거의 모든 참석자’가 추가 인상을 적절하다고 본 매파적 내용이었고, 1/1 대중 AI 칩 수출통제법 발효를 앞둔 반도체(SOX −1.5%)와 엔비디아(−2.5%)가 약했습니다. 반대로 구글 제미나이 코드 탈취 여파로 사이버보안주가 급등했고, 유가는 미 원유재고 깜짝 증가로 3% 안팎 급락했습니다.",
+ "date": "2027-01-01",
+ "session": "2026-12-31(목) 미국 정규장",
+ "headline": "유가 7% 급등(대이란 공습 우려)·10년물 5.21% — 4거래일 연속 하락으로 2026 마감, S&P500 연간 +6.1%",
+ "lead": "올해 마지막 거래일에 브렌트유가 7% 넘게 뛰고 미 10년물 금리가 하루 15bp 올라 5.21%가 되면서 S&P500(−0.90%)·나스닥(−0.96%)·다우(−0.88%)·러셀2000(−0.90%)이 모두 나흘째 내렸습니다. 정제 구리 15% 관세 발표로 구리 광산주는 급등했지만 연료비 부담이 큰 항공·크루즈주가 급락했고, 11개 업종 중 에너지만 올랐습니다. S&P500은 4개월 연속 월간 하락 끝에 연간 +6.1%로 2022년 이후 가장 약한 해를 마쳤습니다.",
  "moves": [
   {
    "name": "S&P500",
-   "chg": "−0.8%",
-   "note": "7,331.44(−61.96) · 3거래일 연속 하락, 주간 −1.3%, 연초 대비 +7.1%"
+   "chg": "−0.90%",
+   "note": "7,265.61(−65.83) · 4거래일 연속 하락, 주간 −2.2%, 12월 −1.08%, 2026년 +6.1%"
   },
   {
    "name": "나스닥",
-   "chg": "−0.8%",
-   "note": "24,729.82(−206.51) · 나스닥100 −0.7%(27,555.18, 야후 종가)"
+   "chg": "−0.96%",
+   "note": "24,493.17(−236.65) · 2026년 +5.4% · 나스닥100 27,264.36(야후 종가)"
   },
   {
    "name": "다우",
-   "chg": "−1%",
-   "note": "49,962.51(−493.43) · 5만 선 아래로"
+   "chg": "−0.88%",
+   "note": "49,520.78(−441.73) · 12월 −2.56%, 2026년 +3%"
   },
   {
    "name": "러셀2000",
-   "chg": "−1.5%",
-   "note": "2,645.17(−41.16) · 주간 −2.1%"
+   "chg": "−0.90%",
+   "note": "2,621.44 · 주간 −3%, 2026년 +5.6%"
   },
   {
    "name": "필라델피아 반도체(SOX)",
-   "chg": "−1.5%",
-   "note": "9,491.35(야후 종가) · 엔비디아 −2.5%, 마이크론 −2.0%, 브로드컴 −1.1%, AMD −0.8%(야후 종가)"
+   "chg": "−1.6%",
+   "note": "야후 종가 기준 · 마이크론 −2.61%, 브로드컴 −1.74%, AMD −1.41%, 엔비디아 −1.33%"
   },
   {
    "name": "미 10년물",
-   "chg": "약 −1bp",
-   "note": "약 5.05~5.06% · 전날 7년물 입찰 부진 뒤 소폭 안정"
+   "chg": "+15bp",
+   "note": "5.21%(전일 5.06%) · 연말 기준 1999년 이후 최고"
   },
   {
-   "name": "WTI·브렌트",
-   "chg": "−3.3% · −2.6%",
-   "note": "76.36달러 · 87.03달러 — 미 원유재고 +500만 배럴(예상 −210만)"
+   "name": "브렌트·WTI",
+   "chg": "+7.13% · +5.91%",
+   "note": "90.33달러 · 80.87달러 — 2026년 브렌트 +48%"
   },
   {
-   "name": "코스피(12/30)",
-   "chg": "−1.16%",
-   "note": "5,177.80 · 삼성전자·SK하이닉스 약 −3%, 코스닥 +2.27%(779.11)"
+   "name": "코멕스 구리",
+   "chg": "+10.06%",
+   "note": "파운드당 6.031달러 — 정제 구리 15% 관세(1/1 발효)"
+  },
+  {
+   "name": "금 현물",
+   "chg": "+1.49%",
+   "note": "3,586.20달러"
+  },
+  {
+   "name": "VIX",
+   "chg": "+5.2%",
+   "note": "17.69 · VIX/VIX3M 0.893(콘탱고)"
   }
  ],
- "movers": "2026-12-30(수) 하락: 엔비디아 −2.5%, 알파벳 −1.2%(AP), 램리서치 −3.0%·AMAT −2.3%·마이크론 −2.0%(야후 종가), 페르미(FRMI) −17.8%(클라우드 전대 계약에 조건부 종료일, 장중). 상승: 루브릭 +8.7%·센티넬원 +7.5%·옥타 +4.4%·지스케일러 +3.2%·크라우드스트라이크 +3.1%·포티넷 +2.6%·팔로알토 +2.5%(사이버보안, 장중 15:06 ET 기준), 아이온큐 +6.7%, 스냅 +4.1%(38개 주와 약 3.5억 달러 합의). 11개 업종 SPDR 모두 하락(장중).",
+ "movers": "2026-12-31(목) 상승: 프리포트 +12.53%, 허드베이 +13.05%, 아이반호 일렉트릭 +16.67%, 에로 코퍼 +4.99%, 서던코퍼 +4.53%(구리 관세), 엑슨 +1.19%·셰브런 +1.29%(유가보다 훨씬 덜 오름), 스트래티지 +2.69%. 하락: 제트블루 −13.13%, 프런티어 −10.29%, 노르웨지안 크루즈 −5.06%, 유나이티드 −4.21%, 카니발 −4.00%(유가), 앤트로픽 −5.65%, 마이크론 −2.61%·브로드컴 −1.74%·AMD −1.41%·엔비디아 −1.33%. 업종: 에너지(XLE) +0.11%만 상승, 산업재 −1.49%·기술 −1.37%·부동산 −1.33%(StockTitan, CNBC 데이터).",
  "drivers": [
   {
    "rank": 1,
    "weight": "핵심",
-   "title": "12월 FOMC 의사록: ‘거의 모든 참석자’ 추가 인상 적절",
-   "detail": "12/8~9 회의 의사록에서 거의 모든 참석자가 기본 전망상 추가 인상이 적절할 것이라 봤고, 다수가 기업의 가격 결정 방식 변화로 고물가가 굳어질 수 있다고 우려했습니다. 1/26~27 회의 0.25%p 인상 확률은 85%(CME 페드워치)입니다.",
-   "path": "추가 인상 사이클 확인 → 할인율 부담 지속 → 고PER 기술주·소형주(러셀 −1.5%) 동반 약세",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "title": "대이란 추가 공습 우려로 유가 급등(브렌트 +7.13%)",
+   "detail": "이란군은 밤사이 호르무즈 해협 인근에서 선박 7척이 기뢰에 맞았다고 주장했고, 미국 정부가 이란에 대한 군사 행동 재개를 검토한다는 보도가 나왔습니다. 12월 한 달 피격 선박은 22척(합동해상정보센터 집계)으로 집계됐고, 이란 외무장관은 위협하지 말라고 맞섰습니다.",
+   "path": "공급 차질 우려 → 유가 급등 → 인플레이션 기대·금리 상승 + 항공·크루즈 연료비 충격 → 지수 하락",
+   "src": "StockTitan(AFP 인용)·Motley Fool",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
    "check": "보도"
   },
   {
    "rank": 2,
    "weight": "핵심",
-   "title": "대중 AI 칩 수출통제법 1/1 발효 앞둔 반도체 약세",
-   "detail": "트럼프 대통령이 서명 없이 법률화를 허용한 수출통제현대화법(ECMA)이 1/1 발효돼 최첨단 AI 칩의 중국 수출 허가가 금지됩니다. 엔비디아 −2.5%, SOX −1.5%로 전날(SOX −1.94%)에 이어 이틀째 약세였습니다.",
-   "path": "중국 매출 기대 축소 + 연휴 전 위험 축소 → AI 반도체 → 장비주(램리서치 −3.0%)로 확산",
-   "src": "CBS News·AP via Yahoo",
-   "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+   "title": "10년물 5.21%로 급등 — 연준 추가 인상 경계",
+   "detail": "전날 FOMC 의사록에서 대부분 위원이 추가 인상을 예상한 데 이어 유가 급등이 겹쳐 10년물이 5.06%에서 5.21%로 올랐습니다. 연말 기준 1999년 이후 최고이며, 와튼스쿨 시겔 교수는 2027년 연준이 얼마나 더 올릴지가 관건이라고 말했습니다.",
+   "path": "장기금리 상승 → 할인율 상승 → 기술(XLK −1.37%)·부동산(−1.33%) 등 금리 민감 업종 약세",
+   "src": "StockTitan(미 재무부 수치)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
    "check": "보도"
   },
   {
    "rank": 3,
    "weight": "배경",
-   "title": "연말 얇은 거래량과 ‘산타 랠리’ 실종",
-   "detail": "AP는 거래량이 적은 가운데 기술주 중심의 광범위한 매도가 나왔다고 전했고, S&P500은 4개월 연속 월간 하락을 앞두고 있습니다. 전날에는 S&P500 50일선이 200일선 아래로 내려가는 데드크로스가 나타났습니다.",
-   "path": "얇은 유동성 → 작은 매도에도 지수 변동 확대 → 기술적 신호(데드크로스)가 추세 추종 매도 자극",
-   "src": "AP via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+   "title": "정제 구리 15% 관세(1/1 발효, 2028년 30%)",
+   "detail": "트럼프 대통령이 12/30 정제 구리 수입에 15% 관세를 발표했습니다. 2025년 8월 반제품 구리 50% 관세 때 빠졌던 품목이며 광석·정광·스크랩은 제외됩니다. 코멕스 구리가 10% 뛰며 미국 광산주는 급등했지만 산업재(−1.49%)가 가장 약한 업종이었습니다.",
+   "path": "수입 원자재 비용 상승 → 산업재·제조업 이익 전망 하향, 미국 내 생산자(광산)로 자금 이동",
+   "src": "StockTitan(로이터·백악관 인용)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
    "check": "보도"
   },
   {
    "rank": 4,
    "weight": "배경",
-   "title": "구글 제미나이 코드 탈취 → 보안주 급등·알파벳 약세",
-   "detail": "구글이 12/29 침입자가 제미나이 모델 2종의 코드를 복사했다고 밝힌 뒤, 도난 AI 코드가 사이버무기로 쓰일 수 있다는 우려가 커졌습니다. 알파벳은 이틀째 내렸고(−1.2%) 루브릭·센티넬원 등 보안주는 급등했습니다.",
-   "path": "AI 보안 리스크 부각 → 보안 지출 수혜주로 자금 이동, 빅테크 신뢰도 할인",
-   "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+   "title": "대중 AI 칩 수출통제법 1/1 발효",
+   "detail": "서명 없이 법률이 된 칩 수출통제법이 1/1 발효됩니다. 첨단 AI 칩 위치 추적 의무, 수출 규정 변경에 대한 의회 검토 확대, 네덜란드·일본 등 동맹국의 대중 장비 판매 제한 압박을 담고 있습니다. 반도체는 사흘째 약했습니다.",
+   "path": "중국 매출 기대 축소·맞대응(희토류) 우려 → AI 반도체·장비주 할인",
+   "src": "AJOT(로이터 해설)·StockTitan",
+   "url": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law",
    "check": "보도"
   },
   {
    "rank": 5,
    "weight": "배경",
-   "title": "유가 급락: 미 원유재고 500만 배럴 깜짝 증가",
-   "detail": "EIA 주간 재고가 예상(−210만 배럴)과 달리 500만 배럴 늘어 WTI −3.3%, 브렌트 −2.6%였습니다. 에너지 업종은 원유보다 덜 빠졌습니다(셰브런 −1.0%, 엑슨 −0.7%).",
-   "path": "공급 과잉 전망 강화 → 인플레이션 기대 완화 요인이지만 의사록의 매파 기조가 이를 상쇄",
-   "src": "StockAnalysis(Reuters 인용)",
-   "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/",
+   "title": "연말 얇은 거래와 4개월 연속 월간 하락",
+   "detail": "독일·이탈리아 등 일부 시장이 휴장한 얇은 연말 장에서 매도가 이어졌고, S&P500은 4개월 연속 월간 하락(AP 집계 2011년 이후 최장)으로 해를 마쳤습니다. 신규 실업수당 청구는 18.8만 건(예상 19만)으로 노동시장은 탄탄했습니다.",
+   "path": "얇은 유동성 → 작은 매도에도 변동 확대, 강한 고용 → 인상 기대 유지",
+   "src": "AP via Yahoo Finance·StockTitan",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
    "check": "보도"
   }
  ],
- "rates_note": "판정: 금리(연준 추가 인상 기대)발 멀티플 조정 + 정책(칩 법) 악재, 신용발 아님. 미 10년물은 약 5.05~5.06%로 전날보다 소폭 내렸지만 10년 실질금리 2.89%(liq_summary)로 높은 수준이 유지됐습니다. 이날은 나스닥(−0.8%)과 다우(−1%)가 비슷하게 빠지고 러셀2000(−1.5%)이 더 약해 ‘기술주만의 조정’보다 연준 경계에 따른 전반적 위험 축소에 가까웠고, 11개 업종이 모두 내려 방어 업종 강세도 없었습니다. HY 스프레드 351bp·IG 96bp는 경보 구간 표시지만 HYG/IEF 1개월 +1.3%로 평온합니다. 장단기 금리차: 미국 10−2년 +22bp·10−3개월 +60bp(신호 없음), 한국 10−2년 +6.1bp ‘역전까지 6bp(근접)’ 유지, 10−3년 +17bp.",
- "dash_read": "CNN 공포탐욕 44.4(공포, 전일 49.2·1주 전 51.7·1달 전 30.0·1년 전 46.1)로 중립에서 공포로 내려왔습니다. 하위지표는 여전히 엇갈립니다 — 모멘텀 15·정크본드 수요 13.2는 ‘극단적 공포’, 안전자산 수요 40.2 ‘공포’인 반면 시장 폭 74·풋/콜 67.4는 ‘탐욕’입니다. 풋/콜이 전일 83.6(극단적 탐욕)에서 내려와 헤지 수요가 조금 늘기 시작했습니다. VIX 16.82, VIX/VIX3M 0.88(콘탱고), SKEW 149.1(꼬리위험 프리미엄 높음), MOVE 88.6(평온). RSI 30 미만 과매도 0개(34개 중).",
+ "rates_note": "판정: 금리·유가(인플레이션 기대)발 멀티플 조정 + 정책(관세·칩 법) 충격, 신용발 아님. 미 10년물이 하루 15bp 올라 5.21%(연말 기준 1999년 이후 최고)였고 10년 실질금리도 2.90%(12/30, liq_summary)로 1년 백분위 96%입니다. 나스닥(−0.96%)과 다우(−0.88%)가 비슷하게 빠지고 러셀2000도 −0.90%로, 기술주만의 조정이 아니라 금리·유가에 따른 전반적 위험 축소였습니다. 방어 업종 강세는 없었고 에너지만 소폭(+0.11%) 올랐습니다. HY 스프레드 356bp(1년 백분위 93%)·IG 96bp는 경보 구간이지만 1주 변화가 +1bp로 작고 HYG/IEF 1개월 +1.6%여서 신용 경색 신호는 아닙니다. 장단기 금리차: 미국 10−2년 +23bp·10−3개월 +60bp(신호 없음), 한국 10−2년 +6.1bp ‘역전까지 6bp(근접)’ 유지, 10−3년 +17bp.",
+ "dash_read": "CNN 공포탐욕은 이번 회차 갱신 실패로 12/30 마감 값 44.4(공포, 전일 49.2·1주 전 51.7·1달 전 30.0)를 유지합니다 — 12/31 하락분은 반영되지 않았습니다. VIX 17.69(+5.2%)로 올랐지만 VIX/VIX3M 0.893·VIX9D/VIX 0.864로 기간구조는 정상(콘탱고)입니다. SKEW 148.2(꼬리위험 프리미엄 높음), MOVE 100.3(전일 88.6에서 상승, 채권 변동성 확대)이 눈에 띕니다. RSI 30 미만 과매도는 0개(34개 중), S&P500 RSI 48.0(전일 51.5)·SOX 45.8(47.6)입니다.",
  "lessons": [
   {
    "name": "스탠리 드러켄밀러",
@@ -151,11 +161,11 @@
   }
  ],
  "habits": [
-  "FOMC 의사록은 ‘몇 명이’보다 ‘누가 다수인가’를 본다 — ‘거의 모든 참석자’ 같은 표현이 나오면 인상이 한 번이 아니라 사이클일 수 있다",
-  "지수 3개와 러셀2000을 같이 본다 — 12/30처럼 소형주가 더 빠지면 기술주 문제가 아니라 금리 경계에 따른 전반적 위험 축소다",
-  "법 발효일(1/1 칩 법)처럼 날짜가 정해진 악재는 발효 전에 선반영되는지, 발효 뒤 ‘재료 소멸’로 반등하는지 둘 다 열어 둔다",
-  "유가 급락이 항상 주식에 호재는 아니다 — 연준이 매파일 때는 인플레이션 완화 효과보다 금리 경로가 먼저 반영된다",
-  "공포탐욕 종합 점수보다 풋/콜 변화를 본다 — 극단적 탐욕(83.6)에서 67.4로 내려오면 그동안 없던 하락 헤지가 들어오기 시작했다는 뜻이다"
+  "유가가 하루 5% 넘게 뛴 날은 에너지주가 아니라 항공·크루즈를 먼저 본다 — 12/31 엑슨 +1.19%였지만 제트블루는 −13%, 충격은 비용 쪽에서 더 크게 나타난다",
+  "10년물 5%대에서 하루 15bp 상승은 그 자체가 뉴스다 — 실적이 그대로여도 PER이 먼저 줄어든다",
+  "관세 발표는 ‘누가 수입하고 누가 국내 생산하는가’로 나눠 본다 — 구리 관세는 미국 광산엔 호재, 구리를 사서 쓰는 산업재엔 악재",
+  "연간 수익률(+6.1%)보다 마지막 4개월의 연속 하락을 본다 — 추세가 이미 꺾였는지가 새해 첫 달의 출발점이다",
+  "휴장일에 발효되는 정책(1/1 칩 법·구리 관세·EU 러시아 LNG 금지)은 첫 거래일(1/4)에 한꺼번에 반영될 수 있다"
  ],
  "f13": [
   {
@@ -211,66 +221,61 @@
  ],
  "watch": [
   {
-   "when": "12/31(목) 08:30 ET (22:30 KST)",
-   "what": "미국 신규 실업수당 청구·올해 마지막 거래일",
-   "why": "노동시장 강세가 1월 인상 근거가 되는지, 연말 리밸런싱 수급"
-  },
-  {
    "when": "1/1(금) (미국·한국 휴장)",
-   "what": "대중 AI 칩 수출통제법(ECMA) 발효·한국 12월 수출입 동향(09:00 KST)",
-   "why": "중국 맞대응 여부, 반도체 수출 증가세가 연말까지 이어졌는지"
+   "what": "칩 수출통제법·정제 구리 15% 관세·EU 러시아산 LNG 금지 발효, 한국 12월 수출입 동향(09:00 KST)",
+   "why": "중국 맞대응(희토류) 여부, 반도체 수출 증가세가 12월까지 이어졌는지"
   },
   {
-   "when": "1/4(월) 10:00 KST·09:30 ET",
-   "what": "한국·미국 새해 첫 거래일(한국 10시 개장)",
-   "why": "연휴 중 정책·지정학 뉴스가 한꺼번에 반영되는 날"
+   "when": "1/4(월) 09:00 KST·09:30 ET",
+   "what": "한국·미국 새해 첫 거래일",
+   "why": "연휴 중 이란·유가·정책 뉴스가 한꺼번에 반영되는 날"
   },
   {
    "when": "1/4(월) 10:00 ET (1/5 00:00 KST) 예정",
    "what": "미국 12월 ISM 제조업",
-   "why": "금리 5%대에서 제조업 경기가 버티는지"
+   "why": "금리 5.2%·구리 관세 속에서 제조업 경기와 가격지수가 어떤지"
   },
   {
    "when": "1/8(금) 08:30 ET (22:30 KST) 예정",
    "what": "미국 12월 고용보고서",
-   "why": "1/26~27 FOMC 인상(확률 85%) 여부를 가를 핵심 지표"
+   "why": "1/27 FOMC 인상 여부를 가를 핵심 지표"
   },
   {
    "when": "1월 중순",
-   "what": "미국 4분기 실적 시즌 시작(대형 은행)",
-   "why": "금리 상승기 순이자마진과 신용 비용, AI 설비투자 가이던스"
+   "what": "미국 12월 CPI·4분기 실적 시즌 시작(대형 은행)",
+   "why": "유가 급등이 물가 기대에 번지는지, 금리 상승기 은행 순이자마진"
+  },
+  {
+   "when": "1/26~27(1/28 04:00 KST 결정)",
+   "what": "FOMC",
+   "why": "추가 인상(1월 인상 확률 80%대 보도) 여부와 2027년 경로"
   }
  ],
  "sources": [
   {
-   "title": "How major US stock indexes fared Wednesday 12/30/2026",
+   "title": "How major US stock indexes fared Thursday 12/31/2026",
    "src": "AP via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
   },
   {
-   "title": "Stock Market Today Live, December 30, 2026",
+   "title": "Stock Market Today Live, December 31, 2026",
    "src": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
   },
   {
-   "title": "A new law will bar advanced AI chip sales to China starting Jan. 1",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street",
+   "src": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
   },
   {
-   "title": "US crude falls 3.3% to $76.36 after surprise 5M-barrel rise in stockpiles",
-   "src": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
+   "title": "Explainer: Here's what's in the China chip curbs bill",
+   "src": "AJOT(Reuters)",
+   "url": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law"
   },
   {
-   "title": "KOSPI ends year on weak note; Kosdaq jumps on battery, biotech stocks",
-   "src": "Korea Times",
-   "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks"
-  },
-  {
-   "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-   "src": "Reuters via MarketScreener",
-   "url": "https://www.marketscreener.com/news/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-ce7959d8d08ff522"
+   "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+   "src": "OilPrice.com",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html"
   }
  ]
 }

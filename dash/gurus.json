@@ -1,5 +1,31 @@
 [
  {
+  "id": "ptj-1218",
+  "date": "2026-12-18",
+  "name": "폴 튜더 존스",
+  "role": "튜더 인베스트먼트 창업자",
+  "stance": "약세",
+  "topic": "‘2027년은 주식에 매우 어려운 해’…IPO·증자로 주식 공급이 2009년 이후 최악",
+  "summary": "CNBC 인터뷰에서 스페이스X·앤트로픽, 어쩌면 오픈AI의 상장과 증자·보호예수 해제로 주식 공급이 크게 늘어 수급 균형이 2009년 이후 가장 나쁘다고 진단했습니다. 2027년을 주식에 매우 어려운 해로 봤습니다.",
+  "check": "보도",
+  "src": "Oninvest(CNBC 12/18 영상 인용)",
+  "url": "https://en.oninvest.com/article/2027-no-illusions-key-predictions-and-warnings-from-investment-gurus",
+  "channel": "CNBC 12/18 인터뷰 → Oninvest 12/29 정리"
+ },
+ {
+  "id": "druck-unity-1230",
+  "date": "2026-12-30",
+  "name": "스탠리 드러켄밀러",
+  "role": "듀케인 패밀리오피스 회장",
+  "stance": "중립",
+  "topic": "3분기 13F: 알파벳 33만6,300주 전량 매도, 유니티 소프트웨어 지분 436% 늘려(1.4억 달러+)",
+  "summary": "9월 말 기준 13F에서 알파벳 보유분 33만6,300주를 모두 팔고, 게임 엔진 업체 유니티 소프트웨어 지분을 436% 늘려 1억4,000만 달러 넘게 보유했습니다. 본인의 매매 이유 설명은 보도에 없습니다.",
+  "check": "보도",
+  "src": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/30/billionaire-investor-stanley-druckenmiller-eliminated-his-fund-s-position-in-alphabet-and-piled-into-a-stock-that-is-positioning-itself-like-shopify-but-for-videogames/",
+  "channel": "3분기 13F → Motley Fool 12/30 보도"
+ },
+ {
   "id": "druck-1230",
   "date": "2026-12-25",
   "name": "스탠리 드러켄밀러",
@@ -663,19 +689,6 @@
   "channel": "매매 공시"
  },
  {
-  "id": "damodaran-1201",
-  "date": "2026-12-01",
-  "name": "애스워스 다모다란",
-  "role": "뉴욕대 스턴 교수(‘밸류에이션의 대가’)",
-  "stance": "중립",
-  "topic": "11월 S&P −3.1%는 ‘더 나빴을 수도 있었다’…내재 주식위험프리미엄 3.79%→3.97%",
-  "summary": "다모다란은 X에서 11월 S&P500이 7,580에서 7,345로 3.1% 내린 것을 두고 훨씬 나빴을 수도 있었다며 안도감을 표했습니다. 그의 계산으로 내재 주식위험프리미엄은 3.79%에서 3.97%로, 기대수익률은 8.73%에서 8.93%로 올랐습니다. 같은 기간 10년물은 4.94%→4.96%로 거의 그대로였습니다.",
-  "check": "보도",
-  "src": "Stocktwits(X 게시물 인용)",
-  "url": "https://stocktwits.com/news-articles/markets/equity/ai-stocks-3-red-flags-deutsche-bank-dean-of-valuation-elief-sp500-november-slide/cNP624zR9oP",
-  "channel": "X"
- },
- {
   "id": "cuban-crypto-1203",
   "date": "2026-12-03",
   "name": "마크 큐번",
@@ -715,32 +728,6 @@
   "channel": "서한"
  },
  {
-  "id": "vanguard-davis-1201",
-  "date": "2026-12-01",
-  "name": "조셉 데이비스",
-  "role": "뱅가드 수석 이코노미스트·투자전략 총괄",
-  "stance": "중립(분산)",
-  "topic": "‘AI를 믿는 것과 AI 위험을 대비하는 것 중 하나를 고를 필요는 없다’…국채를 AI 헤지로",
-  "summary": "데이비스는 11월 말 보고서에서 AI 인프라 노출은 유지하되 우량 국채를 AI 전환 위험의 헤지로 들고 가라고 권했습니다. 내년 미국 성장률을 3%(블룸버그 조사 2.3%)로 높게 보면서도 AI 투자가 잠시 멈추며 급격한 조정이 올 수 있다고 봤고, 향후 3~5년 미국 주식 연 수익률을 5~8%로 제시했습니다.",
-  "check": "보도",
-  "src": "Financial Advisor(블룸버그)",
-  "url": "https://www.fa-mag.com/news/vanguard-s-davis-says-buy-government-bonds-as-hedge-against-ai-89397.html",
-  "channel": "보고서"
- },
- {
-  "id": "abel-buffett-1201",
-  "date": "2026-12-01",
-  "name": "그레그 에이블",
-  "role": "버크셔 해서웨이 CEO",
-  "stance": "추모(장기 경영 원칙 유지)",
-  "topic": "‘역사상 가장 위대한 투자자’…버핏 별세 직후 추모, 버크셔 문화 계승 강조",
-  "summary": "에이블은 버핏을 역사가 ‘역대 최고의 투자자’로 기록할 것이라며, 끝까지 배우고 가르친 사람이었다고 추모했습니다. 버핏은 9월에 ‘경영은 그레그, 문화와 가치는 하워드(아들)가 지킨다’고 역할을 나눠 둔 상태였습니다.",
-  "check": "보도",
-  "src": "Yahoo Finance 라이브 / Al Jazeera",
-  "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html",
-  "channel": "성명"
- },
- {
   "id": "marks-buffett-1202",
   "date": "2026-12-02",
   "name": "하워드 막스",
@@ -778,32 +765,6 @@
   "src": "Al Jazeera",
   "url": "https://aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett",
   "channel": "성명"
- },
- {
-  "id": "ellerbroek-defensive-1201",
-  "date": "2026-12-01",
-  "name": "제드 엘러브룩",
-  "role": "아젠트 캐피털 포트폴리오 매니저",
-  "stance": "선별 강세(AI·기술 저가 매수)",
-  "topic": "‘기술주→방어주 이동은 과열 단계’…코카콜라 선행 PER 28배 vs 마이크로소프트 22배",
-  "summary": "엘러브룩은 TheStreet 인터뷰에서 기술주에서 필수소비재·헬스케어·유틸리티로 옮겨가는 흐름이 ‘지나친 단계’에 들어섰다며, 코카콜라가 선행 PER 약 28배로 마이크로소프트(약 22배)보다 비싸졌다고 지적했습니다. 데이터센터 투자 증가율은 2027년에 둔화했다가 2028년 다시 커질 것으로 보고, 델을 매수 기회로, 5년 관점 선호주로 마이크로소프트·어플라이드머티리얼즈 등을 꼽으며 한 번에 사지 않고 나눠 산다고 했습니다.",
-  "check": "보도",
-  "src": "TheStreet",
-  "url": "https://www.thestreet.com/investing/fund-manager-issues-stark-warning-to-investors-fleeing-ai-stocks",
-  "channel": "인터뷰"
- },
- {
-  "id": "kass-1201",
-  "date": "2026-12-01",
-  "name": "더그 카스",
-  "role": "시브리즈 파트너스 대표",
-  "stance": "중립(단기 매매)",
-  "topic": "반등장에서 SPY·QQQ 숏을 넣었다 빼기 반복…은행주 롱, 빅테크 4종 보유 유지",
-  "summary": "카스는 12/1 일지에서 모건스탠리·씨티·웰스파고·BofA 롱을 유지하고, 장중 SPY·QQQ 지수 숏을 추가했다 전량 청산한 뒤 다시 숏을 거는 등 단기 대응을 반복했습니다. 아마존·메타·알파벳·마이크로소프트는 늘리지도 줄이지도 않겠다고 했고, 델 경영진이 UBS 콘퍼런스에서 2027년 AI 인프라 수급 불일치가 더 커질 것이라고 한 발언을 소개했습니다.",
-  "check": "원문",
-  "src": "TheStreet Pro(Doug's Daily Diary)",
-  "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-01#dell-comments-1796153100",
-  "channel": "본인 일지"
  },
  {
   "id": "qs-2026-11-09-0",
