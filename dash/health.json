@@ -1,12 +1,7 @@
 {
- "checked_at": "2027-01-01 08:18 KST",
- "n_issues": 2,
+ "checked_at": "2027-01-01 08:44 KST",
+ "n_issues": 1,
  "issues": [
-  {
-   "level": "경고",
-   "where": "산업 지표 · 공작기계 수출(HS 8456~8463)",
-   "what": "수집 실패 전체: 시간 예산 초과로 건너뜀 (last: ('Connection aborted.', RemoteDisconnected('Remote end "
-  },
   {
    "level": "경고",
    "where": "산업 지표 · 담배 판매량(일반·궐련형 전자)",
