@@ -1,5 +1,31 @@
 [
  {
+  "id": "burry-avgo-1223",
+  "date": "2026-12-23",
+  "name": "마이클 버리",
+  "role": "전 사이언 에셋 창업자",
+  "stance": "혼재",
+  "topic": "브로드컴 주식·장기 옵션 매수 공개 — ‘엔비디아의 시대가 저물면 브로드컴이 자연스러운 승자’",
+  "summary": "12/15 남은 엔비디아 풋을 청산하고 12/21 팔란티어 공매도를 재개한 뒤, 이틀 뒤 브로드컴 주식과 장기 옵션을 샀다고 밝혔습니다. AI 투자는 2027년 정점 뒤 수년간 삭감될 수 있다면서도 ‘큰 반등은 여전히 가능하다’고 봤고, 공매도는 ‘아직은 아니다’라고 했습니다.",
+  "check": "보도",
+  "src": "Yahoo Finance(StockTwits 12/28)",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+  "channel": "본인 서브스택·X 업데이트 → StockTwits 보도"
+ },
+ {
+  "id": "bridgewater-q3-1224",
+  "date": "2026-12-24",
+  "name": "브리지워터(레이 달리오 창업)",
+  "role": "세계 최대 헤지펀드",
+  "stance": "신중",
+  "topic": "3분기 13F: S&P500 펀드 약 26억 달러어치 매도, 아마존 보유 절반으로 줄였다",
+  "summary": "독일 아크티엔체크가 정리한 대가 포지션 기사에 따르면 브리지워터는 3분기 S&P500 추종 펀드를 약 26억 달러어치 팔고 아마존 지분을 절반 수준으로 줄였습니다. 달리오는 AI 버블을 경고하며 서로 상관이 낮은 수익원 10~15개, 금 5~15% 보유를 권했습니다.",
+  "check": "보도",
+  "src": "AktienCheck.de",
+  "url": "https://aktiencheck.de/artikel/starinvestoren-cash-positionierung-2027",
+  "channel": "13F(3분기) → 언론 정리"
+ },
+ {
   "id": "ptj-1218",
   "date": "2026-12-18",
   "name": "폴 튜더 존스",
@@ -442,19 +468,6 @@
   "channel": "인터뷰(블룸버그)"
  },
  {
-  "id": "muhlenkamp-ai-exit-1202",
-  "date": "2026-12-02",
-  "name": "제프 뮬렌캠프",
-  "role": "뮬렌캠프 펀드(MUHLX) 운용역",
-  "stance": "경계",
-  "topic": "‘AI 정점은 아마 지났다’…AI 인프라 거래에서 빠졌고 청산은 1~2년 갈 것",
-  "summary": "비즈니스인사이더 인터뷰에서 AI 인프라 매매에서 이미 빠져나왔고 그 되돌림이 1~2년 이어질 수 있다고 봤습니다. 브로드컴은 지난해 가을, 마스텍은 2026년 1분기 말쯤 팔아 각각 400% 넘는 수익을 냈다고 했으며, 주문잔고 숫자를 믿지 않고 오라클 CDS 상승을 조기 경고로 꼽았습니다. 9월 말 기준으로는 뉴몬트(6.5%)·애그니코이글·로열골드 등 금 관련주를 화폐가치 하락 헤지로 들고 있습니다.",
-  "check": "보도",
-  "src": "Business Insider(야후 게재)",
-  "url": "https://sg.finance.yahoo.com/news/market-beating-fund-manager-warns-101001995.html",
-  "channel": "인터뷰(비즈니스인사이더)"
- },
- {
   "id": "ackman-recession-1211",
   "date": "2026-12-10",
   "name": "빌 애크먼",
@@ -663,19 +676,6 @@
   "channel": "서브스택"
  },
  {
-  "id": "yardeni-1202",
-  "date": "2026-12-02",
-  "name": "에드 야데니",
-  "role": "야데니리서치 대표",
-  "stance": "매파(인상 지지)",
-  "topic": "연준은 ‘보험’을 들어야 한다",
-  "summary": "수요일 보고서에서 연준이 물가에 대비한 보험 성격의 인상을 해야 한다고 썼습니다. 슬록·브룩스와 정반대 시각입니다.",
-  "check": "보도",
-  "src": "Fortune",
-  "url": "https://fortune.com/2026/12/06/fed-rate-hike-economy-recession-inflation-ai-capex-boom-fomc-meeting/",
-  "channel": "보고서"
- },
- {
   "id": "wood-tsla-spcx-1207",
   "date": "2026-12-07",
   "name": "캐시 우드",
@@ -713,58 +713,6 @@
   "src": "Motley Fool(13F 인용)",
   "url": "https://www.fool.com/investing/2026/12/03/billionaire-stanley-druckenmiller-sold-every-alphabet-share-added-43-more-amazon-and-bought-another-trillion-dollar-ai-giant/",
   "channel": "13F"
- },
- {
-  "id": "ackman-buffett-letter-1202",
-  "date": "2026-12-02",
-  "name": "빌 애크먼",
-  "role": "퍼싱스퀘어 CEO",
-  "stance": "추모",
-  "topic": "버핏 별세 뒤 2025년 9월 보낸 편지 공개…버크셔 주주서한으로 투자를 배웠다",
-  "summary": "애크먼은 2025년 9월 21일 버핏에게 보냈던 편지를 공개했습니다. 편지에는 버크셔 주주서한과 버핏 강연을 공부해 온 과정, 1991년 무렵 하버드 경영대학원에서 처음 버핏 강연을 들은 일, 지인의 권유로 그레이엄의 『현명한 투자자』를 읽게 된 일이 담겼습니다.",
-  "check": "보도",
-  "src": "Wisevoter(TokenPost 인용)",
-  "url": "https://wisevoter.com/world/us/2026/12/02/ackman-letter-warren-buffett-after-death",
-  "channel": "서한"
- },
- {
-  "id": "marks-buffett-1202",
-  "date": "2026-12-02",
-  "name": "하워드 막스",
-  "role": "오크트리 캐피털 공동창업자",
-  "stance": "추모",
-  "topic": "CNBC·블룸버그 인터뷰 ‘버핏은 우리 많은 이에게 위대한 스승이자 친구’",
-  "summary": "막스는 12/2 CNBC와 블룸버그에 출연해 버핏을 회고하며 많은 투자자에게 스승이자 친구였다고 말했습니다. 영상만 확인돼 세부 발언(시장 관련 언급 여부)은 확인하지 못했습니다.",
-  "check": "미확인",
-  "src": "CNBC 영상 제목 / Bloomberg 영상",
-  "url": "https://www.cnbc.com/video/2026/12/02/warren-buffett-was-a-great-teacher-and-friend-to-many-of-us-says-oaktrees-howard-marks.html",
-  "channel": "방송 인터뷰"
- },
- {
-  "id": "dimon-buffett-1202",
-  "date": "2026-12-02",
-  "name": "제이미 다이먼",
-  "role": "JP모건 CEO",
-  "stance": "추모",
-  "topic": "‘미국 자본주의의 가장 좋은 모습을 대표한 사람’",
-  "summary": "다이먼은 버핏이 오마하에서 출발한 미국식 성공의 상징이자 자본주의의 가장 좋은 면을 보여 줬다고 추모했습니다. 버크셔 출신 토드 콤스(현 JP모건 부회장)는 ‘상사이자 멘토, 무엇보다 친구’였다고 했습니다.",
-  "check": "보도",
-  "src": "Al Jazeera / Yahoo Finance",
-  "url": "https://aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett",
-  "channel": "성명"
- },
- {
-  "id": "steyer-buffett-1202",
-  "date": "2026-12-02",
-  "name": "톰 스테이어",
-  "role": "패럴론 캐피털 창업자",
-  "stance": "추모",
-  "topic": "‘주식 투자가 무엇인지 세상에 설명해 준 사람’",
-  "summary": "헤지펀드 패럴론 창업자 스테이어는 버핏이 주식 투자를 세상에 알기 쉽게 설명했다고 평가했습니다. 마이클 블룸버그도 ‘그의 견해가 시장을 움직였듯 그의 기부는 더 많은 사람을 움직였다’고 했습니다.",
-  "check": "보도",
-  "src": "Al Jazeera",
-  "url": "https://aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett",
-  "channel": "성명"
  },
  {
   "id": "qs-2026-11-09-0",
