@@ -1,12 +1,14 @@
 {
- "at": "2026-12-31T22:04:38.589521Z",
+ "at": "2027-01-01T02:44:11.574322Z",
  "log": [
   "HTTP 403 https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics",
   "FINRA 실패 → FRED 대체 'NoneType' object has no attribute 'text'",
+  "ERR https://api.nasdaq.com/api/ipo/calendar?date=2027-01 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
   "ERR https://api.nasdaq.com/api/ipo/calendar?date=2026-12 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
   "ERR https://api.nasdaq.com/api/ipo/calendar?date=2026-11 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
-  "ERR https://api.nasdaq.com/api/ipo/calendar?date=2026-10 HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
   "Nasdaq 실패 → stockanalysis 연도별 목록",
+  "HTTP 404 https://stockanalysis.com/ipos/2027/",
+  "HTTP 404 https://stockanalysis.com/ipos/2027/",
   "VKOSPI 대신 코스피 21일 실현변동성 사용: KRX_API_KEY 없음",
   "[미수집] JP pc 일본 개인 심리 지표의 무료 일별 원천 없음 — 신용 매수잔고(지표 3)가 대신 반영",
   "JPX 신용 페이지 엑셀 링크 ['/markets/statistics-equities/margin/tvdivq0000001rq1-att/20261229_mtcurrent_hist.xlsx', '/markets/statistics-equities/margin/tvdivq0000001rq1-att/20260925_mtgk.xls', '/markets/statistics-equities/margin/tvdivq0000001rq1-att/20260925_mtsk.xls']",
