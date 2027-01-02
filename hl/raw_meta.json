@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:55:29Z",
+ "generated": "2027-01-02T00:34:58Z",
  "universe": {
   "US": 500,
   "JP": 225,
@@ -22,9 +22,7 @@
  "kr_min_mcap_eok": 3000,
  "unmapped": {
   "US": [],
-  "JP": [
-   "Trading Companies"
-  ],
+  "JP": [],
   "KR": []
  },
  "log": [
